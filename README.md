@@ -282,9 +282,11 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.clients.list({
+  const result = await clientCasa.vendors.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);
@@ -319,7 +321,9 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.clients.list({}, {});
+  const result = await clientCasa.vendors.list({}, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);
@@ -376,6 +380,11 @@ run();
 * [get](docs/sdks/contracts/README.md#get) - Get a contract
 * [delete](docs/sdks/contracts/README.md#delete) - Delete a contract (only drafts)
 * [update](docs/sdks/contracts/README.md#update) - Update a contract (limited fields)
+
+### [CreditNotes](docs/sdks/creditnotes/README.md)
+
+* [list](docs/sdks/creditnotes/README.md#list) - List credit notes
+* [get](docs/sdks/creditnotes/README.md#get) - Get a credit note and its application history
 
 ### [DocumentVersions](docs/sdks/documentversions/README.md)
 
@@ -576,6 +585,8 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`contractsGet`](docs/sdks/contracts/README.md#get) - Get a contract
 - [`contractsList`](docs/sdks/contracts/README.md#list) - List contracts
 - [`contractsUpdate`](docs/sdks/contracts/README.md#update) - Update a contract (limited fields)
+- [`creditNotesGet`](docs/sdks/creditnotes/README.md#get) - Get a credit note and its application history
+- [`creditNotesList`](docs/sdks/creditnotes/README.md#list) - List credit notes
 - [`documentVersionsGet`](docs/sdks/documentversions/README.md#get) - Get a document version
 - [`documentVersionsList`](docs/sdks/documentversions/README.md#list) - List document versions
 - [`eventDaysCreate`](docs/sdks/eventdays/README.md#create) - Create an event day
@@ -688,9 +699,11 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.clients.list({
+  const result = await clientCasa.vendors.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);
@@ -714,24 +727,22 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.clients.list(
-    {
-      apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-    },
-    {},
-    {
-      retries: {
-        strategy: "backoff",
-        backoff: {
-          initialInterval: 1,
-          maxInterval: 50,
-          exponent: 1.1,
-          maxElapsedTime: 100,
-        },
-        retryConnectionErrors: false,
+  const result = await clientCasa.vendors.list({
+    apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  }, {
+    retries: {
+      strategy: "backoff",
+      backoff: {
+        initialInterval: 1,
+        maxInterval: 50,
+        exponent: 1.1,
+        maxElapsedTime: 100,
       },
+      retryConnectionErrors: false,
     },
-  );
+  });
 
   for await (const page of result) {
     console.log(page);
@@ -760,9 +771,11 @@ const clientCasa = new ClientCasa({
 });
 
 async function run() {
-  const result = await clientCasa.clients.list({
+  const result = await clientCasa.vendors.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);
@@ -797,9 +810,11 @@ const clientCasa = new ClientCasa();
 
 async function run() {
   try {
-    const result = await clientCasa.clients.list({
+    const result = await clientCasa.vendors.list({
       apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-    }, {});
+    }, {
+      categoryId: "550e8400-e29b-41d4-a716-446655440000",
+    });
 
     for await (const page of result) {
       console.log(page);
@@ -829,7 +844,7 @@ run();
 * [`ClientCasaError`](./src/models/errors/client-casa-error.ts): The base class for HTTP error responses.
   * [`ApiError`](./src/models/errors/api-error.ts): Generic error.
 
-<details><summary>Less common errors (6)</summary>
+<details><summary>Less common errors (7)</summary>
 
 <br />
 
@@ -842,9 +857,12 @@ run();
 
 
 **Inherit from [`ClientCasaError`](./src/models/errors/client-casa-error.ts)**:
+* [`ResponseBodyError`](./src/models/errors/response-body-error.ts): Review the latest preview, or follow the refusal message for a billed item or closed period. Status code `409`. Applicable to 1 of 117 methods.*
 * [`ResponseValidationError`](./src/models/errors/response-validation-error.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>
+
+\* Check [the method documentation](#available-resources-and-operations) to see if the error is applicable.
 <!-- End Error Handling [errors] -->
 
 <!-- Start Server Selection [server] -->
@@ -861,9 +879,11 @@ const clientCasa = new ClientCasa({
 });
 
 async function run() {
-  const result = await clientCasa.clients.list({
+  const result = await clientCasa.vendors.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);

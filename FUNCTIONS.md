@@ -20,23 +20,25 @@ specific category of applications.
 
 ```typescript
 import { ClientCasaCore } from "@clientcasa/sdk/core.js";
-import { clientsList } from "@clientcasa/sdk/funcs/clients-list.js";
+import { vendorsList } from "@clientcasa/sdk/funcs/vendors-list.js";
 
 // Use `ClientCasaCore` for best tree-shaking performance.
 // You can create one instance of it to use across an application.
 const clientCasa = new ClientCasaCore();
 
 async function run() {
-  const res = await clientsList(clientCasa, {
+  const res = await vendorsList(clientCasa, {
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
   if (res.ok) {
     const { value: result } = res;
     for await (const page of result) {
     console.log(page);
   }
   } else {
-    console.log("clientsList failed:", res.error);
+    console.log("vendorsList failed:", res.error);
   }
 }
 

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: 19bc4c8d1a4472668768fd5baed0367c
+  docChecksum: be9c2576036dd3316dd31b4b96f034c4
   docVersion: 1.0.0
-  speakeasyVersion: 1.812.0
-  generationVersion: 2.968.1
-  releaseVersion: 0.7.12
-  configChecksum: 21a8349a888e9ceef906fcd37a5a5b3d
+  speakeasyVersion: 1.813.0
+  generationVersion: 2.969.4
+  releaseVersion: 0.8.0
+  configChecksum: f262e42ca8814d8fe06a6dc740195e36
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 0567630f-989a-4592-92f8-a64f8352c170
-  pristine_commit_hash: 3e70deea51a77ca44b8fe28d4487575989a68abd
-  pristine_tree_hash: 0becb80b110ebbf5f83a0cd0032ecf055118245d
+  generation_id: e5df9c1b-d93f-485f-bd78-8a0fc80024fd
+  pristine_commit_hash: f23281fc29d40f3a7f221cf3e05b92e8e858179f
+  pristine_tree_hash: e581036edd305baf48493f1c82e0723f90442d65
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -24,6 +24,7 @@ features:
     devContainers: 2.90.1
     enumUnions: 0.1.0
     envVarSecurityUsage: 0.1.2
+    errorUnions: 0.1.1
     globalSecurity: 2.82.16
     globalSecurityCallbacks: 0.1.0
     globalSecurityFlattening: 0.1.1
@@ -64,16 +65,16 @@ trackedFiles:
     pristine_git_object: 6ee2921010070a544e252596defc55d501e1c1ae
   FUNCTIONS.md:
     id: 21b9df02aaeb
-    last_write_checksum: sha1:3bfbd115252e95204ca4550353d6c203db9e254d
-    pristine_git_object: d13891dad38794697562cfa73472a78ec480018d
+    last_write_checksum: sha1:74031bbd1ea8ef6ce1c7aa672a085eef83df72c9
+    pristine_git_object: afcd7832d938d4613ea50f4502d9bc6624b75362
   RUNTIMES.md:
     id: 620c490847b6
     last_write_checksum: sha1:e45b854f02c357cbcfdb8c3663000e8339e16505
     pristine_git_object: 27731c3b5ace66bedc454ed5acbe15075aacd3dc
   USAGE.md:
     id: 3aed33ce6e6f
-    last_write_checksum: sha1:cb7e814e9047eb0de32d4129a9012da90797e51d
-    pristine_git_object: ef6bd65ca66b541283a00d91e369a52c57eaef36
+    last_write_checksum: sha1:91f9d25bc0563e219f2f4d6dc614cd1d41caa072
+    pristine_git_object: 398667886bd323badbe8917ad6b96bfdf918bfbe
   docs/lib/utils/retryconfig.md:
     id: 0ce9707cb848
     last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
@@ -86,6 +87,10 @@ trackedFiles:
     id: "319069334573"
     last_write_checksum: sha1:2e8236e4d53ea999be2e44297eed1f440c7f9718
     pristine_git_object: 014258335f59087d8e54bb1a69d94fb17fb64b7f
+  docs/models/application.md:
+    id: 5091bc315eae
+    last_write_checksum: sha1:ef76fd3c79552fe325c88ef5f685f401f996b753
+    pristine_git_object: b7ee0dda8521398b2184f1ab887896e1bb2d392e
   docs/models/billing.md:
     id: 88becda4bdf8
     last_write_checksum: sha1:bf00ea212a22f4964043a6f0d1dcda8f928400cc
@@ -100,8 +105,8 @@ trackedFiles:
     pristine_git_object: a32048322b45d086d413c807a9018101ddd0179f
   docs/models/calendar-event-list.md:
     id: f552df0171e4
-    last_write_checksum: sha1:4bd27caf191bc5ee344caddcb2bf762a036ef398
-    pristine_git_object: 82d2d610027e3d5ccc8cfad02a01f0b5523d790a
+    last_write_checksum: sha1:47662563ddb98de8fa7c516c4be1178ec5d766e7
+    pristine_git_object: 74f72bb348f64592bcfdb36fd5a543e8db55d002
   docs/models/calendar-event-source.md:
     id: 9759f300f2fe
     last_write_checksum: sha1:09d78cd1836385d36aa45a0d01d78f83f3f4c9cf
@@ -144,8 +149,8 @@ trackedFiles:
     pristine_git_object: 452e4d52bdcd6a9deaa8f6c248880871419414d3
   docs/models/catalog-item-list.md:
     id: f3fec83ba110
-    last_write_checksum: sha1:ba0542aa68d85b6c33283f9d5c6b3b0856a695ae
-    pristine_git_object: eae0a89615c018eb1227a0dd66cc2a0e0cc53fc6
+    last_write_checksum: sha1:48ab632fbb2d8292113f9754f0afd497477a0335
+    pristine_git_object: ba2a0bf10bd3ba5b1c6a3f0bfed997a17ba5c626
   docs/models/catalog-item-pricing-mode.md:
     id: ccd61d0d4982
     last_write_checksum: sha1:ec261c4aa4c1fcdfbfa11c602851548a2f517f1f
@@ -212,8 +217,8 @@ trackedFiles:
     pristine_git_object: cbca9c86bdbdb979166a4cec777436dac4cff89e
   docs/models/client-document-list.md:
     id: cb92acfdc5a0
-    last_write_checksum: sha1:798851b3e9d224c37bdcee054a5f3a15362a3cc7
-    pristine_git_object: 4d92aa9a0f8b6c3c2e3ab89c686138cca3dc6cc2
+    last_write_checksum: sha1:10e6600debbf013132817a1920f519b83eceb0ab
+    pristine_git_object: ad9334932364d781ff737d107bc8bcdd217134af
   docs/models/client-document-status.md:
     id: 688d8fe85410
     last_write_checksum: sha1:25247fd139f312c227855eba2a1c9b2993d0e3e0
@@ -224,8 +229,8 @@ trackedFiles:
     pristine_git_object: 4083b238769b57fd69b3ca5f12edbe08e3d6c386
   docs/models/client-list.md:
     id: b9a28541366a
-    last_write_checksum: sha1:0c8cd1816b9649940cde0ba2dc192ea0740ed6a2
-    pristine_git_object: fec913739bd10a7802853e4bad695993d3927959
+    last_write_checksum: sha1:47467d0e488f570135a4428b767ac0b9779d6f6f
+    pristine_git_object: 28001612dc49319dc18131b430a1e98c2d568644
   docs/models/client-status.md:
     id: 6f3e959d11f6
     last_write_checksum: sha1:f5152bfc456007896b7d14b80ee60dcb69b5ac2b
@@ -268,8 +273,8 @@ trackedFiles:
     pristine_git_object: 3e3ac4bcecd52210684d2a834e28a814a2e01d1d
   docs/models/contact-list.md:
     id: eda61204c624
-    last_write_checksum: sha1:401c20ea83cf513dec6c0417227a97f3599eec84
-    pristine_git_object: 66b84de5cbb329c30936b37751e6dbc9f77602f2
+    last_write_checksum: sha1:2e718ff1277d8dbee22b3358cee64071e62add07
+    pristine_git_object: cf580c7dd3fc1314b6da51c8d7d2d85e692abbd2
   docs/models/contact-role.md:
     id: 116c0b476ce6
     last_write_checksum: sha1:a95f73249450828fce77b7d0ebcfe8e7cbcf2511
@@ -296,8 +301,8 @@ trackedFiles:
     pristine_git_object: c073f7b33f140448531375142b9dd6fa3565c309
   docs/models/contract-list.md:
     id: d5ba41ba94aa
-    last_write_checksum: sha1:89804ce77a44161c5025881a7fd9678d36213c78
-    pristine_git_object: 01016bf5ed6bd67085af4c4148d01a2893f1ba70
+    last_write_checksum: sha1:c2fffd496b1ef9b4c433f93c118c9dc29d4dd1f8
+    pristine_git_object: c58e5e6ef49f14345f353d1920e6c9cbc0a8ed71
   docs/models/contract-status.md:
     id: b76e07a68bff
     last_write_checksum: sha1:beb0d5a4ab51ebb3dc8001b17c67cf4324f19315
@@ -310,14 +315,34 @@ trackedFiles:
     id: b80fd5c2d662
     last_write_checksum: sha1:f626d1918dd81beb1985d9dbfa27832ee78c3fc3
     pristine_git_object: 13dcd607decc37963644da0fe86071b4ad05167c
+  docs/models/credit-note-detail-status.md:
+    id: 7954075f2cae
+    last_write_checksum: sha1:7c90a815119567d07e8cf72c893994aacb305c19
+    pristine_git_object: b6c40a0b6779f7fa51435475a58212668fde2ad6
+  docs/models/credit-note-detail.md:
+    id: fb09bb96f760
+    last_write_checksum: sha1:508f48025f47a6e672b1ec140052090c52b2fb6a
+    pristine_git_object: e579a374217d6a13387a80f611f3bf7fdfe7c6f1
+  docs/models/credit-note-list.md:
+    id: ff46e7429231
+    last_write_checksum: sha1:40a999683a4ba4f2427a3e4096008b8cdfb313e8
+    pristine_git_object: ccda66360b00d0a3b52acedbc9a32078e67c90ed
+  docs/models/credit-note-status.md:
+    id: 03a4d3780323
+    last_write_checksum: sha1:e2cc4745b6f072ca43892d87d67f992915969dd5
+    pristine_git_object: ffa8092df040110ae7ee7228666203afd9a94aee
+  docs/models/credit-note.md:
+    id: decc63ce1fed
+    last_write_checksum: sha1:972ad1e0ccfefe89ecfb642c5b0dedaf25fb2c79
+    pristine_git_object: ef4759b87b05b6ef71a59dce4738ee2ae4ebd397
   docs/models/date-choice.md:
     id: 663a7c826e28
     last_write_checksum: sha1:1c20dbc82d967fe4e787176d33125de8a4804987
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:e7fe30fbaa02faca0b92533029c9f22ea0c6d8c6
-    pristine_git_object: dea3107fb9bde835a7416dc66d5997b6e833aba5
+    last_write_checksum: sha1:441fce15aba04a96be09c26a39a55cf8a8e821f3
+    pristine_git_object: db5f95d9d2781b387226e8d5eac80517172becdc
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -332,8 +357,8 @@ trackedFiles:
     pristine_git_object: e4aa8cbd0364069420d19d4466766b35f963056a
   docs/models/document-version-list.md:
     id: f13446d8adfd
-    last_write_checksum: sha1:f2bd6234128281c52088ae9fe5b8bada9a588e8f
-    pristine_git_object: 8b4fa88f8500cffc9d983e4d51a3efb6f74c1228
+    last_write_checksum: sha1:ff546a2a8d834c04720200d11bb609cb0a18767c
+    pristine_git_object: 6710278a2106aed840e71b4c22cc23166b49c3ca
   docs/models/document-version.md:
     id: a893bea0594c
     last_write_checksum: sha1:74d3bd384504fa907120b6634d61d2f55e158283
@@ -354,6 +379,14 @@ trackedFiles:
     id: 9bd6b090035d
     last_write_checksum: sha1:3969cb8229826826632b5fc2c5346867d49e4771
     pristine_git_object: f9440eb12b506b081d0424a4325fcbcaf6e7607a
+  docs/models/errors/conflict.md:
+    id: 4dbff5df58df
+    last_write_checksum: sha1:41bf3ac0bce5d78d8daa11f25c398c96893e7246
+    pristine_git_object: a0657b8b3544376531344a67e20098042d52333b
+  docs/models/errors/response-body-error.md:
+    id: 08a8338dfc3d
+    last_write_checksum: sha1:332e6c75b6fd2340eb2763cdf15ac583fbc862d4
+    pristine_git_object: 3c5db0853d02ebce1e8217a7207350cc288c3582
   docs/models/event-day-create-custom-anchor.md:
     id: 001aad480463
     last_write_checksum: sha1:d30ff06039c09a5de4850a9394bfcff1f19c80b3
@@ -376,8 +409,8 @@ trackedFiles:
     pristine_git_object: b675fba7efb17470a4b100243c6abf89a5b2c880
   docs/models/event-day-list.md:
     id: 5b5c9de8c4df
-    last_write_checksum: sha1:c673e5e4f60279caa34ef651b236fb3986f3534b
-    pristine_git_object: 5794dd9da830dd3dc2225ae0ad4ef3a066e41e8d
+    last_write_checksum: sha1:796ba0436c60c601e198cebc5a375211961cde0b
+    pristine_git_object: 412c4122432e5126053728513bd01610720f20c2
   docs/models/event-day-status.md:
     id: ba27c861016d
     last_write_checksum: sha1:a49b6be47c5db39bfb8f14db4cf9504a133b8d9b
@@ -412,8 +445,8 @@ trackedFiles:
     pristine_git_object: c1de5e3ceda5c9b75bc154699f10a8ad5381ff21
   docs/models/event-day-vendor-list.md:
     id: c8e64faf4003
-    last_write_checksum: sha1:f38e4e9476199e0cba01650abe676f88c71b3dab
-    pristine_git_object: 4403a02a93bf8d812b4dbf2bd838363cb659f839
+    last_write_checksum: sha1:d90758afaeda15c6ca46859282aaf8b58286704f
+    pristine_git_object: b5506d539d40d7aecca004ac52f50882c559d445
   docs/models/event-day-vendor-update-confirmation-status.md:
     id: 830efabda6ba
     last_write_checksum: sha1:687dde57a6f99e2545ce594eba90467594483918
@@ -452,8 +485,8 @@ trackedFiles:
     pristine_git_object: 5532ae872548e8c49ea171bb0ef5fe4c13330886
   docs/models/form-list.md:
     id: 09611090a0eb
-    last_write_checksum: sha1:09d73b89b37a1d4fec4db4dee25f1b6711812d28
-    pristine_git_object: 41eb3eac2c201f006e2d7300a3116a232c70c265
+    last_write_checksum: sha1:e64de9fbf10afb1e70947f5688c88638f5e99bda
+    pristine_git_object: 4bfb82b2ae3993f24007bacacf1b61ce50ddd1c6
   docs/models/form-submission-answer.md:
     id: f7ff6b3a538a
     last_write_checksum: sha1:128afb0e66688995e5b3c30a8cf0bf166a30bc80
@@ -468,8 +501,8 @@ trackedFiles:
     pristine_git_object: 232639cf0969ff45db477152edbb55a6519698b5
   docs/models/form-submission-list.md:
     id: 8922cd997c7c
-    last_write_checksum: sha1:eae8446d7086ea80b905e07ccd69f69d254e17d2
-    pristine_git_object: 89b9e854f2433562bec895ddd6d5be0a2a54e9e9
+    last_write_checksum: sha1:b5a3503693e5ff68d295a5bf72089ce7d5e148fa
+    pristine_git_object: 61856ffde8303b575f1b9dbbad82fc0f136368d4
   docs/models/form-submission-status.md:
     id: 9b212dda90b5
     last_write_checksum: sha1:d79d0dc97bf43a628e449b1333f2cd8c3ae49654
@@ -516,8 +549,8 @@ trackedFiles:
     pristine_git_object: 785ce6a3e2b8a4fd6dcafc0cfdb24b99a514b19b
   docs/models/invoice-list.md:
     id: 826e97791d39
-    last_write_checksum: sha1:e08be60638ccd19ed342902acf378ba3ddae57fe
-    pristine_git_object: feb520f168dac694c829fc6d0ff27d5d2ae5d6be
+    last_write_checksum: sha1:67de3d35010e71030a9bc77d73b56a31268ff16f
+    pristine_git_object: 0498781d8a9ef117817f134a0477f2def22900f6
   docs/models/invoice-status.md:
     id: 241d9bbe61f6
     last_write_checksum: sha1:f9bad46f0b31b613850a3359e8a233669b03f80d
@@ -540,8 +573,8 @@ trackedFiles:
     pristine_git_object: f957057a99f7de6a541bc0bc024d1a716ff1d826
   docs/models/invoice.md:
     id: 18e2034f11ad
-    last_write_checksum: sha1:2a0edc6405eb3b49681b18bf3531b907ba4fb598
-    pristine_git_object: e3f6be87dc8ce83b539c27fd654a3a478368394b
+    last_write_checksum: sha1:0e84fe5c28319e394322b69cb5808e66a84b2812
+    pristine_git_object: 67a7f92eca232fd2f6504b30835eb284e9b6afc2
   docs/models/line-item.md:
     id: 88b55faa3eca
     last_write_checksum: sha1:b1588a2afebebe2e4d2a2b496aa181f496b99581
@@ -622,6 +655,10 @@ trackedFiles:
     id: 340e5c385cbf
     last_write_checksum: sha1:ef08fa040edd17cc1573398a9a6dc4218d00550d
     pristine_git_object: 996cb335c2b2d2b5372482620a546f0067e46b3a
+  docs/models/operations/basis.md:
+    id: 043a2b6c9dc9
+    last_write_checksum: sha1:17c2de41a12955798933c4da8f03747c2840781d
+    pristine_git_object: ae434c0b9a7914e09adae368390d9d62b83562e4
   docs/models/operations/billable.md:
     id: 83c2dd8ba2db
     last_write_checksum: sha1:1d354f6eb0057dc335a760bcfb5ffd3393043287
@@ -666,6 +703,14 @@ trackedFiles:
     id: c7870011b02f
     last_write_checksum: sha1:e8da4b410336cc223d88cfd367cd26545cad4e3c
     pristine_git_object: 1e4d82c3d49820ee511a4e0ada91352c0605927b
+  docs/models/operations/code-transaction-delete-preview-required.md:
+    id: 97b8323a038b
+    last_write_checksum: sha1:85bde4425e6c0a02b1bd8342da30a0962d668e8c
+    pristine_git_object: 2393b8720599644c7dc959eab0b8b0578042bd31
+  docs/models/operations/code.md:
+    id: b8a6c9e297f9
+    last_write_checksum: sha1:62dbf074efc729ff5552a8ff40e5c6eb55827d3b
+    pristine_git_object: 855a094b4ac9422d36c963879e1fc9be012c0e7a
   docs/models/operations/complete-todo-request.md:
     id: a64f7ba604c5
     last_write_checksum: sha1:70c7342d371fecab0dc20fbbb0bc5cfc098c084b
@@ -1014,10 +1059,14 @@ trackedFiles:
     id: e5e219f782e7
     last_write_checksum: sha1:8fe3f7453aa2243976e6e4b4c6968fca49a6f5a6
     pristine_git_object: 260ebdd21797e70e8093e7e39c7a406c6998a225
+  docs/models/operations/delete-transaction-direction.md:
+    id: 5f611c1fc266
+    last_write_checksum: sha1:0a212d0f6b37d91f89aca3dca0c6a8d01592a1dc
+    pristine_git_object: 429e5844f7ab2322f3bffb85c95c46f5e5691ca0
   docs/models/operations/delete-transaction-request.md:
     id: ba67d18efa16
-    last_write_checksum: sha1:45af6bc79727b8a66911939dbb4aa96753c065b0
-    pristine_git_object: 48c552884b58a4c690aaad858da15be3dc62bbbb
+    last_write_checksum: sha1:f78435c365d769a453cb694b0dda8dc8bfa3b1e2
+    pristine_git_object: 7cd7d9f24a1862396e71ec546f59293c615f31ca
   docs/models/operations/delete-transaction-security.md:
     id: bf1b66dd86e4
     last_write_checksum: sha1:21d316bee88842d58ad80da58da95e70cc0e2906
@@ -1046,10 +1095,10 @@ trackedFiles:
     id: a086dfb75d03
     last_write_checksum: sha1:fd24b4b3ea72fa3a71377348a9842b934c7346f4
     pristine_git_object: 180eef8b0f129ab434a47b179ddb4995d6ea3852
-  docs/models/operations/direction.md:
-    id: 9a36eca7275b
-    last_write_checksum: sha1:1c045e4171b5550aa494f527a9c61ae2e2ab4f97
-    pristine_git_object: 067bd0bdf7ed11f38563adc340ab10e4e293d34d
+  docs/models/operations/details.md:
+    id: 887302470b83
+    last_write_checksum: sha1:2b15dafec99c987d92ee278f6222d8803f36a6e8
+    pristine_git_object: db97aef1231dd3a2cf2eb03c0b3cd111a419c29e
   docs/models/operations/do-rule-anchor-bound1.md:
     id: de9eff90b4ac
     last_write_checksum: sha1:d2e81ca14ca355886f188e743d60cfcd6a19b68b
@@ -1146,6 +1195,10 @@ trackedFiles:
     id: 8dcb4265cb76
     last_write_checksum: sha1:15ec1291d589078eee5debdda57a1dc95a965287
     pristine_git_object: d4ff60ad6c4ccfae446fa67731d1820d7a454ed1
+  docs/models/operations/error-t.md:
+    id: b57640440a27
+    last_write_checksum: sha1:177d67c8b989d7a7838776d67c06389c189ef978
+    pristine_git_object: c10435602af6b881295f3c4694ba636fdfa1affa
   docs/models/operations/evidence-day.md:
     id: 59f0ac3129f1
     last_write_checksum: sha1:576d6cc878612a7a87f8e4fca382252fe58458fb
@@ -1226,6 +1279,14 @@ trackedFiles:
     id: 6a4d6b56b412
     last_write_checksum: sha1:b524e553e732b22b36e404e20fb9731329490416
     pristine_git_object: 90628a24b24143f18d1a173894244be62ce400b5
+  docs/models/operations/get-credit-note-request.md:
+    id: 220bb43fd932
+    last_write_checksum: sha1:10a868070221401c19d4d1ae01b0200c243d0327
+    pristine_git_object: 709bd6f309650895c91039c09b7f82edfc545578
+  docs/models/operations/get-credit-note-security.md:
+    id: 4ad2f51daf23
+    last_write_checksum: sha1:f6749a734a51e772889a24f306f1d160e1fd056d
+    pristine_git_object: 699aa034a016183ace7eaf613fed09694aa638fb
   docs/models/operations/get-document-version-request.md:
     id: "953148588304"
     last_write_checksum: sha1:e34a709ad6bdf470c62e8c7dad25eb5cc772297a
@@ -1378,14 +1439,18 @@ trackedFiles:
     id: 751bf5590d36
     last_write_checksum: sha1:fd2cd0d5ed8d34ef1fa6c8ed98d3512e961c50ae
     pristine_git_object: 8b3eaf6ee93f92e81e1792c4a63b277f74ca5652
+  docs/models/operations/impact.md:
+    id: da340b9432cc
+    last_write_checksum: sha1:9b915ce3757709fd8b14eec5402f5fc534ab63cb
+    pristine_git_object: 75e2c87ceeb2bfb92c404df749d9587604011fa0
   docs/models/operations/list-calendar-events-request.md:
     id: d92095b4ba79
     last_write_checksum: sha1:15e3f941c70a3d7fb445ff7a5e9269d583916f70
     pristine_git_object: 6e916090aff1333528f0f2219655404a5e7a52ce
   docs/models/operations/list-calendar-events-response.md:
     id: 78114afdc2d8
-    last_write_checksum: sha1:fa0bfdf64ddb6ecaa2f598635359dff1f70eea61
-    pristine_git_object: 2165929a17e22a97515b313362d474f17d78b25c
+    last_write_checksum: sha1:3b81add3140a3c190aa417bc338c6fcf0988ebf4
+    pristine_git_object: 70668dd0ba0d35266bea1323b7715a21d549869b
   docs/models/operations/list-calendar-events-security.md:
     id: 9c5ea6a3b43a
     last_write_checksum: sha1:5c9d5bc8624be3bc9a8c472c88e906f96b2b4b05
@@ -1396,8 +1461,8 @@ trackedFiles:
     pristine_git_object: d5f79900a80325ed7eacf7abc1d18799245d87f4
   docs/models/operations/list-catalog-items-response.md:
     id: d472a31bb993
-    last_write_checksum: sha1:a9a85a6d366ec79e813741b7ee2e4e2ac3403e9a
-    pristine_git_object: e137191f733249a17d809bb06b2b77dd646e644f
+    last_write_checksum: sha1:9c7345aab55b3494eeaf13f35a45d069aeae6d96
+    pristine_git_object: f44d3e8376bf39d66fd2c8e76b4b01ff4afa949e
   docs/models/operations/list-catalog-items-security.md:
     id: 804ec91e168d
     last_write_checksum: sha1:f97d5fe780767d2e422f0fe1649df6e112f33000
@@ -1412,8 +1477,8 @@ trackedFiles:
     pristine_git_object: ce7f513a42339d0675b876f1f5d8f6964f226b67
   docs/models/operations/list-client-documents-response.md:
     id: 0d73f9f4d9c0
-    last_write_checksum: sha1:358e799aaf69edc995302453d818bb63eb69417a
-    pristine_git_object: cb2df6a46deedc04af4921a7ce1209deeaeb468c
+    last_write_checksum: sha1:857409d53e48e9f6c4cefce419fd93de30df7f4c
+    pristine_git_object: 309bbafbd2fca6b7e4886d9c93d923b91e4471d8
   docs/models/operations/list-client-documents-security.md:
     id: 008e14cf8624
     last_write_checksum: sha1:23497b025555753b88f8e2f983f6bdd4635081af
@@ -1428,8 +1493,8 @@ trackedFiles:
     pristine_git_object: c1cd36949909472db1a6b86b171e981ccac64f7e
   docs/models/operations/list-clients-response.md:
     id: c585a0f48e73
-    last_write_checksum: sha1:5063acbdfc6d74751c85acc3e7faaf77674510dc
-    pristine_git_object: 9646c999cedd9b8b7112990d218d54dca6e6f0a4
+    last_write_checksum: sha1:1fe8495d144d49c6d0a373946673fee37797a0a4
+    pristine_git_object: 7503bf5810623be89b575f5d25c7af5de39daf20
   docs/models/operations/list-clients-security.md:
     id: 2212508a126a
     last_write_checksum: sha1:92ab8f0c9ad474d246e276449741c268dcf606e0
@@ -1444,8 +1509,8 @@ trackedFiles:
     pristine_git_object: 0cc4f320d05ab6b24e3114c834b050f112231780
   docs/models/operations/list-contacts-response.md:
     id: 3bc4f1656868
-    last_write_checksum: sha1:44ef600cfeca417191db04d2713c46d67998c3f8
-    pristine_git_object: 3e4e3acd26ebcd80fffd8f024f1fe1441e7ea77b
+    last_write_checksum: sha1:7c9dd46d68e07078708ba2fe095f33e5689ac00e
+    pristine_git_object: 46889156bbc13dbca962b85c6e0fbd4ca9ed797e
   docs/models/operations/list-contacts-security.md:
     id: 2b32a7b4bfac
     last_write_checksum: sha1:8cb4ce073315f6101e6119940d0423a5b337cd0d
@@ -1456,8 +1521,8 @@ trackedFiles:
     pristine_git_object: 1d2d3bf936518c8833d0f35e9b05d872a17e9d76
   docs/models/operations/list-contracts-response.md:
     id: 4e9a005fc1cb
-    last_write_checksum: sha1:29bc4d62471a8279b35b2c2458adf0acc1e0ca55
-    pristine_git_object: ade5a05b091dc0a397742fe4d43e7ec5b9c0ab65
+    last_write_checksum: sha1:09b9431b3b99e7735473c40a658a11b1da1a6964
+    pristine_git_object: edb653395c692e984743546ed9806a5234792f95
   docs/models/operations/list-contracts-security.md:
     id: 2e027654288a
     last_write_checksum: sha1:cffac26bce9b2ec6eeff5fa0a2fcfea10eccdc41
@@ -1466,14 +1531,30 @@ trackedFiles:
     id: 3efedb5249c3
     last_write_checksum: sha1:77e8a9dd65bf8cc6e83d7d54399c5f565929d23e
     pristine_git_object: cf432988496860d9e75b752a0f8b10cc4ddb0ac3
+  docs/models/operations/list-credit-notes-request.md:
+    id: 2423b6f6af42
+    last_write_checksum: sha1:c9dfd061cc87766adfa3ed00d714004ac9634d1b
+    pristine_git_object: 84c7022c8eb1e95cd73dccd3b4260409389a1c7d
+  docs/models/operations/list-credit-notes-response.md:
+    id: 0b48520aa24a
+    last_write_checksum: sha1:3051ff1d7701503e9f51d30b21179b3c01068604
+    pristine_git_object: 88391d21d0ce384a2ffade47a49c91ebcd205798
+  docs/models/operations/list-credit-notes-security.md:
+    id: 7a4b1b707bca
+    last_write_checksum: sha1:8759444cbd9f32c953fb4c0c77cc5dd35421cab8
+    pristine_git_object: 401c93ab9540f997522b488199a29ec447cd3242
+  docs/models/operations/list-credit-notes-status.md:
+    id: 05982b42dffb
+    last_write_checksum: sha1:6a7d6e0c6acf80b78ff31602bb6a275b0f9adc9c
+    pristine_git_object: 66ae9b625d5c3673873ba8b716096ae3c9fa8a7b
   docs/models/operations/list-document-versions-request.md:
     id: f7bf97bf56a3
     last_write_checksum: sha1:18baff26d481193f81278f1a41bb5dff5cc6e0e8
     pristine_git_object: 2827767ab5d2bbc6ac92a9b76709557e78ac58e3
   docs/models/operations/list-document-versions-response.md:
     id: 3500bbc130b9
-    last_write_checksum: sha1:736dd971fbaa8f1065f3fcaaeedfa29d26c87525
-    pristine_git_object: fb868ffd7af5589ef626f57def2fe832148dfdfd
+    last_write_checksum: sha1:d9323c9d90a8a880e64fa491b4c30a076516ba54
+    pristine_git_object: 3498c9cc57bfc46e9aafa392538fb854c4d73a99
   docs/models/operations/list-document-versions-security.md:
     id: 917bd2b05589
     last_write_checksum: sha1:c09ede2d3bfbe61ba354305ef06cf20ea4a6bbb2
@@ -1484,8 +1565,8 @@ trackedFiles:
     pristine_git_object: a3675c36e78f398ee14b71f026c6e1258d6a9898
   docs/models/operations/list-event-day-vendors-response.md:
     id: f5a35d63ae8c
-    last_write_checksum: sha1:f0828f9b0755cc85e1750c017a5e1faffd59840d
-    pristine_git_object: e640bb5686ec2a40b1cbe29c0ca8231a22764551
+    last_write_checksum: sha1:d2229b41710572baf52ca408ba5df11e2b15e265
+    pristine_git_object: 8ee30151328ef35004c65bf5a1770f97d28c551a
   docs/models/operations/list-event-day-vendors-security.md:
     id: d7d88c836151
     last_write_checksum: sha1:1fe9b46a573a1519f7338358de33433c30bb5b48
@@ -1496,8 +1577,8 @@ trackedFiles:
     pristine_git_object: bfe61579ec8ef31f4630ce955327786473dfa166
   docs/models/operations/list-event-days-response.md:
     id: da1a75f93adb
-    last_write_checksum: sha1:af68d9ec73acb725657e346f5aacc554d5c2eb86
-    pristine_git_object: 2710a58d5155218ad8245080ecf56795793259a7
+    last_write_checksum: sha1:196afba5a20b12743aa9e1cb2afad26f1169e3c1
+    pristine_git_object: c004be3aec9224321f7e9d71cd080d934e91a9ca
   docs/models/operations/list-event-days-security.md:
     id: 233976b51142
     last_write_checksum: sha1:891330f0a67c40562c1c431ff58fd37103af3852
@@ -1516,8 +1597,8 @@ trackedFiles:
     pristine_git_object: 6bb41f4bf8e42fba79935500110fcaf7accbdab6
   docs/models/operations/list-form-submissions-response.md:
     id: b7fb68b52fac
-    last_write_checksum: sha1:452c8ca01ee3e2b0f93bfb118559e0d37c05f04a
-    pristine_git_object: 14a499f80ccf255e6535d56159fe48b98236634c
+    last_write_checksum: sha1:5268273f67c0f9af236221c7d2e6f150a78f56ef
+    pristine_git_object: a5b072ad94436bc1ec3e1732a2874470e749ef39
   docs/models/operations/list-form-submissions-security.md:
     id: ee29b6fc90f2
     last_write_checksum: sha1:c60f4fa805cf967f76959e8069d8043e6bcbaea8
@@ -1536,8 +1617,8 @@ trackedFiles:
     pristine_git_object: bcf3fa327e7b1164de1a6c38b16a72ccbbdcc9d9
   docs/models/operations/list-forms-response.md:
     id: 4d864a20246b
-    last_write_checksum: sha1:62fef291a79a4d8d5f8134605dcb7e5c0d0fffdc
-    pristine_git_object: ae6e8e472871108cba236e6430d6faf6704e2d62
+    last_write_checksum: sha1:bd58dbe1891af917e9a2ce2e8df3e2a683ba2385
+    pristine_git_object: 70b6ed1bdb508cdd81cbea427689d9ef25581a50
   docs/models/operations/list-forms-security.md:
     id: 5a4972da5fe3
     last_write_checksum: sha1:4f05a6cbbc46c1394c6df6957c2749209bfa1753
@@ -1548,8 +1629,8 @@ trackedFiles:
     pristine_git_object: 72d7dc7835b3705d72301df76169053f4eea735c
   docs/models/operations/list-invoices-response.md:
     id: 9ead79c8458b
-    last_write_checksum: sha1:e2416795ca0bfd05209347835b06930754c2fadb
-    pristine_git_object: d96e19f7ccb913d36c9b17ca0b621c681f501d7f
+    last_write_checksum: sha1:8ab74ab9393d5acb973ace469e658b3ab04f33f0
+    pristine_git_object: 4641ce53b217ad513aca390b168a9e530a221392
   docs/models/operations/list-invoices-security.md:
     id: ca76fc53aec6
     last_write_checksum: sha1:910b13f80f6cfe42f8619cc0cca775f947e3a101
@@ -1584,8 +1665,8 @@ trackedFiles:
     pristine_git_object: 7075b61ff2a4a604cb5a9ff8fc6263a13480099b
   docs/models/operations/list-payments-response.md:
     id: 5b29ddd3ce8e
-    last_write_checksum: sha1:b16689dfd4d7d3399fefa7023f2dcb36895d68a9
-    pristine_git_object: 0da58d9dd4efbddc08fe459b7287e2851a30f25e
+    last_write_checksum: sha1:127a0eb4c5a5c1cd471aa38d6e3cc5fcee28d249
+    pristine_git_object: cf7cd3acd6624f58e5eaa2a618ba393337aa7493
   docs/models/operations/list-payments-security.md:
     id: ae595ad80fdd
     last_write_checksum: sha1:4511436e9ec8e406811955eb3631c9e0a2670a72
@@ -1600,8 +1681,8 @@ trackedFiles:
     pristine_git_object: 627dff8d4ee19d052c0f41aad7af0fb1c4524bc8
   docs/models/operations/list-payouts-response.md:
     id: 2a1b35aaa11d
-    last_write_checksum: sha1:4f3d73d8664c0028b4b4f85d7e4c613691290f98
-    pristine_git_object: d219e7f03a3fe859c652a18cf5437e470df05767
+    last_write_checksum: sha1:ca022ac8b3a8ae3973ee576fd4c66f3307244b0a
+    pristine_git_object: 371c38beb1a3fef3ad4a48bd9c9858a86fa2b2ae
   docs/models/operations/list-payouts-security.md:
     id: fb36204b1d45
     last_write_checksum: sha1:5529a91e3fbf6ef4dd551b7413c3672a93b8e42a
@@ -1628,8 +1709,8 @@ trackedFiles:
     pristine_git_object: 49c3bd55d845cfc5f87cd9689c00fbc915ef08c6
   docs/models/operations/list-projects-response.md:
     id: 213fec86e070
-    last_write_checksum: sha1:bac63562501ab7e872a08f0980c882625abc25bb
-    pristine_git_object: 9aa296574f6904dc6d8edc0dcdd167057bc51266
+    last_write_checksum: sha1:b44b979c2d98a8c8e2905c1416f51304eaa871fa
+    pristine_git_object: 54c6fb8913d0e293b871eb665b55dc9e169aa37c
   docs/models/operations/list-projects-security.md:
     id: 2811e53dd7d4
     last_write_checksum: sha1:336e0ce64959638f9e37ef4dde8cb8283f44f189
@@ -1644,8 +1725,8 @@ trackedFiles:
     pristine_git_object: 0970dcecbc552be9e540ed40bc075025bf5b7954
   docs/models/operations/list-sales-response.md:
     id: e70a0d072c17
-    last_write_checksum: sha1:cee6dff354ab72b5e7f0a4e5e26ce829774539e2
-    pristine_git_object: a04e63f40eaefb98be50cf756bcdf7a191f89062
+    last_write_checksum: sha1:1b7bf658c0cedfa637da89bbefaea7c4d33c3b6e
+    pristine_git_object: 4106190973bc52c1c15d8bff939f1ecd0ccb0097
   docs/models/operations/list-sales-security.md:
     id: 12cf900ae5e8
     last_write_checksum: sha1:cfaa952ddc4a11ae657371f5a2134a619d81dc4a
@@ -1660,8 +1741,8 @@ trackedFiles:
     pristine_git_object: 7f89ea08220fa6b227ebee5bddd905897a9211d8
   docs/models/operations/list-time-entries-response.md:
     id: 2a83ec2e0ec3
-    last_write_checksum: sha1:9a124ce89a758add8b471f4a4fc72c08a911abc1
-    pristine_git_object: 77871a4dc96539068eca80a37e72d3efe20522c6
+    last_write_checksum: sha1:02877c9ddd88e13cfd45e27c028c48c9f32a16ec
+    pristine_git_object: b030eb9311ed567e85556017a29cf2cf4b909d4f
   docs/models/operations/list-time-entries-security.md:
     id: f0a019fda4ad
     last_write_checksum: sha1:c068288a948c710f7736a94f5695779d2456a434
@@ -1672,8 +1753,8 @@ trackedFiles:
     pristine_git_object: 9ecfc7944786c0f3e0446f4b210d7a62a543f764
   docs/models/operations/list-timeline-items-response.md:
     id: fc980df7cc9a
-    last_write_checksum: sha1:15bbca96bd731305de894ac0434544e2af26ed5b
-    pristine_git_object: e9910857947e6d32ed2896c4a69b25380fb14ac5
+    last_write_checksum: sha1:c126c55895a013a17929acb6814c7d18a4c88f80
+    pristine_git_object: 35e874f686975f6ccba01cdba704cb451e27c64f
   docs/models/operations/list-timeline-items-security.md:
     id: 060d011ddab9
     last_write_checksum: sha1:2187170b8031aa475baa41dcfbd13adf3cfed9a7
@@ -1710,14 +1791,18 @@ trackedFiles:
     id: 6d7b05ba8e58
     last_write_checksum: sha1:f0386554f5a794c5ee65010051c6b18a8ac678d3
     pristine_git_object: 2cac347b2e00b1d98269ac579e4b09ff789c2365
+  docs/models/operations/list-transactions-direction.md:
+    id: 2ededf6f38df
+    last_write_checksum: sha1:1634f7707ea928251b3f9f94cd6e2a8b6c532dca
+    pristine_git_object: b5d0b09382dc34cd11c5ca2e3ceb94e458f078c4
   docs/models/operations/list-transactions-request.md:
     id: c107db81f868
-    last_write_checksum: sha1:62021f5b7c13310b14be0dd4f443c450bbcaa4f8
-    pristine_git_object: d33ad4661a8f86d6c19ea500e21281f05cdbd458
+    last_write_checksum: sha1:5ec041f375479287d8fdc7d6d4652188086aea8b
+    pristine_git_object: 87f690230fd74f4559362e15ecb954db85f051d0
   docs/models/operations/list-transactions-response.md:
     id: b5238ef30e07
-    last_write_checksum: sha1:326023b51258bb0604d3ca2c6436e6e114dfc96e
-    pristine_git_object: b05f9f78519ca0508921693e946f9912d016f36c
+    last_write_checksum: sha1:54dd4e977d35fa098e48e0e1ecb336a5ac48b401
+    pristine_git_object: 0eca66b4be4975185fd9dc4c2779aa080c5f962e
   docs/models/operations/list-transactions-security.md:
     id: 421c93b69bb8
     last_write_checksum: sha1:c10a431b46bbbc04e7003a276d39b501ddb8fad8
@@ -1732,8 +1817,8 @@ trackedFiles:
     pristine_git_object: 187fca65e7c18d59c52994cc3d3a48b6adfcaddd
   docs/models/operations/list-vendors-response.md:
     id: 570a2b53d547
-    last_write_checksum: sha1:ce7a85c4c7c9080c66154eb03dd973f5ef9631bc
-    pristine_git_object: d3974fc942636611780015a7bece5e775f986f6a
+    last_write_checksum: sha1:d6065329cda3eab9356fd2eda9de3a14684b0fe1
+    pristine_git_object: e239e1dbd52ceb9f0a16ed8e100f7d71d1921991
   docs/models/operations/list-vendors-security.md:
     id: 478a6ac248c3
     last_write_checksum: sha1:fd429d0f185abeb5d788d0499a121c02e62c4511
@@ -1748,8 +1833,8 @@ trackedFiles:
     pristine_git_object: 7f65ce4592e5024fd0188842ba32ae436a1c240a
   docs/models/operations/list-venues-response.md:
     id: 9de0d6f31b4d
-    last_write_checksum: sha1:e6e9763860d5b3d9d4dd405a2307f554a21b5334
-    pristine_git_object: ffcd22a17ea22197aae43230601e48787fbc180a
+    last_write_checksum: sha1:93cd4076ebf465bf45f6022c309e0f52f0a58227
+    pristine_git_object: 4af80866b549a50a63ddecdd4af481fdedee4baa
   docs/models/operations/list-venues-security.md:
     id: e21a97eb44a5
     last_write_checksum: sha1:f8e2e6cdc6726b6407e035642ab6e9b90c2ef37e
@@ -1760,16 +1845,16 @@ trackedFiles:
     pristine_git_object: 4a4d07b7f1713481050faf6c1a8a1295ab39b76a
   docs/models/operations/list-webhooks-event.md:
     id: 36b4a6b58338
-    last_write_checksum: sha1:a60dd1ae98af9c98ad1082d40f04052b1eb6ec6a
-    pristine_git_object: 4c783625f4ab65118a6d088b9b79219215fd8a5c
+    last_write_checksum: sha1:8e8a102712e429b14b4997b9b28b79f478ebf3b6
+    pristine_git_object: f9075e94b583f5a6f68d11c05ed581f59ed9b00a
   docs/models/operations/list-webhooks-request.md:
     id: "63433497e164"
     last_write_checksum: sha1:af459bc6c4954ccf7ed75ceb1cad0bfc251fa92a
     pristine_git_object: 618ca746a8b43f485053fbefdcd49d4ba7bac4c2
   docs/models/operations/list-webhooks-response.md:
     id: aaae4602b3c1
-    last_write_checksum: sha1:24ffdabffdc2369d5408654bde42e6a1a33ff1d1
-    pristine_git_object: bae60834b3fb000b0213b965b12edd563e21818a
+    last_write_checksum: sha1:fc268a03969f8f44536711322e945eb6c6e059dc
+    pristine_git_object: 0db22ab893c20cf7f3ed5e321d526e69ec57eac3
   docs/models/operations/list-webhooks-security.md:
     id: cb22493c399c
     last_write_checksum: sha1:ab5ceddedff165fa970f699201dd46e00df5a456
@@ -1810,6 +1895,10 @@ trackedFiles:
     id: 6d33959fa95f
     last_write_checksum: sha1:ec3a2343098ddc24a9ecbb7e14b4eecfe4f046a5
     pristine_git_object: fb1708df45698a39f87a721a4d15ef5550e88ac2
+  docs/models/operations/preview.md:
+    id: 93e35c63fff3
+    last_write_checksum: sha1:7a99642197d3bad6e8c7d533005dd9d82151a2d5
+    pristine_git_object: bdafac55931cea9cc61e8f269fa7cfd7a6c52900
   docs/models/operations/read-plan-kind.md:
     id: 1d28fd46f0c1
     last_write_checksum: sha1:5f6caca49b285fe7075f4b7299d1898278c11cbc
@@ -2068,8 +2157,8 @@ trackedFiles:
     pristine_git_object: 43f345cabd7c6eecea8eba433349036a08d82f0e
   docs/models/payment-list.md:
     id: 9e3937040839
-    last_write_checksum: sha1:ed7cbaf34d242171a84c21cbeabaa956da4dfb4b
-    pristine_git_object: aea240be42b859138f987e651cc496173cff72d1
+    last_write_checksum: sha1:e31273055cd87486b47c44bf7f04541f15ed071a
+    pristine_git_object: 06349fdbb62292661a5a102edb012631f813175e
   docs/models/payment-method.md:
     id: 06e1787b2f79
     last_write_checksum: sha1:eacd0aea1d5338ed36f5f077990deb3116e6472d
@@ -2088,8 +2177,8 @@ trackedFiles:
     pristine_git_object: 1aeb0b292d41e0c29d45c514602cf813f2f078f7
   docs/models/payout-list.md:
     id: df5a22c1aed3
-    last_write_checksum: sha1:353fd1c2191d5599e2a486db773ce2828196a790
-    pristine_git_object: 3e59c1128f83300654f2694bd1845cfee3345bd2
+    last_write_checksum: sha1:8bf0bbc75975356ca0bb5808b6b211b0cc16fe4c
+    pristine_git_object: e96cbef4eaedd49e3529e7861a3ce2f55fefd396
   docs/models/payout-status.md:
     id: fdef44838ec8
     last_write_checksum: sha1:86d9e01e96a40663178f95114a3ac43fe74e0125
@@ -2112,8 +2201,8 @@ trackedFiles:
     pristine_git_object: 78a022b090f450cc5cd90d3b36f31dab6629c93e
   docs/models/project-list.md:
     id: a6d74929bd7e
-    last_write_checksum: sha1:5cae0d946bdc71e9c46de623e12255f35470bea6
-    pristine_git_object: 98ee8ae15853696bc342117cbce45b967d91f372
+    last_write_checksum: sha1:4e0ad839eb02a89b9a54ec45e12091c62f30696d
+    pristine_git_object: 302259578c9ece6035a80144e7c96d222acde5d5
   docs/models/project-plan-read-coverage.md:
     id: ad64bf2f59b6
     last_write_checksum: sha1:b772bcfd2e0d8d337e0682d2a24341fb4416a1b5
@@ -2152,8 +2241,8 @@ trackedFiles:
     pristine_git_object: 8d9d7ee7081aff65e18ac0a4dcbce2458fc220bf
   docs/models/sale-list.md:
     id: f463c884bbfb
-    last_write_checksum: sha1:0a9f188fb953b0193fae0b0d1856ad321ce59e12
-    pristine_git_object: c9774a4af2739686fe1f10781c00eb47f9ccc024
+    last_write_checksum: sha1:c1830ec586bae6618af287cd6c97b5a8790521a5
+    pristine_git_object: 4ef64a95e3c2f8c8ce5c9502345dc344141e5a40
   docs/models/sale-status.md:
     id: 3e045fd82e15
     last_write_checksum: sha1:d9549ff93e114cda7cce56170209bb024312c407
@@ -2196,8 +2285,8 @@ trackedFiles:
     pristine_git_object: 65592cc9e6f48e8783db4ef0fdcefe12b4ebef06
   docs/models/time-entry-list.md:
     id: af2c626090c3
-    last_write_checksum: sha1:e5ff89a7d2520732212c289a41d40825764daea2
-    pristine_git_object: 9ebccc6b963fe2a551cb525be4b284dffe32b405
+    last_write_checksum: sha1:d6f9887414e79ac5df0a940affd99f4f297fda01
+    pristine_git_object: 8f45d4b4a229ce4f9049e25aca4bba07a91d8d71
   docs/models/time-entry-rate-type.md:
     id: cf3a0d4f60b8
     last_write_checksum: sha1:60a065fb98e91b6e3148ab3046b192710b221421
@@ -2236,8 +2325,8 @@ trackedFiles:
     pristine_git_object: dca8bf558c41a100245b72ac82d9a3ef7dbdf02b
   docs/models/timeline-item-list.md:
     id: 2b53766fb308
-    last_write_checksum: sha1:f81de20c32af4ec2dd8ce8081f06fd3d32863141
-    pristine_git_object: 750df1161c8f0afec6d477325057004e404b0c3c
+    last_write_checksum: sha1:12def46a6093333ace178c9e860fe32f0b041e63
+    pristine_git_object: 3abe658b792ce1afe4597d04d55f95d6842be944
   docs/models/timeline-item-status-enum.md:
     id: c1b7e015b35c
     last_write_checksum: sha1:42ab8f877464d2c341fa0571e97229cc7186a0db
@@ -2532,8 +2621,8 @@ trackedFiles:
     pristine_git_object: 376fc35d1eb1ece6163e8291f51f8ff6657a14ac
   docs/models/transaction-list.md:
     id: 066c24ca89fe
-    last_write_checksum: sha1:af34762609f31be7dc372338222b35fc99e1f9d8
-    pristine_git_object: 7e113dcfe18f6da48fca22cb73c13909a3cb71f8
+    last_write_checksum: sha1:99dfa8afa8a1f6a9a2043067091b02a53cd9de53
+    pristine_git_object: dbeab6ebc5178cf2d5b2a14e88cb70cdfa010856
   docs/models/transaction-mode.md:
     id: f6833668a478
     last_write_checksum: sha1:7f55349914fc79d4b68e8e142470c10f9ef4ef60
@@ -2592,8 +2681,8 @@ trackedFiles:
     pristine_git_object: 639cf861b70137feaac0c299e1470183eeb2c4e9
   docs/models/vendor-list.md:
     id: 39b6a9ecc164
-    last_write_checksum: sha1:39aacaa6c6a73207e9acdc94c0ec864a9f316e57
-    pristine_git_object: f4b18e78db0a523fee204e53a5ed78ec5c7b2164
+    last_write_checksum: sha1:ae657b1746356dfcfc920402458831746098641c
+    pristine_git_object: 18b68ea4c5bab5c233f9bfc595e8fbc3526f161e
   docs/models/vendor-rating.md:
     id: c316bdbadd97
     last_write_checksum: sha1:1f9fb3e09c0ced9274431cc3a368b4df115d8e9b
@@ -2656,8 +2745,8 @@ trackedFiles:
     pristine_git_object: 9b426bcce736699002ddf2c706c8c2305379ea75
   docs/models/venue-list.md:
     id: 1390ca9b379b
-    last_write_checksum: sha1:63c9de9a77555979e4e3fba496626ce0b314e7d4
-    pristine_git_object: e54889f54701172c88e30e7ef3f345f38401c7e1
+    last_write_checksum: sha1:9bde7f1f6571bfbe00713f470f3967af99338669
+    pristine_git_object: 793ecb769911564f325579e53f597d18b724664d
   docs/models/venue-space.md:
     id: bc26c429bda9
     last_write_checksum: sha1:7e0a17251b89b4b247e044373067525443d6c5f6
@@ -2696,36 +2785,36 @@ trackedFiles:
     pristine_git_object: 8cd4dc3eb00254cff6d56304eb8e4927186a7061
   docs/models/webhook-create-event.md:
     id: 76ced2e825cb
-    last_write_checksum: sha1:65c91eee04f36b96ed6bc1ce3be11b2050d64405
-    pristine_git_object: 8b5bda9304c0bb20984f72b7a119c38e31d07579
+    last_write_checksum: sha1:2af56da8b099f5925365095b6d5706ac482cda61
+    pristine_git_object: a0c36851a155a9c81e7b90b0aee9e1a41f3c518a
   docs/models/webhook-create.md:
     id: c5c48e547f4b
     last_write_checksum: sha1:f4fa63bee57468744030fb6e51ecb76705283607
     pristine_git_object: 70e1db5ca516bf47899cde50b32011c57ec15da6
   docs/models/webhook-event.md:
     id: f525134aac0f
-    last_write_checksum: sha1:ab0d83b6c62d744e621dbe1eae7fdac6084c4ced
-    pristine_git_object: 16df8405f5e38160da0904537073ec0453cdb838
+    last_write_checksum: sha1:4466780fabb894402345f18ce31665115ddedf8c
+    pristine_git_object: 5b5ceccd23b7d7045fc304fc7a5319438b336a6c
   docs/models/webhook-list.md:
     id: ea2a6077c7d9
-    last_write_checksum: sha1:64aad7562de562a6958c0b411a18e84e0fd58ab9
-    pristine_git_object: 134f264bb0c816473d623b5fa256608ebed416a7
+    last_write_checksum: sha1:0de33fc246b300a3caa2aab262b0efeda421a6f0
+    pristine_git_object: 9d043b3258f458bc0fa63f4a52447c318c4f4d50
   docs/models/webhook-source.md:
     id: 2ca62536079d
     last_write_checksum: sha1:f219b54a8056e0f61ac7724601edab2f516984a2
     pristine_git_object: bdd0aff6271b2f1e136a2bc69be447a940390014
   docs/models/webhook-update-event.md:
     id: 0882ab64cbe8
-    last_write_checksum: sha1:9cf2496e072d10c47c949b03c9a1e0ab9b094f25
-    pristine_git_object: 29f3f6d4218f80cda90495eabed6ac3e15ce0141
+    last_write_checksum: sha1:e8700e5ba3f6a1ad81ccd22d82a719342acb3f1b
+    pristine_git_object: 0927c0317b9991e0d7e65188cfafc47f6108d129
   docs/models/webhook-update.md:
     id: 3bfbe2d2b64a
     last_write_checksum: sha1:64e7a202dded3c469868e95539936e9e48a5e872
     pristine_git_object: 0d6a4f7253cdd6571923b396dada5e50f28cb7af
   docs/models/webhook.md:
     id: 20220f003054
-    last_write_checksum: sha1:569ceaf3dbab7107db86c05c358435f369c16c4d
-    pristine_git_object: 79619c9d52b36055a8ed49233121fd9bfb8fa9ea
+    last_write_checksum: sha1:b090cadd416d6ba656800d083f59672fd32cb80d
+    pristine_git_object: a8eea46a32d9b4ccfb72a9ba4991ff2ebcc7bb5c
   docs/sdks/calendarevents/README.md:
     id: bed80efa25ed
     last_write_checksum: sha1:b10ed0b30f9e51f14ec18b9caf316a8e1712bdef
@@ -2746,6 +2835,10 @@ trackedFiles:
     id: da897d096992
     last_write_checksum: sha1:70b9314c4665fd54d7c503d3e17d62112a5f7e53
     pristine_git_object: 59b951ef69bcda39366009f883342ef6a60b3c1b
+  docs/sdks/creditnotes/README.md:
+    id: 2d6d27cce955
+    last_write_checksum: sha1:1ad8ccd5d760f1606698bc5eb04b2dcbd4422285
+    pristine_git_object: 90161c1742355ce922af4052bfa6bba6742b8fa5
   docs/sdks/documentversions/README.md:
     id: 87ef6269fb10
     last_write_checksum: sha1:4bd5eebd8307a4f66936176d818ea2e225d7d8a8
@@ -2820,8 +2913,8 @@ trackedFiles:
     pristine_git_object: 722168ce5ad9adb23fa4bea6ee2d9d4b0241c707
   docs/sdks/transactions/README.md:
     id: 85592abe3c6b
-    last_write_checksum: sha1:df77dd6813df85caf5efc6703db82d1a63ef7796
-    pristine_git_object: 08a262a66fae89181eaa59bb33b6adcfb77d8455
+    last_write_checksum: sha1:3e9a7a0728597ea2e0e45135f9a59cef12e5e028
+    pristine_git_object: 6eceaf29809057d70bbc9884aa520dd7c8d82105
   docs/sdks/vendors/README.md:
     id: e074853ab7b5
     last_write_checksum: sha1:790300d1d7a3560f921c0918ec5de39c7af83118
@@ -2846,22 +2939,22 @@ trackedFiles:
     id: 9d0f69d6e677
     last_write_checksum: sha1:55f31804431dbaf520d9646bc798b927bafd33ec
     pristine_git_object: 4154ebd2ece329b2512fdfb4340808e4178e0a8c
-  examples/clientsList.example.ts:
-    id: c8ac9e6b4d36
-    last_write_checksum: sha1:e09ed24f542066405f30977d6aeacfca7f645a88
-    pristine_git_object: dffc82bede5f17ffa425c962c7284071f230b18c
   examples/package.json:
     id: c1d7b0ec8e7e
     last_write_checksum: sha1:ad0a6251d07f8b4f0ae285b38f1d4cccdb786c4b
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
+  examples/vendorsList.example.ts:
+    id: e4cc8c09a502
+    last_write_checksum: sha1:3ef1715caafcfae15784d0b85c3112e3ea986750
+    pristine_git_object: bf6d8c43a1802f62731506a78fee00ba92be3c29
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:5348a2ac59de75d3b63c33e6f206c06528c9c39e
-    pristine_git_object: 8a306d6373ee3c5ff04669cf7e4270c08ee8833c
+    last_write_checksum: sha1:26a7d56325f50e4dc31749ca19179aad60601bd1
+    pristine_git_object: d143eae35ed9ff52e5eadb279f8879a8ea7be31a
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:5d04720ab2a1cb11e5048b9c2405ec98391f75f4
-    pristine_git_object: c30d49816d17853f5ea2e30ef1ef0cf2e0b756f1
+    last_write_checksum: sha1:0db8fadae93f80067f8d76a3168ed70ce434fc22
+    pristine_git_object: 40d0ab04e205bf7c1cce36815c3ae6550b1c3990
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -2966,6 +3059,14 @@ trackedFiles:
     id: 2e83ffef6f75
     last_write_checksum: sha1:843d809f05ac5be3c0e69baeaecf959732105346
     pristine_git_object: 7f8702a9ba476a5e33015ad539083391d3c74bb0
+  src/funcs/credit-notes-get.ts:
+    id: 2af9c5e3e1a2
+    last_write_checksum: sha1:fcf80a40e0bac6732f07b27b3a10d9736534b512
+    pristine_git_object: 2d52d2b3d5c8c95885ef7520b969e2eaf17f42f2
+  src/funcs/credit-notes-list.ts:
+    id: 45cb4a9e3f77
+    last_write_checksum: sha1:076da3e4b3e454aa371390c4087409ae9d5752cb
+    pristine_git_object: d6a577b554825c438b311a8df6ca3cb55d84876c
   src/funcs/document-versions-get.ts:
     id: 724bc003526b
     last_write_checksum: sha1:4cbc2ecf2788d7374de98062e3137e9049e9ddde
@@ -3252,12 +3353,12 @@ trackedFiles:
     pristine_git_object: 3380cb253299c089d76731a304ffe1eeab879983
   src/funcs/transactions-delete.ts:
     id: 4edc4df50808
-    last_write_checksum: sha1:a5b179b75cc1d5dd5de0dae38e763f3b3428aaea
-    pristine_git_object: 4f2ae062417a6b28d1e4000ff2c7c85d945c5da0
+    last_write_checksum: sha1:a1d6831e1df5655f955409190fd0d5e99ebfa1f0
+    pristine_git_object: c673e5c7dd5f70045aa8b737ec1da4f27b3a4de9
   src/funcs/transactions-get.ts:
     id: 235a75e36aae
-    last_write_checksum: sha1:2b5f38d99a80c5f9a933feadbdff93b0d483ee0c
-    pristine_git_object: 2a3366acc48f93bb66b2fadbcf012cfbdd000e9e
+    last_write_checksum: sha1:707a623757fe716d41b11d6b2c404924b912427e
+    pristine_git_object: dfe2c55108fb4b1a67d6ff1c6f702989ec508cb3
   src/funcs/transactions-list.ts:
     id: b41405e10f47
     last_write_checksum: sha1:d7713f0918e59bce5edd1d8fbcdd5443c6ae6728
@@ -3348,8 +3449,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:b5be8b8dcf729eac30b5044909685428141aba5a
-    pristine_git_object: 50fbf1e1a8d5e095d203688ea3e35a1b0d36f3eb
+    last_write_checksum: sha1:544f2c7302057efdea005f1d48e3da1595784501
+    pristine_git_object: ca7458a1292abaa69edea7f960ab24319597498e
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3400,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:8a2de6bbe43b315c016ef73c123fd2b2aa769faa
-    pristine_git_object: 5f7143501cdd07993c54044f4a6b5138b74a3726
+    last_write_checksum: sha1:44d7f3a145643c40b842d431457fb1f1f589a44a
+    pristine_git_object: 1d5c1ca4427346eda4d634fc7ce9f887c63e5c14
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -3494,6 +3595,18 @@ trackedFiles:
     id: 852c4bf01fc3
     last_write_checksum: sha1:b7507b22e2f7e4a7e3acb5eb9761478b8e993417
     pristine_git_object: 72aec5f5a304bf93316d3a54895ac996c70493ed
+  src/models/credit-note-detail.ts:
+    id: 757f44d7095e
+    last_write_checksum: sha1:183e118639a609fa981939334ac7f23b6bcb0bfb
+    pristine_git_object: c5076099782b1629995c45292808dc62195bac36
+  src/models/credit-note-list.ts:
+    id: 048389bc9872
+    last_write_checksum: sha1:ab795861b7211c71b6108921a9ebc767c990ad78
+    pristine_git_object: dd792046b1b24978e781c7e291d697a6243c9bcf
+  src/models/credit-note.ts:
+    id: f8ae22e03280
+    last_write_checksum: sha1:7b445715d296e0a1a7a853c69c2adc6450c8dc14
+    pristine_git_object: 2b8be8a6b4870db4a64fa04b35454c8a554d557e
   src/models/document-version-list.ts:
     id: e6d0242afc05
     last_write_checksum: sha1:809bf91fdcc5ff895da92c21cf965ceb4fd715db
@@ -3504,8 +3617,8 @@ trackedFiles:
     pristine_git_object: 182cea5fa7209e0a093c9b3e60e4ad6e1eee4095
   src/models/errors/api-error.ts:
     id: ee8983319270
-    last_write_checksum: sha1:1836264077c60d536062793b520891c67c5d487b
-    pristine_git_object: 334e8ae5b77b9ef530e7b044934d0c8ee6614932
+    last_write_checksum: sha1:5f10122fb5637184bf3c1bfd980a4d5a399e54af
+    pristine_git_object: 52c0acf27f1dcf65522564a7dc807b5b2062eed9
   src/models/errors/client-casa-default-error.ts:
     id: 55a9c1b85b60
     last_write_checksum: sha1:bbf5212419e13a928f8f371c85f5870517faefbd
@@ -3514,14 +3627,18 @@ trackedFiles:
     id: 4c365c7a23db
     last_write_checksum: sha1:dca217cb02dd92fd9c788074b2552e32c41effda
     pristine_git_object: 252672755266503a490304dd79c014878e22ddfd
+  src/models/errors/delete-transaction.ts:
+    id: f8f6254ad10d
+    last_write_checksum: sha1:282a8c596369ce4e43c092d31cf419e24e60312d
+    pristine_git_object: feb5c7b1adeae13680050692875925f86c20f534
   src/models/errors/http-client-errors.ts:
     id: 08390231aab8
     last_write_checksum: sha1:994ced121c54fecd0af038ccfb7855fbfd3868ec
     pristine_git_object: b34f612124c797c2a1106b9735708f679a90b74f
   src/models/errors/index.ts:
     id: c4e22507cb83
-    last_write_checksum: sha1:7cccf3043cc2f7e06fc2409d207d143558a5b823
-    pristine_git_object: 4f5b404af9a4d16763c825e6ad36e127115d5458
+    last_write_checksum: sha1:71e1b2f85ae06add6bc10ad80b88e3e852f56ac5
+    pristine_git_object: ebda40fb341de28b79c395a1faf0444f93fff215
   src/models/errors/response-validation-error.ts:
     id: a6ce701a9571
     last_write_checksum: sha1:bb922d87e0890bd36eec416b079f1579faa088b9
@@ -3596,8 +3713,8 @@ trackedFiles:
     pristine_git_object: 79531298413a931044b350d0a24f2b176f7b5c75
   src/models/index.ts:
     id: f93644b0f37e
-    last_write_checksum: sha1:ca6fd8311b0719f1fbdb1551c93c7bc170e51827
-    pristine_git_object: 909e6cd65815bb073ecd435dd12eb870f266f875
+    last_write_checksum: sha1:50ed3185c7b15268c0cbc9de994f03c015177344
+    pristine_git_object: 0bf47103c8c29c95bd7de1f40ef4c50aefadcd65
   src/models/inquiry-create.ts:
     id: b8f2cb1f3dc1
     last_write_checksum: sha1:fae38de2d2964aa6bf8cfe7540c30afb202db1bf
@@ -3624,8 +3741,8 @@ trackedFiles:
     pristine_git_object: 9f5f2059832be93c3c464ef879c0ce6943a4c6db
   src/models/invoice.ts:
     id: 1c5037fcdce9
-    last_write_checksum: sha1:072dd8148231cf9fd7d7d2e43ab88e8c33631cc6
-    pristine_git_object: d6e7397b730c917de174aa0622c7b69450475252
+    last_write_checksum: sha1:7600b5b4dcb11f1dbc6f00d217e5cc208ccdd519
+    pristine_git_object: cd9b8a8164e3dd11adf279e7196648f72a321f49
   src/models/milestone-create.ts:
     id: d75468b5a58a
     last_write_checksum: sha1:4f290303135d504fb5ac74622308d69849f62e13
@@ -3792,8 +3909,8 @@ trackedFiles:
     pristine_git_object: 6c533937e26dfd263f2608dc47a9b9e195e5bed8
   src/models/operations/delete-transaction.ts:
     id: 0790d29b0e48
-    last_write_checksum: sha1:b698ae39f59addcd4095e93f32444bc16cbd28ca
-    pristine_git_object: eb804792ed68496443179c3e8c1e5175950b341f
+    last_write_checksum: sha1:3c99c1e3e98d4dfd335713f2a8120c2ae036148b
+    pristine_git_object: 3b4339712c8ee3d37a3c28ccd1dd2d85c6f2d8ee
   src/models/operations/delete-vendor.ts:
     id: 20baddcd35fb
     last_write_checksum: sha1:8ed446e4cd0c4308f01706032b1d43c165ede8bc
@@ -3830,6 +3947,10 @@ trackedFiles:
     id: 3b87e63a6d32
     last_write_checksum: sha1:d3605b1342a4f53dc8fda27563be93b8674b679e
     pristine_git_object: 1c1585254b2d2b98d970441dd3601c0894f78b0d
+  src/models/operations/get-credit-note.ts:
+    id: 31ea829c1c5e
+    last_write_checksum: sha1:642c99be5749ceeca7c63d77f962ad32b817a731
+    pristine_git_object: 2c567503daddfd673bc1852417e5f26c46d9f0e9
   src/models/operations/get-document-version.ts:
     id: 82341d2cfe99
     last_write_checksum: sha1:3113985a8aca16f4dec4a1ed90eed2f3b2f8c0f0
@@ -3908,8 +4029,8 @@ trackedFiles:
     pristine_git_object: ec71b4716dcb18dc7a8be2447ce9ce2f83eb3dc8
   src/models/operations/index.ts:
     id: 0d9ffaf774d2
-    last_write_checksum: sha1:d2add723b17560c22f2ca7d4f3ed0cd9597aef39
-    pristine_git_object: 3d015d88a1facfeb33af26dcf7d2257ba4838c22
+    last_write_checksum: sha1:67ec0ddd876a5c62e6b804af6d741a8dfd504028
+    pristine_git_object: f3b4ae842095af761e3b449e92e0898d5a006de3
   src/models/operations/list-calendar-events.ts:
     id: e1d081b766e7
     last_write_checksum: sha1:7323f900691e594a71e6b68e57bdacf1e4dd5290
@@ -3934,6 +4055,10 @@ trackedFiles:
     id: 58e5d0cffd60
     last_write_checksum: sha1:213366441ee40e5362f56a2e55b98a9bafe8de9d
     pristine_git_object: 7f4b114e3f353dfa609b39e33240a6a4139ff0ea
+  src/models/operations/list-credit-notes.ts:
+    id: 7b44ef7bee34
+    last_write_checksum: sha1:3c8b9bd099d5b6e580f707279e81db37c4b20b8d
+    pristine_git_object: 10b8495913b893f1d4222b33c2858c839deaa108
   src/models/operations/list-document-versions.ts:
     id: bef5ed3c0203
     last_write_checksum: sha1:c7e9aabfd958af99333c423e8c15e04076b93f45
@@ -3996,8 +4121,8 @@ trackedFiles:
     pristine_git_object: 77e161f5ab933c5f6336e3300d1d98ce21c47811
   src/models/operations/list-transactions.ts:
     id: 1718a5e1265e
-    last_write_checksum: sha1:ce442013a1446943e8ee8436227906dbfe19adfd
-    pristine_git_object: 0ce6fe6fc97c84301bb54cb803daaf348dfb85df
+    last_write_checksum: sha1:af2fc09823c4e0b1bd5ad4098e5026da94c292bf
+    pristine_git_object: 121ef4ac33703b0702bd8545bbfec4983e4a9474
   src/models/operations/list-vendors.ts:
     id: 83f3391536e4
     last_write_checksum: sha1:9cd5aa5352327c3f4a7b6a7559c6c3bcc1591def
@@ -4008,8 +4133,8 @@ trackedFiles:
     pristine_git_object: afae9801d9edff83ee3e7d812c8cdeab81d2e35f
   src/models/operations/list-webhooks.ts:
     id: d3d3a6c70dcc
-    last_write_checksum: sha1:ee37cf05dd751b8ed9555576eb2558a5a6334dcd
-    pristine_git_object: 1ef24badf02724770effb9741b1df4735d483f77
+    last_write_checksum: sha1:2a5f7b876f9f2adb9b7177d042f9b1ea33100f64
+    pristine_git_object: 4cc8f8ce4911d1101f59765c5d5abb1e71c02e04
   src/models/operations/preview-plan-date-change.ts:
     id: 768e48d34f20
     last_write_checksum: sha1:553082cb07680b6ef59e22611c559c4a04c3fe30
@@ -4284,20 +4409,20 @@ trackedFiles:
     pristine_git_object: f17d7b7aff4f990d7e8c7db6a844ba5a78f99f00
   src/models/webhook-create.ts:
     id: ccfb5ae20b3c
-    last_write_checksum: sha1:229d699365b04668645808c98bb30ad1ee090bf6
-    pristine_git_object: 3aea4d1eef996b1108ed3944262e12ddd8bb1bcf
+    last_write_checksum: sha1:33f29976f9a7c9145801c45f1769ca3c43622a1a
+    pristine_git_object: 302aadb75db3869afa6d6486b0a290ced6ca5322
   src/models/webhook-list.ts:
     id: 3a817c970b66
     last_write_checksum: sha1:98eadda41415a757e7b7efe2673f5b04b8a21626
     pristine_git_object: a04cb8d4b5cad7678e7fc5bc6583823d92ceaf56
   src/models/webhook-update.ts:
     id: 4bbf1000a728
-    last_write_checksum: sha1:9710f77d4966336862e795a981379a9b288386e8
-    pristine_git_object: e90f7fcd8e2ade1e996090cf745c4854e75d5c33
+    last_write_checksum: sha1:c49388e63dd29558b66c59084c86dd2eea38439d
+    pristine_git_object: f21a5ccbf04c719f5f14d8bdbc545242d0ed347c
   src/models/webhook.ts:
     id: ba43924bde11
-    last_write_checksum: sha1:8a9bcfcd13d9608804cea4a0ea41fda85d3f6046
-    pristine_git_object: e18ca8a6972b9848cd55c3eca31aa715c0059535
+    last_write_checksum: sha1:4ad2c5c8522b5bce2765beb222aee5a7b8a21816
+    pristine_git_object: 95adee681485d450410f9717704ede8220df335e
   src/node.ts:
     id: aedbe4eb1617
     last_write_checksum: sha1:e8cd7a8747fa92dcf81cdfc28a4c299b9d933257
@@ -4342,6 +4467,14 @@ trackedFiles:
     id: b364d96e2063
     last_write_checksum: sha1:859864faf5b53804d81772271e2980d28bdbcf8b
     pristine_git_object: 5e50e8eaf53344c573fd2aa3afee28701d91a872
+  src/sdk/credit-notes.lazy.ts:
+    id: 68678e8a2711
+    last_write_checksum: sha1:ee9a163a44f5b250126411b4d73104cf513bc750
+    pristine_git_object: dcfdc74b0864970f55ebf26c38054e1fac9d59c4
+  src/sdk/credit-notes.ts:
+    id: 31a72fd58301
+    last_write_checksum: sha1:9eacfe21d5d348bac6406b0204ccceaa58d46034
+    pristine_git_object: dac705c658190702fbf340f4eb4c923bd6f11e98
   src/sdk/document-versions.lazy.ts:
     id: 54c19e1f774d
     last_write_checksum: sha1:fa4ff3872fe673994d7d5a7ce95b1d30af7964df
@@ -4468,12 +4601,12 @@ trackedFiles:
     pristine_git_object: 3ca252a1e260e2249f487a79a4d890fa02a93164
   src/sdk/sdk.lazy.ts:
     id: 233f4c752326
-    last_write_checksum: sha1:1064234df87b96686dbc9d93c38679905f26ce46
-    pristine_git_object: 47306883a41474fb02243e42d1887b3daf3d98b4
+    last_write_checksum: sha1:4a8f16e1f45e7df28e050612d3b4af8bbc989a23
+    pristine_git_object: 73ee3c07e018aa76620db1bf02ce85ee5bea15c9
   src/sdk/sdk.ts:
     id: 784571af2f69
-    last_write_checksum: sha1:300dd18a1189e0785703a4604f15cdd52eb0cb1d
-    pristine_git_object: 716ffbe0c93bc81ffc1437f0bc87cce9308e6738
+    last_write_checksum: sha1:ad0b00f7bb1fd9987d2cc2a21aef60e998b1c031
+    pristine_git_object: 8d2efa47a59e2931b30132755cd50a3fe034be7b
   src/sdk/time-entries.lazy.ts:
     id: 78b4f92b53cb
     last_write_checksum: sha1:3cdabbb47f0ba0c01a771b0d7a4a5f0537c9f18c
@@ -4500,12 +4633,12 @@ trackedFiles:
     pristine_git_object: 2557f63f9b25784086ff7ae4bd3447699f09eb8d
   src/sdk/transactions.lazy.ts:
     id: 13e318ff74e8
-    last_write_checksum: sha1:ad7dcfcff2de2139e2a4ae8a234f89babfd1ffa1
-    pristine_git_object: d25291e252fbe639064a8eaaf951e1c5cdd84742
+    last_write_checksum: sha1:f1710159013c75969d87f3e426a6155723fc4731
+    pristine_git_object: b5aaf59191322fb62ae243df0da490de7f10dbba
   src/sdk/transactions.ts:
     id: bcd7a9b32ed7
-    last_write_checksum: sha1:7944ce975672c33eebebac2c92383268a53a5d16
-    pristine_git_object: 106c665002529f5b607989ad5a5c90de5d7a55f0
+    last_write_checksum: sha1:0a1b870c72c0ac744726a58ebc5e189532d2423a
+    pristine_git_object: d6ecff318f457052d0d82f37f3ee90e409d7ac75
   src/sdk/vendors.lazy.ts:
     id: 56f3b0fe4f5c
     last_write_checksum: sha1:7ec382988aa937845f93c3834679a7ccda7be57b
@@ -5384,7 +5517,7 @@ examples:
         application/json: {"clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "draft", "lineItems": [{"description": "aha surge service westernize courageously", "quantity": 2475.76, "unitPrice": 2802.03, "taxable": false}]}
       responses:
         "201":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 278007, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "void", "subject": "<value>", "issueDate": "2025-02-11", "dueDate": "2025-08-14", "currency": "Lilangeni", "taxMode": "exclusive", "subtotal": 7656.81, "discountPercent": 9797.63, "discountAmount": 5729.75, "taxRate": 5218.78, "taxAmount": 8665.85, "total": 2564.26, "amountPaid": 734.53, "balanceDue": 6674.65, "overdue": false, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": "<value>", "paidAt": "2025-12-29T12:01:16.062Z", "lineItems": [{"id": "550e8400-e29b-41d4-a716-446655440000", "description": "psst why intermix hmph sprinkles versus", "quantity": 4408.68, "unitPrice": 7813.74, "taxable": true, "discountPercent": null, "total": 5630.58}], "createdAt": "2026-01-29T20:48:20.595Z", "updatedAt": "2026-11-07T16:33:52.381Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 278007, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "void", "subject": "<value>", "issueDate": "2025-02-11", "dueDate": "2025-08-14", "currency": "Lilangeni", "taxMode": "exclusive", "subtotal": 7656.81, "discountPercent": 9797.63, "discountAmount": 5729.75, "taxRate": 5218.78, "taxAmount": 8665.85, "total": 2564.26, "amountPaid": 734.53, "creditApplied": 7918.57, "balanceDue": 6674.65, "overdue": false, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": "<value>", "paidAt": "2025-12-29T12:01:16.062Z", "lineItems": [{"id": "550e8400-e29b-41d4-a716-446655440000", "description": "psst why intermix hmph sprinkles versus", "quantity": 4408.68, "unitPrice": 7813.74, "taxable": true, "discountPercent": null, "total": 5630.58}], "createdAt": "2026-01-29T20:48:20.595Z", "updatedAt": "2026-11-07T16:33:52.381Z"}
         "400":
           application/json: {"error": {"code": "conflict", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5396,7 +5529,7 @@ examples:
           id: "550e8400-e29b-41d4-a716-446655440000"
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 892625, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "sent", "subject": "<value>", "issueDate": "2026-05-07", "dueDate": "2026-06-06", "currency": "Peso Uruguayo", "taxMode": "inclusive", "subtotal": 6186.03, "discountPercent": 8962.73, "discountAmount": 4109.86, "taxRate": 4109.86, "taxAmount": 9835.57, "total": 6498.98, "amountPaid": 481.49, "balanceDue": 3381.4, "overdue": true, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": "<value>", "paidAt": "2025-02-23T08:06:49.488Z", "lineItems": [], "createdAt": "2025-07-31T15:01:04.645Z", "updatedAt": "2025-09-10T02:55:26.361Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 892625, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "sent", "subject": "<value>", "issueDate": "2026-05-07", "dueDate": "2026-06-06", "currency": "Peso Uruguayo", "taxMode": "inclusive", "subtotal": 6186.03, "discountPercent": 8962.73, "discountAmount": 4109.86, "taxRate": 4109.86, "taxAmount": 9835.57, "total": 6498.98, "amountPaid": 481.49, "creditApplied": 1967.8, "balanceDue": 3381.4, "overdue": true, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": "<value>", "paidAt": "2025-02-23T08:06:49.488Z", "lineItems": [], "createdAt": "2025-07-31T15:01:04.645Z", "updatedAt": "2025-09-10T02:55:26.361Z"}
         "401":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5412,7 +5545,7 @@ examples:
         application/json: {"billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"]}
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 761923, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "void", "subject": "<value>", "issueDate": "2026-05-28", "dueDate": "2026-10-11", "currency": "Euro", "taxMode": "inclusive", "subtotal": 4148.51, "discountPercent": 2715.31, "discountAmount": 8350.16, "taxRate": 8350.16, "taxAmount": 4102.91, "total": 3484.83, "amountPaid": 6821.19, "balanceDue": 5039.89, "overdue": false, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": null, "paidAt": "2025-11-19T06:25:20.080Z", "lineItems": [{"id": "550e8400-e29b-41d4-a716-446655440000", "description": "dissemble what avow preside duh doubtfully yuck throughout", "quantity": 4839.34, "unitPrice": 4088.44, "taxable": true, "discountPercent": null, "total": 2618.11}], "createdAt": "2025-06-20T01:04:12.807Z", "updatedAt": "2024-08-03T05:16:36.390Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "invoiceNumber": "<value>", "invoiceVersion": 761923, "clientId": "550e8400-e29b-41d4-a716-446655440000", "billingContactId": "550e8400-e29b-41d4-a716-446655440000", "projectIds": ["550e8400-e29b-41d4-a716-446655440000"], "status": "void", "subject": "<value>", "issueDate": "2026-05-28", "dueDate": "2026-10-11", "currency": "Euro", "taxMode": "inclusive", "subtotal": 4148.51, "discountPercent": 2715.31, "discountAmount": 8350.16, "taxRate": 8350.16, "taxAmount": 4102.91, "total": 3484.83, "amountPaid": 6821.19, "creditApplied": 9845.15, "balanceDue": 5039.89, "overdue": false, "supersedesInvoice": "550e8400-e29b-41d4-a716-446655440000", "paymentTerms": "<value>", "notes": null, "paidAt": "2025-11-19T06:25:20.080Z", "lineItems": [{"id": "550e8400-e29b-41d4-a716-446655440000", "description": "dissemble what avow preside duh doubtfully yuck throughout", "quantity": 4839.34, "unitPrice": 4088.44, "taxable": true, "discountPercent": null, "total": 2618.11}], "createdAt": "2025-06-20T01:04:12.807Z", "updatedAt": "2024-08-03T05:16:36.390Z"}
         "400":
           application/json: {"error": {"code": "internal_error", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5966,9 +6099,11 @@ examples:
           id: "550e8400-e29b-41d4-a716-446655440000"
       responses:
         "401":
-          application/json: {"error": {"code": "rate_limited", "message": "<value>", "requestId": "<id>"}}
+          application/json: {"error": {"code": "not_found", "message": "<value>", "requestId": "<id>"}}
         "500":
-          application/json: {"error": {"code": "rate_limited", "message": "<value>", "requestId": "<id>"}}
+          application/json: {"error": {"code": "not_found", "message": "<value>", "requestId": "<id>"}}
+        "409":
+          application/json: {"error": {"code": "not_found", "message": "<value>", "requestId": "<id>"}}
   listCatalogItems:
     speakeasy-default-list-catalog-items:
       parameters:
@@ -6831,121 +6966,31 @@ examples:
           application/json: {"error": {"code": "service_unavailable", "message": "<value>", "requestId": "<id>"}}
         "500":
           application/json: {"error": {"code": "service_unavailable", "message": "<value>", "requestId": "<id>"}}
+  listCreditNotes:
+    speakeasy-default-list-credit-notes:
+      parameters:
+        query:
+          page: 1
+          pageSize: 25
+          clientId: "550e8400-e29b-41d4-a716-446655440000"
+      responses:
+        "200":
+          application/json: {"data": [{"id": "550e8400-e29b-41d4-a716-446655440000", "creditNoteNumber": "<value>", "clientId": "550e8400-e29b-41d4-a716-446655440000", "businessId": "550e8400-e29b-41d4-a716-446655440000", "issueDate": "2025-05-27", "status": "void", "reason": "<value>", "currency": "Manat", "subtotal": 5673.05, "discountAmount": 5328.34, "taxAmount": 3720.18, "total": 504.94, "createdAt": "2026-08-15T19:36:20.868Z", "updatedAt": "2024-03-16T19:00:06.840Z"}], "pagination": {"page": 864743, "pageSize": 330520, "total": 864745, "totalPages": 17386, "hasMore": false}}
+        "400":
+          application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
+        "500":
+          application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
+  getCreditNote:
+    speakeasy-default-get-credit-note:
+      parameters:
+        path:
+          id: "550e8400-e29b-41d4-a716-446655440000"
+      responses:
+        "200":
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "creditNoteNumber": "<value>", "clientId": "550e8400-e29b-41d4-a716-446655440000", "businessId": "550e8400-e29b-41d4-a716-446655440000", "issueDate": "2026-09-26", "status": "issued", "reason": "<value>", "currency": "Lempira", "subtotal": 5647.45, "discountAmount": 4428.8, "taxAmount": 4120.18, "total": 3276, "createdAt": "2025-07-23T11:24:16.715Z", "updatedAt": "2025-01-26T10:42:24.515Z", "applications": []}
+        "401":
+          application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
+        "500":
+          application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `clientcasa.clients.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.clients.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.clients.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.clients.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.clients.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contacts.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contacts.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contacts.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contacts.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contacts.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projects.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projects.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projects.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projects.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projects.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.invoices.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.invoices.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.invoices.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.invoices.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.invoices.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contracts.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contracts.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contracts.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contracts.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.contracts.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.documentVersions.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.documentVersions.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.forms.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.forms.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.formSubmissions.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.formSubmissions.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.formAttachments.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.inquiries.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payments.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payments.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payments.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payments.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payouts.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.payouts.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.sales.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.sales.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timeEntries.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timeEntries.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timeEntries.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timeEntries.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timeEntries.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.milestones.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.milestones.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.milestones.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.milestones.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.milestones.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.calendarEvents.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.calendarEvents.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.calendarEvents.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.calendarEvents.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.transactions.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.transactions.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.transactions.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.transactions.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.transactions.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.catalogItems.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.catalogItems.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.catalogItems.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.catalogItems.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.catalogItems.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDays.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDays.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDays.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDays.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDays.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timelineItems.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timelineItems.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timelineItems.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timelineItems.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.timelineItems.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.vendors.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.vendors.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.vendors.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.vendors.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.vendors.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.venues.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.venues.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.venues.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.venues.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.venues.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.webhooks.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.webhooks.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.webhooks.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.webhooks.delete()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.webhooks.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.toDos.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.toDos.create()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.toDos.get()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.toDos.update()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.list()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
-  * `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(recordHasLedgerHistory)` **Added**
+releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.transactions.delete()`: \n  *  `request.xTransactionDeleteAcknowledgement` **Added**\n  *  `error` **Changed** (Breaking ⚠️)\n* `clientcasa.creditNotes.list()`: **Added**\n* `clientcasa.creditNotes.get()`: **Added**\n* `clientcasa.clients.list()`:  `error.details.code` **Changed**\n* `clientcasa.clients.create()`:  `error.details.code` **Changed**\n* `clientcasa.clients.get()`:  `error.details.code` **Changed**\n* `clientcasa.clients.delete()`:  `error.details.code` **Changed**\n* `clientcasa.clients.update()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.update()`:  `error.details.code` **Changed**\n* `clientcasa.projects.list()`:  `error.details.code` **Changed**\n* `clientcasa.projects.create()`:  `error.details.code` **Changed**\n* `clientcasa.projects.get()`:  `error.details.code` **Changed**\n* `clientcasa.projects.delete()`:  `error.details.code` **Changed**\n* `clientcasa.projects.update()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.list()`: \n  *  `response.data[].creditApplied` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.create()`: \n  *  `response.creditApplied` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.get()`: \n  *  `response.creditApplied` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.delete()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.update()`: \n  *  `response.creditApplied` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.contracts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.update()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**\n* `clientcasa.forms.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms.get()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**\n* `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**\n* `clientcasa.inquiries.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.list()`:  `error.details.code` **Changed**\n* `clientcasa.payments.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.get()`:  `error.details.code` **Changed**\n* `clientcasa.payments.update()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.list()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.get()`:  `error.details.code` **Changed**\n* `clientcasa.sales.list()`:  `error.details.code` **Changed**\n* `clientcasa.sales.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.create()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.list()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.create()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.get()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.delete()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.update()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.list()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.create()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.get()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.update()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.venues.list()`:  `error.details.code` **Changed**\n* `clientcasa.venues.create()`:  `error.details.code` **Changed**\n* `clientcasa.venues.get()`:  `error.details.code` **Changed**\n* `clientcasa.venues.delete()`:  `error.details.code` **Changed**\n* `clientcasa.venues.update()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.list()`: \n  *  `request.event` **Changed**\n  *  `response.data[].events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.create()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.get()`: \n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.update()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.toDos.list()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.create()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.get()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.update()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**\n"

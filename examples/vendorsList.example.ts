@@ -8,7 +8,7 @@ dotenv.config();
  * Example usage of the @clientcasa/sdk SDK
  *
  * To run this example from the examples directory:
- * npm run build && npx tsx clientsList.example.ts
+ * npm run build && npx tsx vendorsList.example.ts
  */
 
 import { ClientCasa } from "@clientcasa/sdk";
@@ -16,9 +16,11 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function main() {
-  const result = await clientCasa.clients.list({
+  const result = await clientCasa.vendors.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {});
+  }, {
+    categoryId: "550e8400-e29b-41d4-a716-446655440000",
+  });
 
   for await (const page of result) {
     console.log(page);

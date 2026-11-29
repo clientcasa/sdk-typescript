@@ -108,6 +108,11 @@ export const WebhookEvent = {
   AutoChargeSkipped: "auto_charge_skipped",
   SmartFileBillingReviewed: "smart_file_billing_reviewed",
   ProposalPaymentTermsSaved: "proposal_payment_terms_saved",
+  CreditNoteIssued: "credit_note_issued",
+  CreditNoteApplied: "credit_note_applied",
+  CreditNoteUnapplied: "credit_note_unapplied",
+  CreditNoteVoided: "credit_note_voided",
+  TaxDeadlineUpcoming: "tax_deadline_upcoming",
 } as const;
 export type WebhookEvent = OpenEnum<typeof WebhookEvent>;
 
