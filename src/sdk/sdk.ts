@@ -8,6 +8,7 @@ import { CatalogItems } from "./catalog-items.js";
 import { Clients } from "./clients.js";
 import { Contacts } from "./contacts.js";
 import { Contracts } from "./contracts.js";
+import { CreditNotes } from "./credit-notes.js";
 import { DocumentVersions } from "./document-versions.js";
 import { EventDayVendors } from "./event-day-vendors.js";
 import { EventDays } from "./event-days.js";
@@ -32,6 +33,11 @@ import { Venues } from "./venues.js";
 import { Webhooks } from "./webhooks.js";
 
 export class ClientCasa extends ClientSDK {
+  private _vendors?: Vendors;
+  get vendors(): Vendors {
+    return (this._vendors ??= new Vendors(this._options));
+  }
+
   private _clients?: Clients;
   get clients(): Clients {
     return (this._clients ??= new Clients(this._options));
@@ -50,6 +56,11 @@ export class ClientCasa extends ClientSDK {
   private _invoices?: Invoices;
   get invoices(): Invoices {
     return (this._invoices ??= new Invoices(this._options));
+  }
+
+  private _creditNotes?: CreditNotes;
+  get creditNotes(): CreditNotes {
+    return (this._creditNotes ??= new CreditNotes(this._options));
   }
 
   private _contracts?: Contracts;
@@ -140,11 +151,6 @@ export class ClientCasa extends ClientSDK {
   private _eventDayVendors?: EventDayVendors;
   get eventDayVendors(): EventDayVendors {
     return (this._eventDayVendors ??= new EventDayVendors(this._options));
-  }
-
-  private _vendors?: Vendors;
-  get vendors(): Vendors {
-    return (this._vendors ??= new Vendors(this._options));
   }
 
   private _venues?: Venues;
