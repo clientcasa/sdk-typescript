@@ -106,8 +106,11 @@ async function $do(
   const path = pathToFunc("/api/v1/clients")();
 
   const query = encodeFormQuery({
+    "excludeStatus": payload?.excludeStatus,
+    "name": payload?.name,
     "page": payload?.page,
     "pageSize": payload?.pageSize,
+    "sort": payload?.sort,
     "status": payload?.status,
   });
 

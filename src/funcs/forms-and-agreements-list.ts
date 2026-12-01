@@ -114,6 +114,7 @@ async function $do(
     "contactId": payload?.contactId,
     "page": payload?.page,
     "pageSize": payload?.pageSize,
+    "sort": payload?.sort,
     "status": payload?.status,
   });
 

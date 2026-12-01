@@ -34,7 +34,7 @@ export class Webhooks extends ClientSDK {
    * Subscribe to events
    *
    * @remarks
-   * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`.
+   * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`. The `client_reply` event delivery follows `ClientReplyWebhookDelivery`.
    */
   async create(
     security: operations.CreateWebhookSecurity,

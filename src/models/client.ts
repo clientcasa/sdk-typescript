@@ -25,6 +25,14 @@ export const ClientStatus = {
 } as const;
 export type ClientStatus = OpenEnum<typeof ClientStatus>;
 
+export type ClientAddress = {
+  street?: string | null | undefined;
+  city?: string | null | undefined;
+  state?: string | null | undefined;
+  postalCode?: string | null | undefined;
+  country?: string | null | undefined;
+};
+
 export const RecurringBillingStatus = {
   Active: "active",
   PastDue: "past_due",
@@ -51,6 +59,9 @@ export type Client = {
    */
   businessId: string;
   notes: string | null;
+  address?: ClientAddress | null | undefined;
+  leadSource?: string | null | undefined;
+  preferredDate?: Date | null | undefined;
   taxSettings: ClientTaxSettings;
   invoiceRemindersEnabled: boolean;
   attachInvoicePdf: boolean;
@@ -73,6 +84,30 @@ export type Client = {
 /** @internal */
 export const ClientStatus$inboundSchema: z.ZodMiniType<ClientStatus, unknown> =
   /* @__PURE__ */ lazySchema$(() => openEnums.inboundSchema(ClientStatus));
+
+/** @internal */
+export const ClientAddress$inboundSchema: z.ZodMiniType<
+  ClientAddress,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    street: z.optional(z.nullable(types.string())),
+    city: z.optional(z.nullable(types.string())),
+    state: z.optional(z.nullable(types.string())),
+    postalCode: z.optional(z.nullable(types.string())),
+    country: z.optional(z.nullable(types.string())),
+  })
+);
+
+export function clientAddressFromJSON(
+  jsonString: string,
+): SafeParseResult<ClientAddress, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => ClientAddress$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'ClientAddress' from JSON`,
+  );
+}
 
 /** @internal */
 export const RecurringBillingStatus$inboundSchema: z.ZodMiniType<
@@ -112,6 +147,11 @@ export const Client$inboundSchema: z.ZodMiniType<Client, unknown> =
       status: ClientStatus$inboundSchema,
       businessId: types.string(),
       notes: types.nullable(types.string()),
+      address: z.optional(
+        z.nullable(z.lazy(() => ClientAddress$inboundSchema)),
+      ),
+      leadSource: z.optional(z.nullable(types.string())),
+      preferredDate: z.optional(z.nullable(types.date())),
       taxSettings: ClientTaxSettings$inboundSchema,
       invoiceRemindersEnabled: types.boolean(),
       attachInvoicePdf: types.boolean(),

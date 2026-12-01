@@ -24,7 +24,7 @@ export type TimeEntryCreate = {
   /**
    * UUID v4
    */
-  memberId: string;
+  memberId?: string | undefined;
   /**
    * UUID v4
    */
@@ -47,7 +47,7 @@ export const TimeEntryCreateRateType$outboundSchema: z.ZodMiniEnum<
 /** @internal */
 export type TimeEntryCreate$Outbound = {
   projectId: string;
-  memberId: string;
+  memberId?: string | undefined;
   catalogItemId?: string | undefined;
   date: string;
   hours: number;
@@ -66,7 +66,7 @@ export const TimeEntryCreate$outboundSchema: z.ZodMiniType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     projectId: z.string(),
-    memberId: z.string(),
+    memberId: z.optional(z.string()),
     catalogItemId: z.optional(z.string()),
     date: z.pipe(
       z.date(),

@@ -109,14 +109,24 @@ export const WebhookCreateEvent = {
   CreditNoteUnapplied: "credit_note_unapplied",
   CreditNoteVoided: "credit_note_voided",
   TaxDeadlineUpcoming: "tax_deadline_upcoming",
+  ReminderSent: "reminder_sent",
 } as const;
 export type WebhookCreateEvent = ClosedEnum<typeof WebhookCreateEvent>;
+
+export const WebhookCreateSource = {
+  Manual: "manual",
+  Zapier: "zapier",
+  N8n: "n8n",
+  Make: "make",
+} as const;
+export type WebhookCreateSource = ClosedEnum<typeof WebhookCreateSource>;
 
 export type WebhookCreate = {
   name: string;
   url: string;
   events: Array<WebhookCreateEvent>;
   enabled?: boolean | undefined;
+  source?: WebhookCreateSource | undefined;
   secret?: string | undefined;
 };
 
@@ -126,11 +136,17 @@ export const WebhookCreateEvent$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(WebhookCreateEvent));
 
 /** @internal */
+export const WebhookCreateSource$outboundSchema: z.ZodMiniEnum<
+  typeof WebhookCreateSource
+> = /* @__PURE__ */ lazySchema$(() => z.enum(WebhookCreateSource));
+
+/** @internal */
 export type WebhookCreate$Outbound = {
   name: string;
   url: string;
   events: Array<string>;
   enabled: boolean;
+  source?: string | undefined;
   secret?: string | undefined;
 };
 
@@ -144,6 +160,7 @@ export const WebhookCreate$outboundSchema: z.ZodMiniType<
     url: z.string(),
     events: z.array(WebhookCreateEvent$outboundSchema),
     enabled: z._default(z.boolean(), true),
+    source: z.optional(WebhookCreateSource$outboundSchema),
     secret: z.optional(z.string()),
   })
 );

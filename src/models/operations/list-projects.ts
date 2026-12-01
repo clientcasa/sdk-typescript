@@ -22,6 +22,11 @@ export const ListProjectsStatus = {
 } as const;
 export type ListProjectsStatus = ClosedEnum<typeof ListProjectsStatus>;
 
+export const ListProjectsSort = {
+  Name: "name",
+} as const;
+export type ListProjectsSort = ClosedEnum<typeof ListProjectsSort>;
+
 export type ListProjectsRequest = {
   page?: number | undefined;
   pageSize?: number | undefined;
@@ -30,6 +35,11 @@ export type ListProjectsRequest = {
    */
   clientId?: string | undefined;
   status?: ListProjectsStatus | undefined;
+  /**
+   * Find projects whose name contains this text.
+   */
+  name?: string | undefined;
+  sort?: ListProjectsSort | undefined;
 };
 
 export type ListProjectsResponse = {
@@ -67,11 +77,18 @@ export const ListProjectsStatus$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ListProjectsStatus));
 
 /** @internal */
+export const ListProjectsSort$outboundSchema: z.ZodMiniEnum<
+  typeof ListProjectsSort
+> = /* @__PURE__ */ lazySchema$(() => z.enum(ListProjectsSort));
+
+/** @internal */
 export type ListProjectsRequest$Outbound = {
   page: number;
   pageSize: number;
   clientId?: string | undefined;
   status?: string | undefined;
+  name?: string | undefined;
+  sort?: string | undefined;
 };
 
 /** @internal */
@@ -84,6 +101,8 @@ export const ListProjectsRequest$outboundSchema: z.ZodMiniType<
     pageSize: z._default(z.int(), 25),
     clientId: z.optional(z.string()),
     status: z.optional(ListProjectsStatus$outboundSchema),
+    name: z.optional(z.string()),
+    sort: z.optional(ListProjectsSort$outboundSchema),
   })
 );
 

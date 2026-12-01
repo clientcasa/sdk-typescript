@@ -107,8 +107,10 @@ async function $do(
 
   const query = encodeFormQuery({
     "clientId": payload?.clientId,
+    "name": payload?.name,
     "page": payload?.page,
     "pageSize": payload?.pageSize,
+    "sort": payload?.sort,
     "status": payload?.status,
   });
 

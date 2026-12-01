@@ -29,6 +29,13 @@ export type ListClientDocumentsStatus = ClosedEnum<
   typeof ListClientDocumentsStatus
 >;
 
+export const ListClientDocumentsSort = {
+  MinusUpdatedAt: "-updatedAt",
+} as const;
+export type ListClientDocumentsSort = ClosedEnum<
+  typeof ListClientDocumentsSort
+>;
+
 /**
  * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
  */
@@ -45,6 +52,7 @@ export type ListClientDocumentsRequest = {
   page?: number | undefined;
   pageSize?: number | undefined;
   status?: ListClientDocumentsStatus | undefined;
+  sort?: ListClientDocumentsSort | undefined;
   /**
    * UUID v4
    */
@@ -96,6 +104,11 @@ export const ListClientDocumentsStatus$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ListClientDocumentsStatus));
 
 /** @internal */
+export const ListClientDocumentsSort$outboundSchema: z.ZodMiniEnum<
+  typeof ListClientDocumentsSort
+> = /* @__PURE__ */ lazySchema$(() => z.enum(ListClientDocumentsSort));
+
+/** @internal */
 export const Archived$outboundSchema: z.ZodMiniEnum<typeof Archived> =
   /* @__PURE__ */ lazySchema$(() => z.enum(Archived));
 
@@ -104,6 +117,7 @@ export type ListClientDocumentsRequest$Outbound = {
   page: number;
   pageSize: number;
   status?: string | undefined;
+  sort?: string | undefined;
   clientId?: string | undefined;
   contactId?: string | undefined;
   archived?: string | undefined;
@@ -118,6 +132,7 @@ export const ListClientDocumentsRequest$outboundSchema: z.ZodMiniType<
     page: z._default(z.int(), 1),
     pageSize: z._default(z.int(), 25),
     status: z.optional(ListClientDocumentsStatus$outboundSchema),
+    sort: z.optional(ListClientDocumentsSort$outboundSchema),
     clientId: z.optional(z.string()),
     contactId: z.optional(z.string()),
     archived: z.optional(Archived$outboundSchema),

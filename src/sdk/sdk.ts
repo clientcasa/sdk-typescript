@@ -33,11 +33,6 @@ import { Venues } from "./venues.js";
 import { Webhooks } from "./webhooks.js";
 
 export class ClientCasa extends ClientSDK {
-  private _vendors?: Vendors;
-  get vendors(): Vendors {
-    return (this._vendors ??= new Vendors(this._options));
-  }
-
   private _clients?: Clients;
   get clients(): Clients {
     return (this._clients ??= new Clients(this._options));
@@ -151,6 +146,11 @@ export class ClientCasa extends ClientSDK {
   private _eventDayVendors?: EventDayVendors;
   get eventDayVendors(): EventDayVendors {
     return (this._eventDayVendors ??= new EventDayVendors(this._options));
+  }
+
+  private _vendors?: Vendors;
+  get vendors(): Vendors {
+    return (this._vendors ??= new Vendors(this._options));
   }
 
   private _venues?: Venues;

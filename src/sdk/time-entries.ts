@@ -34,6 +34,9 @@ export class TimeEntries extends ClientSDK {
 
   /**
    * Create a time entry
+   *
+   * @remarks
+   * When memberId is omitted, the time entry is logged for the connected user in this account.
    */
   async create(
     security: operations.CreateTimeEntrySecurity,

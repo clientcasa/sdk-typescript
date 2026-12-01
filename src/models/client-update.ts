@@ -22,10 +22,25 @@ export const ClientUpdateStatus = {
 } as const;
 export type ClientUpdateStatus = ClosedEnum<typeof ClientUpdateStatus>;
 
+/**
+ * Provide only the address fields to change. Set a field to null to clear it.
+ */
+export type ClientUpdateAddress = {
+  street?: string | null | undefined;
+  city?: string | null | undefined;
+  state?: string | null | undefined;
+  postalCode?: string | null | undefined;
+  country?: string | null | undefined;
+};
+
 export type ClientUpdate = {
   name?: string | undefined;
   status?: ClientUpdateStatus | undefined;
   notes?: string | undefined;
+  /**
+   * Provide only the address fields to change. Set a field to null to clear it.
+   */
+  address?: ClientUpdateAddress | undefined;
   taxSettings?: ClientTaxSettings | undefined;
   invoiceRemindersEnabled?: boolean | undefined;
   attachInvoicePdf?: boolean | undefined;
@@ -38,10 +53,42 @@ export const ClientUpdateStatus$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ClientUpdateStatus));
 
 /** @internal */
+export type ClientUpdateAddress$Outbound = {
+  street?: string | null | undefined;
+  city?: string | null | undefined;
+  state?: string | null | undefined;
+  postalCode?: string | null | undefined;
+  country?: string | null | undefined;
+};
+
+/** @internal */
+export const ClientUpdateAddress$outboundSchema: z.ZodMiniType<
+  ClientUpdateAddress$Outbound,
+  ClientUpdateAddress
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    street: z.optional(z.nullable(z.string())),
+    city: z.optional(z.nullable(z.string())),
+    state: z.optional(z.nullable(z.string())),
+    postalCode: z.optional(z.nullable(z.string())),
+    country: z.optional(z.nullable(z.string())),
+  })
+);
+
+export function clientUpdateAddressToJSON(
+  clientUpdateAddress: ClientUpdateAddress,
+): string {
+  return JSON.stringify(
+    ClientUpdateAddress$outboundSchema.parse(clientUpdateAddress),
+  );
+}
+
+/** @internal */
 export type ClientUpdate$Outbound = {
   name?: string | undefined;
   status?: string | undefined;
   notes?: string | undefined;
+  address?: ClientUpdateAddress$Outbound | undefined;
   taxSettings?: ClientTaxSettings$Outbound | undefined;
   invoiceRemindersEnabled?: boolean | undefined;
   attachInvoicePdf?: boolean | undefined;
@@ -57,6 +104,7 @@ export const ClientUpdate$outboundSchema: z.ZodMiniType<
     name: z.optional(z.string()),
     status: z.optional(ClientUpdateStatus$outboundSchema),
     notes: z.optional(z.string()),
+    address: z.optional(z.lazy(() => ClientUpdateAddress$outboundSchema)),
     taxSettings: z.optional(ClientTaxSettings$outboundSchema),
     invoiceRemindersEnabled: z.optional(z.boolean()),
     attachInvoicePdf: z.optional(z.boolean()),
