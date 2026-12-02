@@ -175,6 +175,10 @@ export const DetailsCode = {
   SectionVersionParentMissing: "section_version_parent_missing",
   ImpersonationWriteRefused: "impersonation_write_refused",
   ImpersonationNeverAllowed: "impersonation_never_allowed",
+  SupportLiveSectionWriteRefused: "support_live_section_write_refused",
+  SupportPostCreateRequiresDraft: "support_post_create_requires_draft",
+  SupportSiteStatusRequiresPublication:
+    "support_site_status_requires_publication",
   SupportStaffSessionRequiresOpen: "support_staff_session_requires_open",
   SupportStaffSessionOwnerOnly: "support_staff_session_owner_only",
   SupportStaffSessionNotNeeded: "support_staff_session_not_needed",
@@ -272,6 +276,7 @@ export const DetailsCode = {
   OutboxOrganizationFrozen: "outbox_organization_frozen",
   SupportTicketNumberExhausted: "support_ticket_number_exhausted",
   UnknownAssignmentId: "unknown_assignment_id",
+  RefundsNotAvailable: "refunds_not_available",
   PlanVenueTimingConflicts: "plan_venue_timing_conflicts",
   PlanVenuePastAcknowledgementRequired:
     "plan_venue_past_acknowledgement_required",

@@ -95,7 +95,7 @@ run();
 
 ## create
 
-Records a manually-collected payment (check, bank transfer, cash, etc.). Stripe payments are recorded automatically via webhooks and cannot be created here. Payments are immutable after creation except for `reference` and `notes`. To reverse a payment, record a refund (kind=refund, negative amount, refundOfId pointing at the original). `sendReceipt` defaults to false; the API never emails your client — send a receipt from the dashboard (Receipts → Send).
+Records a manually-collected payment (check, bank transfer, cash, etc.). Stripe payments are recorded automatically via webhooks and cannot be created here. Payments are immutable after creation except for `reference` and `notes`. Record refunds in the dashboard. A negative `amount`, any `refundOfId`, or `kind` set to `refund` returns 400 with `error.details.code` set to `refunds_not_available`. `sendReceipt` defaults to false. The API refuses `true`. Send receipts from the dashboard (Receipts → Send).
 
 ### Example Usage
 
@@ -116,7 +116,6 @@ async function run() {
       amount: 8834.59,
       receivedDate: new Date("2026-11-18"),
       method: "zelle",
-      refundOfId: "550e8400-e29b-41d4-a716-446655440000",
     },
   });
 
@@ -149,7 +148,6 @@ async function run() {
       amount: 8834.59,
       receivedDate: new Date("2026-11-18"),
       method: "zelle",
-      refundOfId: "550e8400-e29b-41d4-a716-446655440000",
     },
   });
   if (res.ok) {

@@ -20,7 +20,6 @@ export type PaymentCreateMethod = ClosedEnum<typeof PaymentCreateMethod>;
 
 export const PaymentCreateKind = {
   Payment: "payment",
-  Refund: "refund",
   Adjustment: "adjustment",
 } as const;
 export type PaymentCreateKind = ClosedEnum<typeof PaymentCreateKind>;
@@ -45,10 +44,6 @@ export type PaymentCreate = {
   kind?: PaymentCreateKind | undefined;
   reference?: string | undefined;
   notes?: string | undefined;
-  /**
-   * UUID v4
-   */
-  refundOfId?: string | undefined;
   /**
    * Defaults to false. true is refused — the API never emails your client.
    */
@@ -77,7 +72,6 @@ export type PaymentCreate$Outbound = {
   kind: string;
   reference?: string | undefined;
   notes?: string | undefined;
-  refundOfId?: string | undefined;
   sendReceipt: boolean;
 };
 
@@ -100,7 +94,6 @@ export const PaymentCreate$outboundSchema: z.ZodMiniType<
     kind: z._default(PaymentCreateKind$outboundSchema, "payment"),
     reference: z.optional(z.string()),
     notes: z.optional(z.string()),
-    refundOfId: z.optional(z.string()),
     sendReceipt: z._default(z.boolean(), false),
   })
 );
