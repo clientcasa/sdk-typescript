@@ -96,7 +96,7 @@ run();
 
 ## create
 
-Create a time entry
+When memberId is omitted, the time entry is logged for the connected user in this account.
 
 ### Example Usage
 

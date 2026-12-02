@@ -15,6 +15,12 @@ export type ListInvoicesSecurity = {
   bearer?: string | undefined;
 };
 
+export const ListInvoicesSort = {
+  DueDate: "dueDate",
+  MinusUpdatedAt: "-updatedAt",
+} as const;
+export type ListInvoicesSort = ClosedEnum<typeof ListInvoicesSort>;
+
 export const ListInvoicesStatus = {
   Draft: "draft",
   Sent: "sent",
@@ -23,6 +29,18 @@ export const ListInvoicesStatus = {
   WrittenOff: "written_off",
 } as const;
 export type ListInvoicesStatus = ClosedEnum<typeof ListInvoicesStatus>;
+
+/**
+ * Filter by whether the invoice has an amount paid greater than zero.
+ */
+export const HasPayments = {
+  True: "true",
+  False: "false",
+} as const;
+/**
+ * Filter by whether the invoice has an amount paid greater than zero.
+ */
+export type HasPayments = ClosedEnum<typeof HasPayments>;
 
 /**
  * Filter by the derived overdue condition. `true` → open (`sent`) invoices past their due date with a balance owing; `false` → everything else.
@@ -43,7 +61,16 @@ export type ListInvoicesRequest = {
    * UUID v4
    */
   clientId?: string | undefined;
+  /**
+   * Find an invoice by its exact number.
+   */
+  invoiceNumber?: string | undefined;
+  sort?: ListInvoicesSort | undefined;
   status?: ListInvoicesStatus | undefined;
+  /**
+   * Filter by whether the invoice has an amount paid greater than zero.
+   */
+  hasPayments?: HasPayments | undefined;
   /**
    * Filter by the derived overdue condition. `true` → open (`sent`) invoices past their due date with a balance owing; `false` → everything else.
    */
@@ -84,9 +111,18 @@ export function listInvoicesSecurityToJSON(
 }
 
 /** @internal */
+export const ListInvoicesSort$outboundSchema: z.ZodMiniEnum<
+  typeof ListInvoicesSort
+> = /* @__PURE__ */ lazySchema$(() => z.enum(ListInvoicesSort));
+
+/** @internal */
 export const ListInvoicesStatus$outboundSchema: z.ZodMiniEnum<
   typeof ListInvoicesStatus
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ListInvoicesStatus));
+
+/** @internal */
+export const HasPayments$outboundSchema: z.ZodMiniEnum<typeof HasPayments> =
+  /* @__PURE__ */ lazySchema$(() => z.enum(HasPayments));
 
 /** @internal */
 export const Overdue$outboundSchema: z.ZodMiniEnum<typeof Overdue> =
@@ -97,7 +133,10 @@ export type ListInvoicesRequest$Outbound = {
   page: number;
   pageSize: number;
   clientId?: string | undefined;
+  invoiceNumber?: string | undefined;
+  sort?: string | undefined;
   status?: string | undefined;
+  hasPayments?: string | undefined;
   overdue?: string | undefined;
   supersedesInvoice?: string | undefined;
 };
@@ -111,7 +150,10 @@ export const ListInvoicesRequest$outboundSchema: z.ZodMiniType<
     page: z._default(z.int(), 1),
     pageSize: z._default(z.int(), 25),
     clientId: z.optional(z.string()),
+    invoiceNumber: z.optional(z.string()),
+    sort: z.optional(ListInvoicesSort$outboundSchema),
     status: z.optional(ListInvoicesStatus$outboundSchema),
+    hasPayments: z.optional(HasPayments$outboundSchema),
     overdue: z.optional(Overdue$outboundSchema),
     supersedesInvoice: z.optional(z.string()),
   })

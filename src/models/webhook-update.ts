@@ -109,6 +109,7 @@ export const WebhookUpdateEvent = {
   CreditNoteUnapplied: "credit_note_unapplied",
   CreditNoteVoided: "credit_note_voided",
   TaxDeadlineUpcoming: "tax_deadline_upcoming",
+  ReminderSent: "reminder_sent",
 } as const;
 export type WebhookUpdateEvent = ClosedEnum<typeof WebhookUpdateEvent>;
 

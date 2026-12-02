@@ -30,6 +30,9 @@ import { Result } from "../types/fp.js";
 
 /**
  * Create a time entry
+ *
+ * @remarks
+ * When memberId is omitted, the time entry is logged for the connected user in this account.
  */
 export function timeEntriesCreate(
   client: ClientCasaCore,

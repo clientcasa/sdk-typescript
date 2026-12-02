@@ -26,10 +26,33 @@ export const ListClientsStatus = {
 } as const;
 export type ListClientsStatus = ClosedEnum<typeof ListClientsStatus>;
 
+export const ExcludeStatus = {
+  New: "new",
+  Contacted: "contacted",
+  Qualified: "qualified",
+  Active: "active",
+  Inactive: "inactive",
+  Declined: "declined",
+  Spam: "spam",
+} as const;
+export type ExcludeStatus = ClosedEnum<typeof ExcludeStatus>;
+
+export const ListClientsSort = {
+  Name: "name",
+  MinusUpdatedAt: "-updatedAt",
+} as const;
+export type ListClientsSort = ClosedEnum<typeof ListClientsSort>;
+
 export type ListClientsRequest = {
   page?: number | undefined;
   pageSize?: number | undefined;
   status?: ListClientsStatus | undefined;
+  excludeStatus?: ExcludeStatus | undefined;
+  /**
+   * Find clients whose name contains this text.
+   */
+  name?: string | undefined;
+  sort?: ListClientsSort | undefined;
 };
 
 export type ListClientsResponse = {
@@ -67,10 +90,22 @@ export const ListClientsStatus$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ListClientsStatus));
 
 /** @internal */
+export const ExcludeStatus$outboundSchema: z.ZodMiniEnum<typeof ExcludeStatus> =
+  /* @__PURE__ */ lazySchema$(() => z.enum(ExcludeStatus));
+
+/** @internal */
+export const ListClientsSort$outboundSchema: z.ZodMiniEnum<
+  typeof ListClientsSort
+> = /* @__PURE__ */ lazySchema$(() => z.enum(ListClientsSort));
+
+/** @internal */
 export type ListClientsRequest$Outbound = {
   page: number;
   pageSize: number;
   status?: string | undefined;
+  excludeStatus?: string | undefined;
+  name?: string | undefined;
+  sort?: string | undefined;
 };
 
 /** @internal */
@@ -82,6 +117,9 @@ export const ListClientsRequest$outboundSchema: z.ZodMiniType<
     page: z._default(z.int(), 1),
     pageSize: z._default(z.int(), 25),
     status: z.optional(ListClientsStatus$outboundSchema),
+    excludeStatus: z.optional(ExcludeStatus$outboundSchema),
+    name: z.optional(z.string()),
+    sort: z.optional(ListClientsSort$outboundSchema),
   })
 );
 

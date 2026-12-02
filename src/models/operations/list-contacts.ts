@@ -22,6 +22,35 @@ export const Role = {
 } as const;
 export type Role = ClosedEnum<typeof Role>;
 
+/**
+ * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+ */
+export const HasClient = {
+  True: "true",
+  False: "false",
+} as const;
+/**
+ * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+ */
+export type HasClient = ClosedEnum<typeof HasClient>;
+
+/**
+ * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+ */
+export const IsPrimary = {
+  True: "true",
+  False: "false",
+} as const;
+/**
+ * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+ */
+export type IsPrimary = ClosedEnum<typeof IsPrimary>;
+
+export const ListContactsSort = {
+  MinusIsPrimary: "-isPrimary",
+} as const;
+export type ListContactsSort = ClosedEnum<typeof ListContactsSort>;
+
 export type ListContactsRequest = {
   page?: number | undefined;
   pageSize?: number | undefined;
@@ -30,6 +59,23 @@ export type ListContactsRequest = {
    */
   clientId?: string | undefined;
   role?: Role | undefined;
+  /**
+   * Find contacts whose name or email contains this text.
+   */
+  query?: string | undefined;
+  /**
+   * Find contacts whose email contains this text.
+   */
+  email?: string | undefined;
+  /**
+   * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+   */
+  hasClient?: HasClient | undefined;
+  /**
+   * Literal `true` or `false`. Any other value is rejected with 400 invalid_request.
+   */
+  isPrimary?: IsPrimary | undefined;
+  sort?: ListContactsSort | undefined;
 };
 
 export type ListContactsResponse = {
@@ -66,11 +112,29 @@ export const Role$outboundSchema: z.ZodMiniEnum<typeof Role> =
   /* @__PURE__ */ lazySchema$(() => z.enum(Role));
 
 /** @internal */
+export const HasClient$outboundSchema: z.ZodMiniEnum<typeof HasClient> =
+  /* @__PURE__ */ lazySchema$(() => z.enum(HasClient));
+
+/** @internal */
+export const IsPrimary$outboundSchema: z.ZodMiniEnum<typeof IsPrimary> =
+  /* @__PURE__ */ lazySchema$(() => z.enum(IsPrimary));
+
+/** @internal */
+export const ListContactsSort$outboundSchema: z.ZodMiniEnum<
+  typeof ListContactsSort
+> = /* @__PURE__ */ lazySchema$(() => z.enum(ListContactsSort));
+
+/** @internal */
 export type ListContactsRequest$Outbound = {
   page: number;
   pageSize: number;
   clientId?: string | undefined;
   role?: string | undefined;
+  query?: string | undefined;
+  email?: string | undefined;
+  hasClient?: string | undefined;
+  isPrimary?: string | undefined;
+  sort?: string | undefined;
 };
 
 /** @internal */
@@ -83,6 +147,11 @@ export const ListContactsRequest$outboundSchema: z.ZodMiniType<
     pageSize: z._default(z.int(), 25),
     clientId: z.optional(z.string()),
     role: z.optional(Role$outboundSchema),
+    query: z.optional(z.string()),
+    email: z.optional(z.string()),
+    hasClient: z.optional(HasClient$outboundSchema),
+    isPrimary: z.optional(IsPrimary$outboundSchema),
+    sort: z.optional(ListContactsSort$outboundSchema),
   })
 );
 

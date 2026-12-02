@@ -8,11 +8,11 @@ import { InvoiceList } from "@clientcasa/sdk/models";
 let value: InvoiceList = {
   data: [],
   pagination: {
-    page: 699626,
-    pageSize: 189489,
-    total: 527175,
-    totalPages: 874387,
-    hasMore: false,
+    page: 299018,
+    pageSize: 331897,
+    total: 615983,
+    totalPages: 226919,
+    hasMore: true,
   },
 };
 ```

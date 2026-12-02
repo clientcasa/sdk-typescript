@@ -107,9 +107,14 @@ async function $do(
 
   const query = encodeFormQuery({
     "clientId": payload?.clientId,
+    "email": payload?.email,
+    "hasClient": payload?.hasClient,
+    "isPrimary": payload?.isPrimary,
     "page": payload?.page,
     "pageSize": payload?.pageSize,
+    "query": payload?.query,
     "role": payload?.role,
+    "sort": payload?.sort,
   });
 
   const headers = new Headers(compactMap({

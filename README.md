@@ -282,11 +282,9 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.vendors.list({
+  const result = await clientCasa.clients.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  });
+  }, {});
 
   for await (const page of result) {
     console.log(page);
@@ -321,9 +319,7 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.vendors.list({}, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  });
+  const result = await clientCasa.clients.list({}, {});
 
   for await (const page of result) {
     console.log(page);
@@ -699,11 +695,9 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.vendors.list({
+  const result = await clientCasa.clients.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  });
+  }, {});
 
   for await (const page of result) {
     console.log(page);
@@ -727,22 +721,24 @@ import { ClientCasa } from "@clientcasa/sdk";
 const clientCasa = new ClientCasa();
 
 async function run() {
-  const result = await clientCasa.vendors.list({
-    apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  }, {
-    retries: {
-      strategy: "backoff",
-      backoff: {
-        initialInterval: 1,
-        maxInterval: 50,
-        exponent: 1.1,
-        maxElapsedTime: 100,
-      },
-      retryConnectionErrors: false,
+  const result = await clientCasa.clients.list(
+    {
+      apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
     },
-  });
+    {},
+    {
+      retries: {
+        strategy: "backoff",
+        backoff: {
+          initialInterval: 1,
+          maxInterval: 50,
+          exponent: 1.1,
+          maxElapsedTime: 100,
+        },
+        retryConnectionErrors: false,
+      },
+    },
+  );
 
   for await (const page of result) {
     console.log(page);
@@ -771,11 +767,9 @@ const clientCasa = new ClientCasa({
 });
 
 async function run() {
-  const result = await clientCasa.vendors.list({
+  const result = await clientCasa.clients.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  });
+  }, {});
 
   for await (const page of result) {
     console.log(page);
@@ -810,11 +804,9 @@ const clientCasa = new ClientCasa();
 
 async function run() {
   try {
-    const result = await clientCasa.vendors.list({
+    const result = await clientCasa.clients.list({
       apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-    }, {
-      categoryId: "550e8400-e29b-41d4-a716-446655440000",
-    });
+    }, {});
 
     for await (const page of result) {
       console.log(page);
@@ -879,11 +871,9 @@ const clientCasa = new ClientCasa({
 });
 
 async function run() {
-  const result = await clientCasa.vendors.list({
+  const result = await clientCasa.clients.list({
     apiKey: process.env["CLIENTCASA_API_KEY"] ?? "",
-  }, {
-    categoryId: "550e8400-e29b-41d4-a716-446655440000",
-  });
+  }, {});
 
   for await (const page of result) {
     console.log(page);

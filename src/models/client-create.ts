@@ -22,6 +22,14 @@ export const ClientCreateStatus = {
 } as const;
 export type ClientCreateStatus = ClosedEnum<typeof ClientCreateStatus>;
 
+export type ClientCreateAddress = {
+  street?: string | null | undefined;
+  city?: string | null | undefined;
+  state?: string | null | undefined;
+  postalCode?: string | null | undefined;
+  country?: string | null | undefined;
+};
+
 export type ClientCreate = {
   name: string;
   status?: ClientCreateStatus | undefined;
@@ -30,6 +38,7 @@ export type ClientCreate = {
    */
   businessId?: string | undefined;
   notes?: string | undefined;
+  address?: ClientCreateAddress | undefined;
   taxSettings?: ClientTaxSettings | undefined;
   invoiceRemindersEnabled?: boolean | undefined;
   attachInvoicePdf?: boolean | undefined;
@@ -42,11 +51,43 @@ export const ClientCreateStatus$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(ClientCreateStatus));
 
 /** @internal */
+export type ClientCreateAddress$Outbound = {
+  street?: string | null | undefined;
+  city?: string | null | undefined;
+  state?: string | null | undefined;
+  postalCode?: string | null | undefined;
+  country?: string | null | undefined;
+};
+
+/** @internal */
+export const ClientCreateAddress$outboundSchema: z.ZodMiniType<
+  ClientCreateAddress$Outbound,
+  ClientCreateAddress
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    street: z.optional(z.nullable(z.string())),
+    city: z.optional(z.nullable(z.string())),
+    state: z.optional(z.nullable(z.string())),
+    postalCode: z.optional(z.nullable(z.string())),
+    country: z.optional(z.nullable(z.string())),
+  })
+);
+
+export function clientCreateAddressToJSON(
+  clientCreateAddress: ClientCreateAddress,
+): string {
+  return JSON.stringify(
+    ClientCreateAddress$outboundSchema.parse(clientCreateAddress),
+  );
+}
+
+/** @internal */
 export type ClientCreate$Outbound = {
   name: string;
   status: string;
   businessId?: string | undefined;
   notes?: string | undefined;
+  address?: ClientCreateAddress$Outbound | undefined;
   taxSettings?: ClientTaxSettings$Outbound | undefined;
   invoiceRemindersEnabled?: boolean | undefined;
   attachInvoicePdf?: boolean | undefined;
@@ -63,6 +104,7 @@ export const ClientCreate$outboundSchema: z.ZodMiniType<
     status: z._default(ClientCreateStatus$outboundSchema, "active"),
     businessId: z.optional(z.string()),
     notes: z.optional(z.string()),
+    address: z.optional(z.lazy(() => ClientCreateAddress$outboundSchema)),
     taxSettings: z.optional(ClientTaxSettings$outboundSchema),
     invoiceRemindersEnabled: z.optional(z.boolean()),
     attachInvoicePdf: z.optional(z.boolean()),

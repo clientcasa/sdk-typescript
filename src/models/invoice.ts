@@ -66,7 +66,11 @@ export type Invoice = {
    */
   creditApplied: number;
   /**
-   * What is outstanding on the invoice: total − amountPaid − creditApplied while it is open (`sent`); 0 for a draft, paid, void or written-off invoice — a written-off balance is forgiven, not owed.
+   * The total of payments on this invoice refunded to the client from a credit note. These refunds still count toward settling the invoice.
+   */
+  creditRefunded: number;
+  /**
+   * What is outstanding on the invoice: total − amountPaid − creditApplied − creditRefunded while it is open (`sent`); 0 for a draft, paid, void or written-off invoice — a written-off balance is forgiven, not owed.
    */
   balanceDue: number;
   /**
@@ -130,6 +134,7 @@ export const Invoice$inboundSchema: z.ZodMiniType<Invoice, unknown> =
       total: types.number(),
       amountPaid: types.number(),
       creditApplied: types.number(),
+      creditRefunded: types.number(),
       balanceDue: types.number(),
       overdue: types.boolean(),
       supersedesInvoice: types.nullable(types.string()),
