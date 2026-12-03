@@ -13,7 +13,6 @@ let value: CreatePaymentRequest = {
     amount: 5562.48,
     receivedDate: new Date("2025-07-28"),
     method: "venmo",
-    refundOfId: "550e8400-e29b-41d4-a716-446655440000",
   },
 };
 ```

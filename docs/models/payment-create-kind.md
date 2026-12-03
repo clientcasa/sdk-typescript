@@ -11,5 +11,5 @@ let value: PaymentCreateKind = "adjustment";
 ## Values
 
 ```typescript
-"payment" | "refund" | "adjustment"
+"payment" | "adjustment"
 ```
