@@ -5,11 +5,11 @@
 ```typescript
 import { PaymentCreateKind } from "@clientcasa/sdk/models";
 
-let value: PaymentCreateKind = "adjustment";
+let value: PaymentCreateKind = "payment";
 ```
 
 ## Values
 
 ```typescript
-"payment" | "adjustment"
+"payment"
 ```
