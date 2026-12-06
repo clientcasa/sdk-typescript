@@ -98,7 +98,7 @@ export class Payments extends ClientSDK {
    * Record a manual payment
    *
    * @remarks
-   * Records a manually-collected payment (check, bank transfer, cash, etc.). Stripe payments are recorded automatically via webhooks and cannot be created here. Payments are immutable after creation except for `reference` and `notes`. Record refunds in the dashboard. A negative `amount`, any `refundOfId`, or `kind` set to `refund` returns 400 with `error.details.code` set to `refunds_not_available`. `sendReceipt` defaults to false. The API refuses `true`. Send receipts from the dashboard (Receipts → Send).
+   * Records a manually-collected payment (check, bank transfer, cash, etc.). Stripe payments are recorded automatically via webhooks and cannot be created here. Payments are immutable after creation except for `reference` and `notes`. Record refunds in the dashboard. A negative `amount`, any `refundOfId`, or `kind` set to `refund` returns 400 with `error.details.code` set to `refunds_not_available`. Chargebacks, dispute fees and adjustments come from your payment provider. Setting `kind` to `chargeback`, `dispute_fee` or `adjustment` returns 400 with `error.details.code` set to `payment_kind_provider_only`. `sendReceipt` defaults to false. The API refuses `true`. Send receipts from the dashboard (Receipts → Send).
    */
   async create(
     security: operations.CreatePaymentSecurity,

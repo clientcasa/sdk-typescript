@@ -20,7 +20,6 @@ export type PaymentCreateMethod = ClosedEnum<typeof PaymentCreateMethod>;
 
 export const PaymentCreateKind = {
   Payment: "payment",
-  Adjustment: "adjustment",
 } as const;
 export type PaymentCreateKind = ClosedEnum<typeof PaymentCreateKind>;
 
