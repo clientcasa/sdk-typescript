@@ -154,6 +154,7 @@ export const DetailsCode = {
   WebsitePageLimit: "website_page_limit",
   WebsitePageOrderChanged: "website_page_order_changed",
   WebsitePageRestoreExpired: "website_page_restore_expired",
+  WebsitePageRestoreParentRequired: "website_page_restore_parent_required",
   WebsitePageTitleRequired: "website_page_title_required",
   WebsitePageTitleTooLong: "website_page_title_too_long",
   WebsitePageUnavailable: "website_page_unavailable",
