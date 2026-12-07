@@ -54,6 +54,7 @@ export const ListWebhooksEvent = {
   ScheduleInstallmentPaid: "schedule_installment_paid",
   ScheduleCompleted: "schedule_completed",
   PaymentPlanInvoicePrepared: "payment_plan_invoice_prepared",
+  InvoiceAutoDrafted: "invoice_auto_drafted",
   PaymentPlanReopened: "payment_plan_reopened",
   PaymentPlanSendingPaused: "payment_plan_sending_paused",
   DocumentProcessed: "document_processed",
