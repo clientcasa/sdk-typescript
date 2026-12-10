@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: c3d001b437017296ab09773418e89b99
+  docChecksum: 41a9ede243847859fdb58d8f10cfd966
   docVersion: 1.0.0
-  speakeasyVersion: 1.813.4
-  generationVersion: 2.969.7
-  releaseVersion: 0.8.4
-  configChecksum: a527afe5c67adec6765482aae73851c9
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 0.8.5
+  configChecksum: 8f831ae1ca779f20d48501b777bd8a2d
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: f03301de-7381-466f-8295-f19c2c934f99
-  pristine_commit_hash: bc794d944e29fd3d4a46fcfd4efe5978a60a2c46
-  pristine_tree_hash: 63690dbb4e8b57e17cd57da481beadadc6ed45db
+  generation_id: c8f0311b-f02c-44cd-9116-08f05d3cf2a0
+  pristine_commit_hash: 07eef4833c748e525a983387d0fb31c1146020a0
+  pristine_tree_hash: 8e847beb554931ee019ef25e8341217a2bb6cb58
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:fd3012dd829dcab8c5456cb32fe5353e8e05c5b6
-    pristine_git_object: 69a5838c6218c80bbae4eb752a08b2bab21f9bcf
+    last_write_checksum: sha1:a2393cf795afaf7d345fcf824c06358053785063
+    pristine_git_object: 49618ddd1ad6062639dcb956b4edeb06e491db51
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -837,8 +837,8 @@ trackedFiles:
     pristine_git_object: 9d83f0fae0266fcb7663e8e103082be6a24c0dd3
   docs/models/operations/create-time-entry-request.md:
     id: 3b5e97c102c3
-    last_write_checksum: sha1:97038647f92ae0f40ec5a5a16c36062716a0a883
-    pristine_git_object: 7a5bc1f14b92de03e956fdce207a7e6472435cb0
+    last_write_checksum: sha1:5e73836b8aab9e09bc354da101c7d3c36ea5d00d
+    pristine_git_object: bba06bd842b8b6e2c1d6c151c69a51b00fffdc95
   docs/models/operations/create-time-entry-security.md:
     id: 97ba8e7676e9
     last_write_checksum: sha1:2141b1b1598a4c6e48cca5878f4846be9007d8f2
@@ -2329,8 +2329,8 @@ trackedFiles:
     pristine_git_object: 25bcebad99d1dc716aec885aa48e94130051c6d4
   docs/models/time-entry-create.md:
     id: f97e98baf290
-    last_write_checksum: sha1:b083027c35fd11b04c67c7ef516538fec35974ed
-    pristine_git_object: 17f887cb79d1673a31cacb675889f3353d2f463e
+    last_write_checksum: sha1:256083370d687709bf29e92f3934b7294206684f
+    pristine_git_object: 886a2b0602913fced64c59dad7eec88e2afc1964
   docs/models/time-entry-list.md:
     id: af2c626090c3
     last_write_checksum: sha1:e5ff89a7d2520732212c289a41d40825764daea2
@@ -2953,8 +2953,8 @@ trackedFiles:
     pristine_git_object: da62d46a062b320932b0a6110cc7ac747863b8d4
   docs/sdks/timeentries/README.md:
     id: cce86ed4959c
-    last_write_checksum: sha1:3b3fade662cab35797854fd80eeef80709d3ae93
-    pristine_git_object: f05f3d43bdab7a9dd1cdb9403bc07227bd40e66f
+    last_write_checksum: sha1:20990aa4885ec25158fc61516cbbbd248c475b6d
+    pristine_git_object: 6db5a2adee23d7a8e93dc056d715fa23ddf046df
   docs/sdks/timelineitems/README.md:
     id: 7c0400da81fe
     last_write_checksum: sha1:9d4eff99c5dd12647980f4fdea0f08942200885e
@@ -2965,8 +2965,8 @@ trackedFiles:
     pristine_git_object: 722168ce5ad9adb23fa4bea6ee2d9d4b0241c707
   docs/sdks/transactions/README.md:
     id: 85592abe3c6b
-    last_write_checksum: sha1:3e9a7a0728597ea2e0e45135f9a59cef12e5e028
-    pristine_git_object: 6eceaf29809057d70bbc9884aa520dd7c8d82105
+    last_write_checksum: sha1:5241bec105967533d8fc383acd06f9549300718b
+    pristine_git_object: ed86d5fc74aa5f94e42138dee9fa5265da5cad84
   docs/sdks/vendors/README.md:
     id: e074853ab7b5
     last_write_checksum: sha1:790300d1d7a3560f921c0918ec5de39c7af83118
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:0f8a8f390bc9065ea04433bd690bb99f95ce3701
-    pristine_git_object: 3ff6df0064fa968e5211c6414c84648bb7bb2cfc
+    last_write_checksum: sha1:c967b1e13e781316e4067cca556c7fb89714c8b2
+    pristine_git_object: e5ceb488105b8deabde50f192dff022da93c754c
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:b35d5079ea08cea7ba89475a29b535167a3ca78b
-    pristine_git_object: 39149e21bd3f888a35a3bb4d9cf4676ab73b901a
+    last_write_checksum: sha1:24c8f2afa265d939961551c476bdacb34b7587b1
+    pristine_git_object: 84dc9e53030dfa72a8f270549578a6717e5bad18
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3345,8 +3345,8 @@ trackedFiles:
     pristine_git_object: a0fbc546dda8520bc51448a063decb1e9ffe08a1
   src/funcs/time-entries-create.ts:
     id: ee670636414c
-    last_write_checksum: sha1:3a665e469998db33f4aad56fa0484779e6506dd8
-    pristine_git_object: 2e097ce67591172cb16a6484bb49bbbb7af80e20
+    last_write_checksum: sha1:b0c9717563d509797d81061e94600fc81f27fca2
+    pristine_git_object: a896e7cbe1555f282d3a07f1e4afd9f50666cff2
   src/funcs/time-entries-delete.ts:
     id: 0f1b452a8398
     last_write_checksum: sha1:e4502b2a1c9ed1bcdf91fee20be652cb558b1455
@@ -3401,8 +3401,8 @@ trackedFiles:
     pristine_git_object: 3803cbbec7a1523702252071f66aa5032e08e65f
   src/funcs/transactions-create.ts:
     id: 7a35ce711b1c
-    last_write_checksum: sha1:6b3b5c269e96899d51abcdde2b2eac5eabefb966
-    pristine_git_object: 3380cb253299c089d76731a304ffe1eeab879983
+    last_write_checksum: sha1:3c5c6c90bb338fc1f30509a0a3cba3c81b736e93
+    pristine_git_object: 62df7f5b51dbee531fe530d88ec52dcfbe5cbb59
   src/funcs/transactions-delete.ts:
     id: 4edc4df50808
     last_write_checksum: sha1:a1d6831e1df5655f955409190fd0d5e99ebfa1f0
@@ -3417,8 +3417,8 @@ trackedFiles:
     pristine_git_object: c40f45f37633376ac6c1768c0211185d92f7e485
   src/funcs/transactions-update.ts:
     id: 2160bf01b4ac
-    last_write_checksum: sha1:77c9505aedde66a0de961f0d350e6dd1094a7ceb
-    pristine_git_object: 58d004b3a3e5a5fd04265c6bc9a747477477f49d
+    last_write_checksum: sha1:f1b670ddb7ff8556ef359fab6ab1763026fc749d
+    pristine_git_object: d938ee2bb9f173b8560546fb6051a90f4f2071aa
   src/funcs/vendors-create.ts:
     id: e2a6b7e0e0bf
     last_write_checksum: sha1:84b64257849426b126a19cf916a650432f2b9493
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:eeece46f192f01206157adbd1c9aea5fcc2da9b4
-    pristine_git_object: 1895af3b46575a1547255ede9e57c6eee3849604
+    last_write_checksum: sha1:de75fe71a3761352b9b82b681a97804d25286227
+    pristine_git_object: dbaf12de4e2a4a93fda494131dc8121254bb2d2a
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:c48d8804368c7e32648096495cec73bf6b6221d9
-    pristine_git_object: 01fcf556daef74f65cd37a5c4ea96ae2f83106e5
+    last_write_checksum: sha1:2fd92c10d77656500c5f326629cdc79ddfa81010
+    pristine_git_object: a5c9a4f11f009c75a469b8242409850874e763ff
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -4353,8 +4353,8 @@ trackedFiles:
     pristine_git_object: 3793995a654a4ccce5927d5f026043a8aba3f732
   src/models/time-entry-create.ts:
     id: bea6d9597aa3
-    last_write_checksum: sha1:eb4a3638efc9d74ae5ad8e6cf081ffb7064c13b7
-    pristine_git_object: d531dd57f3fa4c0c3d539259e96ca274d71324d2
+    last_write_checksum: sha1:27c1d25d80509dce988cf83ce35a5c7a9683899f
+    pristine_git_object: 12d96f6fbb6e39aaf8dfdc508eef476c6acb1fbb
   src/models/time-entry-list.ts:
     id: 7de583019f11
     last_write_checksum: sha1:a533b3292e98507af1fde5b36a56ab979f003615
@@ -4661,12 +4661,12 @@ trackedFiles:
     pristine_git_object: 3fbe3b8921671d4594ba668f142d65f4d3db6abb
   src/sdk/time-entries.lazy.ts:
     id: 78b4f92b53cb
-    last_write_checksum: sha1:78e18c03b70f0b79b716e5d083b6a682b46afe5a
-    pristine_git_object: 76fce286700ec23c7cf1a500570c7662e2047335
+    last_write_checksum: sha1:badca4e911acb86cee4367ab4ddfbf0469e33501
+    pristine_git_object: 0c3b72674288154700896f137b04c5b973be8839
   src/sdk/time-entries.ts:
     id: 1d275c540d29
-    last_write_checksum: sha1:008dd03b1bf8f329f0e9f3fe94cc4d7759869763
-    pristine_git_object: 332da2e903af14ac1a89df61cd82615b5867e4b0
+    last_write_checksum: sha1:a6a067e5ed84b3877a26e27770fb0addacc77046
+    pristine_git_object: a15773e02d2903b1f107b98b0cf19b843ae1c515
   src/sdk/timeline-items.lazy.ts:
     id: 7c279fa22000
     last_write_checksum: sha1:08a350bd160b73590d47279c047ac8e4cffdb24d
@@ -4685,12 +4685,12 @@ trackedFiles:
     pristine_git_object: 2557f63f9b25784086ff7ae4bd3447699f09eb8d
   src/sdk/transactions.lazy.ts:
     id: 13e318ff74e8
-    last_write_checksum: sha1:f1710159013c75969d87f3e426a6155723fc4731
-    pristine_git_object: b5aaf59191322fb62ae243df0da490de7f10dbba
+    last_write_checksum: sha1:c59a60347a5272380afe424d5323facc9a516966
+    pristine_git_object: b16606dccabbfcfd7a05a53bb9051719bd0f4496
   src/sdk/transactions.ts:
     id: bcd7a9b32ed7
-    last_write_checksum: sha1:0a1b870c72c0ac744726a58ebc5e189532d2423a
-    pristine_git_object: d6ecff318f457052d0d82f37f3ee90e409d7ac75
+    last_write_checksum: sha1:c84f732fd2cf150f989d7e5930dc1c2034db9570
+    pristine_git_object: 04ab62e1cbc22fedba9e791ecdf554c5cf24f074
   src/sdk/vendors.lazy.ts:
     id: 56f3b0fe4f5c
     last_write_checksum: sha1:7ec382988aa937845f93c3834679a7ccda7be57b
@@ -5847,7 +5847,7 @@ examples:
         header:
           Idempotency-Key: "create-client-2026-05-24-a1b2c3"
       requestBody:
-        application/json: {"projectId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-08-03", "hours": 1367.83, "billable": true, "rateType": "standard"}
+        application/json: {"projectId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "hours": 1367.83, "billable": true, "rateType": "standard"}
       responses:
         "201":
           application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-10-21", "hours": 1254.25, "description": "until surprisingly hmph encode leading nasalise provided agreeable athwart", "billable": false, "rateType": "overtime", "customMultiplierName": "<value>", "rateOverride": null, "effectiveRate": 1655.39, "workerName": null, "createdAt": "2024-03-11T09:10:19.504Z", "updatedAt": "2024-03-03T21:36:57.967Z"}
@@ -7045,4 +7045,4 @@ examples:
         "500":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.clients.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.clients.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.clients.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.clients.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.clients.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contacts.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contacts.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contacts.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contacts.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contacts.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projects.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projects.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projects.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projects.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projects.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.invoices.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.invoices.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.invoices.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.invoices.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.invoices.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.creditNotes.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.creditNotes.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contracts.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contracts.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contracts.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contracts.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.contracts.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.documentVersions.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.documentVersions.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.forms.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.forms.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.formSubmissions.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.formSubmissions.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.formAttachments.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.inquiries.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payments.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payments.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payments.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payments.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payouts.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.payouts.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.sales.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.sales.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timeEntries.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timeEntries.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timeEntries.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timeEntries.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timeEntries.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.milestones.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.milestones.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.milestones.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.milestones.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.milestones.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.calendarEvents.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.calendarEvents.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.calendarEvents.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.calendarEvents.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.transactions.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.transactions.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.transactions.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.catalogItems.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.catalogItems.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.catalogItems.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.catalogItems.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.catalogItems.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDays.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDays.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDays.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDays.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDays.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timelineItems.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timelineItems.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timelineItems.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timelineItems.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.timelineItems.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.vendors.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.vendors.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.vendors.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.vendors.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.vendors.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.venues.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.venues.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.venues.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.venues.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.venues.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.webhooks.list()`: \n  *  `request.event` **Changed**\n  *  `response.data[].events[].enum(invoiceAutoDrafted)` **Added**\n  *  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.webhooks.create()`: \n  *  `request.body.events[].enum(invoiceAutoDrafted)` **Added**\n  *  `response.events[].enum(invoiceAutoDrafted)` **Added**\n  *  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.webhooks.get()`: \n  *  `response.events[].enum(invoiceAutoDrafted)` **Added**\n  *  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.webhooks.delete()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.webhooks.update()`: \n  *  `request.body.events[].enum(invoiceAutoDrafted)` **Added**\n  *  `response.events[].enum(invoiceAutoDrafted)` **Added**\n  *  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.toDos.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.toDos.create()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.toDos.get()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.toDos.update()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.list()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(websitePageRestoreParentRequired)` **Added**\n"
+releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.clients.list()`:  `error.details.code` **Changed**\n* `clientcasa.clients.create()`:  `error.details.code` **Changed**\n* `clientcasa.clients.get()`:  `error.details.code` **Changed**\n* `clientcasa.clients.delete()`:  `error.details.code` **Changed**\n* `clientcasa.clients.update()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.update()`:  `error.details.code` **Changed**\n* `clientcasa.projects.list()`:  `error.details.code` **Changed**\n* `clientcasa.projects.create()`:  `error.details.code` **Changed**\n* `clientcasa.projects.get()`:  `error.details.code` **Changed**\n* `clientcasa.projects.delete()`:  `error.details.code` **Changed**\n* `clientcasa.projects.update()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.list()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.create()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.get()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.delete()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.update()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.update()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**\n* `clientcasa.forms.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms.get()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**\n* `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**\n* `clientcasa.inquiries.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.list()`:  `error.details.code` **Changed**\n* `clientcasa.payments.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.get()`:  `error.details.code` **Changed**\n* `clientcasa.payments.update()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.list()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.get()`:  `error.details.code` **Changed**\n* `clientcasa.sales.list()`:  `error.details.code` **Changed**\n* `clientcasa.sales.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.create()`: \n  *  `request.body.date` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.list()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.create()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.get()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.delete()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.update()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.list()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.create()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.get()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.update()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.venues.list()`:  `error.details.code` **Changed**\n* `clientcasa.venues.create()`:  `error.details.code` **Changed**\n* `clientcasa.venues.get()`:  `error.details.code` **Changed**\n* `clientcasa.venues.delete()`:  `error.details.code` **Changed**\n* `clientcasa.venues.update()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.list()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.create()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.get()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.update()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.list()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.create()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.get()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.update()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**\n"
