@@ -11,8 +11,7 @@ let value: CreateTimeEntryRequest = {
     projectId: "550e8400-e29b-41d4-a716-446655440000",
     memberId: "550e8400-e29b-41d4-a716-446655440000",
     catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
-    date: new Date("2024-05-08"),
-    hours: 7360.52,
+    hours: 1168.88,
   },
 };
 ```

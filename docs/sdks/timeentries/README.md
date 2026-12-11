@@ -96,7 +96,7 @@ run();
 
 ## create
 
-When memberId is omitted, the time entry is logged for the connected user in this account.
+When date is omitted, it defaults to today in the account’s time zone. When memberId is omitted, the time entry is logged for the connected user in this account.
 
 ### Example Usage
 
@@ -115,7 +115,6 @@ async function run() {
       projectId: "550e8400-e29b-41d4-a716-446655440000",
       memberId: "550e8400-e29b-41d4-a716-446655440000",
       catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
-      date: new Date("2025-08-03"),
       hours: 1367.83,
     },
   });
@@ -147,7 +146,6 @@ async function run() {
       projectId: "550e8400-e29b-41d4-a716-446655440000",
       memberId: "550e8400-e29b-41d4-a716-446655440000",
       catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
-      date: new Date("2025-08-03"),
       hours: 1367.83,
     },
   });

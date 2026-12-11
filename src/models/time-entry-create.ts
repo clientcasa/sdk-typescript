@@ -29,7 +29,7 @@ export type TimeEntryCreate = {
    * UUID v4
    */
   catalogItemId?: string | undefined;
-  date: Date;
+  date?: Date | undefined;
   hours: number;
   description?: string | undefined;
   billable?: boolean | undefined;
@@ -49,7 +49,7 @@ export type TimeEntryCreate$Outbound = {
   projectId: string;
   memberId?: string | undefined;
   catalogItemId?: string | undefined;
-  date: string;
+  date?: string | undefined;
   hours: number;
   description?: string | undefined;
   billable: boolean;
@@ -68,10 +68,10 @@ export const TimeEntryCreate$outboundSchema: z.ZodMiniType<
     projectId: z.string(),
     memberId: z.optional(z.string()),
     catalogItemId: z.optional(z.string()),
-    date: z.pipe(
+    date: z.optional(z.pipe(
       z.date(),
       z.transform(v => v.toISOString().slice(0, "YYYY-MM-DD".length)),
-    ),
+    )),
     hours: z.number(),
     description: z.optional(z.string()),
     billable: z._default(z.boolean(), true),
