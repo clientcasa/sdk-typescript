@@ -116,7 +116,7 @@ export class Webhooks extends ClientSDK {
    * Subscribe to events
    *
    * @remarks
-   * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`. The `client_reply` event delivery follows `ClientReplyWebhookDelivery`.
+   * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`. The `client_reply` event delivery follows `ClientReplyWebhookDelivery`. Invoice and sale dispute openings follow `PaymentDisputedWebhookDelivery`. Won and lost disputes follow `PaymentDisputeClosedWebhookDelivery`. Each delivery type fires once per Stripe dispute. Refund events are for refunds.
    */
   async create(
     security: operations.CreateWebhookSecurity,
