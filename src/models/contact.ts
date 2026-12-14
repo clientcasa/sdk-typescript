@@ -22,7 +22,7 @@ export type Contact = {
    * UUID v4
    */
   id: string;
-  name: string;
+  name: string | null;
   email: string | null;
   phone: string | null;
   title: string | null;
@@ -55,7 +55,7 @@ export const Contact$inboundSchema: z.ZodMiniType<Contact, unknown> =
   /* @__PURE__ */ lazySchema$(() =>
     z.object({
       id: types.string(),
-      name: types.string(),
+      name: types.nullable(types.string()),
       email: types.nullable(types.string()),
       phone: types.nullable(types.string()),
       title: types.nullable(types.string()),
