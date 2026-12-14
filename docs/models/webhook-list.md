@@ -12,7 +12,7 @@ let value: WebhookList = {
       name: "<value>",
       url: "https://infinite-pronoun.info/",
       events: [
-        "document_processed",
+        "document_action_created",
       ],
       enabled: true,
       source: "make",

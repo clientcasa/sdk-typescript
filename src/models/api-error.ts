@@ -280,6 +280,7 @@ export const DetailsCode = {
   PaymentStatusFinal: "payment_status_final",
   PaymentReferenceLocked: "payment_reference_locked",
   PaymentClientMismatch: "payment_client_mismatch",
+  PaymentCurrencyMismatch: "payment_currency_mismatch",
   PaymentTargetNotCollectible: "payment_target_not_collectible",
   PaymentOriginInvoiceUnlicensed: "payment_origin_invoice_unlicensed",
   PaymentOriginInvoiceMismatch: "payment_origin_invoice_mismatch",

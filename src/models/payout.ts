@@ -39,7 +39,7 @@ export type Payout = {
    */
   grossTotal: number | null;
   /**
-   * Read-only: the Stripe processing fees withheld from the payments in this deposit. `null` means NOT MEASURED — see `lastReconciledAt`. It is not a fee-free deposit.
+   * Read-only: net Stripe fees in this deposit, including dispute fees and fee reversals. `null` means NOT MEASURED — see `lastReconciledAt`. It is not a fee-free deposit.
    */
   feeTotal: number | null;
   /**
@@ -47,7 +47,7 @@ export type Payout = {
    */
   refundTotal: number | null;
   /**
-   * Read-only: the dispute withdrawals — chargebacks and dispute fees — Stripe took out of this deposit, as a positive amount. Bucketed apart from fees and refunds so the deposit reconciles: `grossTotal - feeTotal - refundTotal - disputeTotal + unattributedTotal = amount`. `null` means NOT RECORDED, and it does NOT mean "this deposit had no disputes": the deposit was reconciled before dispute withdrawals were bucketed separately, or it has not been reconciled yet. A dispute inside such a deposit was counted in `paymentCount` and landed in no bucket, so on those rows the identity above is short by exactly the dispute amount — which is why this reads `null` rather than `0`. `0` means the deposit was examined and carried no dispute activity. Unlike `unattributedTotal`, this applies to automatic and manual payouts alike — there is no arm on which the question does not apply.
+   * Read-only: net disputed payment principal, including chargebacks. Withdrawals increase the total and reinstatements decrease it. Dispute fees are included in feeTotal. `grossTotal - feeTotal - refundTotal - disputeTotal + unattributedTotal = amount`. `null` means NOT RECORDED, and it does NOT mean "this deposit had no disputes": the deposit was reconciled before dispute withdrawals were bucketed separately, or it has not been reconciled yet. A dispute inside such a deposit was counted in `paymentCount` and landed in no bucket, so on those rows the identity above is short by exactly the dispute amount — which is why this reads `null` rather than `0`. `0` means the dispute movements in the deposit netted to zero. Unlike `unattributedTotal`, this applies to automatic and manual payouts alike — there is no arm on which the question does not apply.
    */
   disputeTotal: number | null;
   /**

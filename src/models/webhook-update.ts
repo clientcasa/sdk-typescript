@@ -19,6 +19,7 @@ export const WebhookUpdateEvent = {
   InvoicePaid: "invoice_paid",
   InvoicePaymentFailed: "invoice_payment_failed",
   InvoiceDisputed: "invoice_disputed",
+  InvoiceDisputeClosed: "invoice_dispute_closed",
   InvoiceClosedPaymentReceived: "invoice_closed_payment_received",
   InvoicePaymentReminder: "invoice_payment_reminder",
   PaymentReceived: "payment_received",
@@ -42,6 +43,8 @@ export const WebhookUpdateEvent = {
   DocumentNeedsReview: "document_needs_review",
   DocumentFailed: "document_failed",
   ClientCreated: "client_created",
+  NewsletterSubscribed: "newsletter_subscribed",
+  NewsletterUnsubscribed: "newsletter_unsubscribed",
   ContactCreated: "contact_created",
   ProjectCreated: "project_created",
   ProjectStageChanged: "project_stage_changed",
@@ -98,6 +101,8 @@ export const WebhookUpdateEvent = {
   EmailDeliveryFailed: "email_delivery_failed",
   SaleCompleted: "sale_completed",
   SaleRefunded: "sale_refunded",
+  SaleDisputed: "sale_disputed",
+  SaleDisputeClosed: "sale_dispute_closed",
   SaleVoided: "sale_voided",
   SaleReceiptSent: "sale_receipt_sent",
   SaleViewed: "sale_viewed",
@@ -111,6 +116,8 @@ export const WebhookUpdateEvent = {
   CreditNoteVoided: "credit_note_voided",
   TaxDeadlineUpcoming: "tax_deadline_upcoming",
   ReminderSent: "reminder_sent",
+  TestimonialReceived: "testimonial_received",
+  TestimonialPublished: "testimonial_published",
 } as const;
 export type WebhookUpdateEvent = ClosedEnum<typeof WebhookUpdateEvent>;
 

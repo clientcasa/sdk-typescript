@@ -8,15 +8,15 @@ import { Contact } from "@clientcasa/sdk/models";
 let value: Contact = {
   id: "550e8400-e29b-41d4-a716-446655440000",
   name: "<value>",
-  email: "Dangelo.Johnston@gmail.com",
-  phone: "291.882.3491 x172",
+  email: "Lisandro.Hammes@gmail.com",
+  phone: "917-823-4911",
   title: "<value>",
-  role: "billing",
-  isPrimary: false,
+  role: "primary",
+  isPrimary: true,
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   sourceSubmissionId: "550e8400-e29b-41d4-a716-446655440000",
-  createdAt: new Date("2024-06-14T04:53:15.198Z"),
-  updatedAt: new Date("2025-10-07T09:24:29.963Z"),
+  createdAt: new Date("2025-10-22T22:39:05.561Z"),
+  updatedAt: new Date("2026-01-02T07:51:08.268Z"),
 };
 ```
 

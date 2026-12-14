@@ -65,6 +65,9 @@ export type Payment = {
   kind: PaymentKind;
   reference: string | null;
   notes: string | null;
+  /**
+   * Net amount in the payment currency. Null when the payment settled in another currency or Stripe's fee details aren't known yet.
+   */
   netAmount: number | null;
   /**
    * UUID v4
