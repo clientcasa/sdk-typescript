@@ -10,7 +10,7 @@ let value: Webhook = {
   name: "<value>",
   url: "https://sad-outlaw.org",
   events: [
-    "contract_viewed",
+    "contract_recipient_signed",
   ],
   enabled: true,
   source: "n8n",

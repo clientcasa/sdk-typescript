@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: ac2e99ec38863131906f3117b4474cfa
+  docChecksum: 7c1c61ee190f0142fc8ca8a44eb48b81
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.3
-  generationVersion: 2.973.1
-  releaseVersion: 0.8.6
-  configChecksum: b016f54fe431390d714d228d0aa9ba66
+  speakeasyVersion: 1.814.4
+  generationVersion: 2.973.3
+  releaseVersion: 0.8.7
+  configChecksum: f5c0cc7fd344e7e9333273e1db746fb7
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 859c12e1-96bf-4c1a-81a8-1fb74ee3a7af
-  pristine_commit_hash: 867db531736d035871f6f13a44c5427215a64584
-  pristine_tree_hash: 70a4f408c078235e7ea20af17e644dfdbd131d11
+  generation_id: 75c58f28-54e6-44a0-aa11-231cd1758c3f
+  pristine_commit_hash: 6a1f3147b75a6a221ec5a9a8dd9965e5f4e963b8
+  pristine_tree_hash: 454c9fd67a703029a9a9adc78c0027c8bf2465da
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:44dbbf70f664116844fd254fb07a252d6b41c879
-    pristine_git_object: 4f6c6a853a5f73c1974d90255b963d5820dccad1
+    last_write_checksum: sha1:4dbf58a69737900e3e5508a737c2ff878b144873
+    pristine_git_object: 344f0fa56312b47f27b4156393cd7c95fd3812a3
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -1893,8 +1893,8 @@ trackedFiles:
     pristine_git_object: 4a4d07b7f1713481050faf6c1a8a1295ab39b76a
   docs/models/operations/list-webhooks-event.md:
     id: 36b4a6b58338
-    last_write_checksum: sha1:edd1b3d6284026db791d5f42da8dd5904720095b
-    pristine_git_object: 346207cfe7d6ed286a8758b15c723e90f4b6c805
+    last_write_checksum: sha1:9ab85f27a6a568e2d290bde1d56b1572e933bbb9
+    pristine_git_object: c10803515b451c79e19f3bcb51401442f0a65499
   docs/models/operations/list-webhooks-request.md:
     id: "63433497e164"
     last_write_checksum: sha1:af459bc6c4954ccf7ed75ceb1cad0bfc251fa92a
@@ -2221,8 +2221,8 @@ trackedFiles:
     pristine_git_object: e54ce19e08e373b6c5c8a1e3ebbf07a25d475463
   docs/models/payment.md:
     id: "148626901595"
-    last_write_checksum: sha1:b2ed4838993c43170f2fc57030a9a9c7cd145c95
-    pristine_git_object: 9520b64684b6c89b1da762091053efca82779c73
+    last_write_checksum: sha1:8a580e65a2a7a137d1ca0793b994ba59bd3e9761
+    pristine_git_object: 5d18cb6c6090f893bce36d35e4f8831d53de427f
   docs/models/payout-list.md:
     id: df5a22c1aed3
     last_write_checksum: sha1:353fd1c2191d5599e2a486db773ce2828196a790
@@ -2833,8 +2833,8 @@ trackedFiles:
     pristine_git_object: 8cd4dc3eb00254cff6d56304eb8e4927186a7061
   docs/models/webhook-create-event.md:
     id: 76ced2e825cb
-    last_write_checksum: sha1:6d4f30868f3bde735096e52bd6c25857983c5c07
-    pristine_git_object: 0f178901546fc6f967b978210d4635ee3387a3f6
+    last_write_checksum: sha1:ebd5e332025c57168a458c2e04708ae7ec49bd48
+    pristine_git_object: 964f4d4bd1845c392ca14182d7a0d2df143d654f
   docs/models/webhook-create-source.md:
     id: b288ee9f852d
     last_write_checksum: sha1:26c6400cd840c2cf1295ec45ee756a799bea84d1
@@ -2845,28 +2845,28 @@ trackedFiles:
     pristine_git_object: 71af426108859d57fe5684b7e2059f8c21114cb5
   docs/models/webhook-event.md:
     id: f525134aac0f
-    last_write_checksum: sha1:43bc97dcd0fe92ab9b776cb3e620b73671010e05
-    pristine_git_object: e28fb13cc815976312e95d9abcc3668cb705a80a
+    last_write_checksum: sha1:c49ed7a4464571a156d2f421bfdcdd8b970318b9
+    pristine_git_object: b215e8baf80f568bee73b79b14e925af249148dd
   docs/models/webhook-list.md:
     id: ea2a6077c7d9
-    last_write_checksum: sha1:d586ecefbb551331a5f04cd3af95ca4802f6fc6b
-    pristine_git_object: 6d53a74226103a49838e07305e054a938d6028f5
+    last_write_checksum: sha1:b8790c351bf4be4378cd7859496e0408f38c6e71
+    pristine_git_object: 825e482412e8bb2ff005bea55bec7f6bc99d3457
   docs/models/webhook-source.md:
     id: 2ca62536079d
     last_write_checksum: sha1:f219b54a8056e0f61ac7724601edab2f516984a2
     pristine_git_object: bdd0aff6271b2f1e136a2bc69be447a940390014
   docs/models/webhook-update-event.md:
     id: 0882ab64cbe8
-    last_write_checksum: sha1:491fd868fe262a4d429db236a22316e0e0e0ae9a
-    pristine_git_object: 130c963d7daab8e27b66f3df69fb7940e18274d5
+    last_write_checksum: sha1:0a3947ceea0ee09b150f1b11d041da0ab7025bff
+    pristine_git_object: 609825e128cfbd5d2738871327892bd040e59b64
   docs/models/webhook-update.md:
     id: 3bfbe2d2b64a
     last_write_checksum: sha1:64e7a202dded3c469868e95539936e9e48a5e872
     pristine_git_object: 0d6a4f7253cdd6571923b396dada5e50f28cb7af
   docs/models/webhook.md:
     id: 20220f003054
-    last_write_checksum: sha1:aa39d313934faaf1fe2768a8fd9b21fff7cf2ab6
-    pristine_git_object: a01d10eaa4749b0a454733c10de2b1b4cde946e7
+    last_write_checksum: sha1:2a793131acf856a1ecf6eda3ecdf968c7ac9ee68
+    pristine_git_object: 4bfc2353e620c8de1e4a782f89c98d0aeba2f667
   docs/sdks/calendarevents/README.md:
     id: bed80efa25ed
     last_write_checksum: sha1:b10ed0b30f9e51f14ec18b9caf316a8e1712bdef
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:70a63781b3ed152d7fc12d486fb92c34308dabc4
-    pristine_git_object: b30a281bca497b80c193c2d08112a820a55977ac
+    last_write_checksum: sha1:a4163741297dae041a0d6f2270164aab1e07b316
+    pristine_git_object: d0e15a3497fda164ecf23af6d42d1c96874cfb51
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:7885eb179bc78aa1baec53f82f392f9a80ed7125
-    pristine_git_object: 9f02aca26e795a7d8e128daec8c728010ece6e26
+    last_write_checksum: sha1:33c539e51e4873e633ee8ca408d8db6cca0de51f
+    pristine_git_object: 646bafd317d0a735565fd29f075fe30417e75fb8
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:520b69aa5e03100ca3ac3624a122127349a54c8b
-    pristine_git_object: d606257d780c61853953c405bcf9065d6661119c
+    last_write_checksum: sha1:f6c9f54c1674df6236b4e78070d850105d9d82a6
+    pristine_git_object: b4b2b7c2cf1347b683c58b30b0710e225c9cfa87
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:6ee6c198dc43c3fa98fbcd4dcd43bda062e64f64
-    pristine_git_object: 6de79d6441999838e9b649d903642afbafce8597
+    last_write_checksum: sha1:8d70f365914fd3255c6d41ffe8e102c2e6abd42d
+    pristine_git_object: 7599131b91b183eca529afa3c724de278d3dfd1e
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -4185,8 +4185,8 @@ trackedFiles:
     pristine_git_object: afae9801d9edff83ee3e7d812c8cdeab81d2e35f
   src/models/operations/list-webhooks.ts:
     id: d3d3a6c70dcc
-    last_write_checksum: sha1:207616259538e09ff7c026d33839ae4811a31dd5
-    pristine_git_object: d5ff04a4b10dc48e579ea1351b802ff30916bcf7
+    last_write_checksum: sha1:ec1688207b608411e47ecf6054c9030c0552dc96
+    pristine_git_object: bfb93d332d78e7ace98ffa64ce27e5577af8aff8
   src/models/operations/preview-plan-date-change.ts:
     id: 768e48d34f20
     last_write_checksum: sha1:553082cb07680b6ef59e22611c559c4a04c3fe30
@@ -4305,8 +4305,8 @@ trackedFiles:
     pristine_git_object: 631dcac84b284f3670cb337d4bbd8555e80f1f81
   src/models/payment.ts:
     id: aa98f2320aec
-    last_write_checksum: sha1:d1bc921c7ac59f5e8aa3fbfa100642eb8dd387e6
-    pristine_git_object: 3066841da103eaaa12e32c615ea649cd9635ee39
+    last_write_checksum: sha1:feada7506b4bec194410c407d9791af84497fcf3
+    pristine_git_object: 8d5b651bcf7357b964ce278f4e735c8f38db5663
   src/models/payout-list.ts:
     id: 4a35b4c69cf6
     last_write_checksum: sha1:0176fb5cc1a2328d28cc8726e031dd1f546cc83e
@@ -4461,20 +4461,20 @@ trackedFiles:
     pristine_git_object: f17d7b7aff4f990d7e8c7db6a844ba5a78f99f00
   src/models/webhook-create.ts:
     id: ccfb5ae20b3c
-    last_write_checksum: sha1:d515d05674b81147314a192b439f142dc19987a7
-    pristine_git_object: 3ea2001bf1771081843a114771ac0e4f99ea65f4
+    last_write_checksum: sha1:be7f9f1089c2d93462007db7e156af1352a79913
+    pristine_git_object: c40a7bb407a910683d9293ca6056eada124a9608
   src/models/webhook-list.ts:
     id: 3a817c970b66
     last_write_checksum: sha1:98eadda41415a757e7b7efe2673f5b04b8a21626
     pristine_git_object: a04cb8d4b5cad7678e7fc5bc6583823d92ceaf56
   src/models/webhook-update.ts:
     id: 4bbf1000a728
-    last_write_checksum: sha1:93dfd4aed1abfc02e99bbe5e5045e311b5642112
-    pristine_git_object: bfe68f77c54c80f2f31875826c8c8012d5320b88
+    last_write_checksum: sha1:5cb811335a8fd47d315a8c5f785c027e5f426121
+    pristine_git_object: c6da2c687bd02f4215fa84de8eb9df5cebb9ecc5
   src/models/webhook.ts:
     id: ba43924bde11
-    last_write_checksum: sha1:ccf397f443e5ce415d389050499c019a5ee413c4
-    pristine_git_object: c2a46848bd766eb175f3a6d534aeba959770da3e
+    last_write_checksum: sha1:8ae5061423cf1a803a5cf625f5ac8b63511733ce
+    pristine_git_object: e52a99361b5d65454b828cc68043c6e67521f269
   src/node.ts:
     id: aedbe4eb1617
     last_write_checksum: sha1:e8cd7a8747fa92dcf81cdfc28a4c299b9d933257
@@ -5767,7 +5767,7 @@ examples:
         application/json: {"clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "amount": 8834.59, "currency": "USD", "receivedDate": "2026-11-18", "method": "zelle", "kind": "payment", "sendReceipt": false}
       responses:
         "201":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 3453.57, "currency": "Danish Krone", "receivedDate": "2024-03-25", "method": "stripe", "status": "processing", "kind": "chargeback", "reference": "<value>", "notes": "<value>", "netAmount": 4928.76, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-02-05T16:40:12.674Z", "updatedAt": "2024-08-02T17:43:48.161Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 3453.57, "currency": "Danish Krone", "receivedDate": "2024-03-25", "method": "stripe", "status": "processing", "kind": "chargeback", "reference": "<value>", "failureMessage": "<value>", "notes": "<value>", "netAmount": 4928.76, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-02-05T16:40:12.674Z", "updatedAt": "2024-08-02T17:43:48.161Z"}
         "400":
           application/json: {"error": {"code": "internal_error", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5779,7 +5779,7 @@ examples:
           id: "550e8400-e29b-41d4-a716-446655440000"
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 4229.43, "currency": "Hryvnia", "receivedDate": "2025-06-18", "method": "check", "status": "pending", "kind": "payment", "reference": "<value>", "notes": "<value>", "netAmount": 7028.32, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2025-03-17T03:34:31.945Z", "updatedAt": "2024-08-01T01:48:39.638Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 4229.43, "currency": "Hryvnia", "receivedDate": "2025-06-18", "method": "check", "status": "pending", "kind": "payment", "reference": "<value>", "failureMessage": "<value>", "notes": "<value>", "netAmount": 7028.32, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2025-03-17T03:34:31.945Z", "updatedAt": "2024-08-01T01:48:39.638Z"}
         "401":
           application/json: {"error": {"code": "not_found", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5795,7 +5795,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 8020.65, "currency": "Namibia Dollar", "receivedDate": "2025-08-21", "method": "paypal", "status": "failed", "kind": "refund", "reference": "<value>", "notes": "<value>", "netAmount": 9792.1, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-02-15T06:28:47.457Z", "updatedAt": "2024-09-30T20:21:23.068Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "invoiceId": "550e8400-e29b-41d4-a716-446655440000", "saleId": "550e8400-e29b-41d4-a716-446655440000", "amount": 8020.65, "currency": "Namibia Dollar", "receivedDate": "2025-08-21", "method": "paypal", "status": "failed", "kind": "refund", "reference": "<value>", "failureMessage": "<value>", "notes": "<value>", "netAmount": 9792.1, "payoutId": "550e8400-e29b-41d4-a716-446655440000", "refundOfId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-02-15T06:28:47.457Z", "updatedAt": "2024-09-30T20:21:23.068Z"}
         "400":
           application/json: {"error": {"code": "conflict", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -7045,4 +7045,4 @@ examples:
         "500":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.contacts.list()`: \n  *  `response.data[].name` **Changed** (Breaking ⚠️)\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contacts.create()`: \n  *  `response.name` **Changed** (Breaking ⚠️)\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contacts.get()`: \n  *  `response.name` **Changed** (Breaking ⚠️)\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contacts.update()`: \n  *  `response.name` **Changed** (Breaking ⚠️)\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.clients.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.clients.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.clients.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.clients.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.clients.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contacts.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projects.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projects.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projects.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projects.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projects.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.invoices.list()`: \n  *  `response.data[].amountDue` **Added**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.invoices.create()`: \n  *  `response.amountDue` **Added**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.invoices.get()`: \n  *  `response.amountDue` **Added**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.invoices.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.invoices.update()`: \n  *  `response.amountDue` **Added**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.creditNotes.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.creditNotes.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contracts.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contracts.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contracts.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contracts.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.contracts.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.documentVersions.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.documentVersions.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.forms.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.forms.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.formSubmissions.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.formSubmissions.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.formAttachments.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.inquiries.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payments.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payments.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payments.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payments.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payouts.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.payouts.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.sales.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.sales.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timeEntries.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timeEntries.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timeEntries.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timeEntries.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timeEntries.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.milestones.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.milestones.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.milestones.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.milestones.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.milestones.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.calendarEvents.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.calendarEvents.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.calendarEvents.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.calendarEvents.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.transactions.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.transactions.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.transactions.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.catalogItems.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.catalogItems.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.catalogItems.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.catalogItems.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.catalogItems.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDays.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDays.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDays.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDays.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDays.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timelineItems.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timelineItems.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timelineItems.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timelineItems.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.timelineItems.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.vendors.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.vendors.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.vendors.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.vendors.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.vendors.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.venues.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.venues.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.venues.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.venues.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.venues.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.webhooks.list()`: \n  *  `request.event` **Changed**\n  *  `response.data[].events[]` **Changed**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.webhooks.create()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.webhooks.get()`: \n  *  `response.events[]` **Changed**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.webhooks.delete()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.webhooks.update()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.toDos.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.toDos.create()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.toDos.get()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.toDos.update()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.list()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(paymentCurrencyMismatch)` **Added**\n"
+releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.clients.list()`:  `error.details.code` **Changed**\n* `clientcasa.clients.create()`:  `error.details.code` **Changed**\n* `clientcasa.clients.get()`:  `error.details.code` **Changed**\n* `clientcasa.clients.delete()`:  `error.details.code` **Changed**\n* `clientcasa.clients.update()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.update()`:  `error.details.code` **Changed**\n* `clientcasa.projects.list()`:  `error.details.code` **Changed**\n* `clientcasa.projects.create()`:  `error.details.code` **Changed**\n* `clientcasa.projects.get()`:  `error.details.code` **Changed**\n* `clientcasa.projects.delete()`:  `error.details.code` **Changed**\n* `clientcasa.projects.update()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.list()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.create()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.get()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.delete()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.update()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.update()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**\n* `clientcasa.forms.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms.get()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**\n* `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**\n* `clientcasa.inquiries.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.list()`: \n  *  `response.data[].failureMessage` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.payments.create()`: \n  *  `response.failureMessage` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.payments.get()`: \n  *  `response.failureMessage` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.payments.update()`: \n  *  `response.failureMessage` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.payouts.list()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.get()`:  `error.details.code` **Changed**\n* `clientcasa.sales.list()`:  `error.details.code` **Changed**\n* `clientcasa.sales.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.create()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.list()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.create()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.get()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.delete()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.update()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.list()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.create()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.get()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.update()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.venues.list()`:  `error.details.code` **Changed**\n* `clientcasa.venues.create()`:  `error.details.code` **Changed**\n* `clientcasa.venues.get()`:  `error.details.code` **Changed**\n* `clientcasa.venues.delete()`:  `error.details.code` **Changed**\n* `clientcasa.venues.update()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.list()`: \n  *  `request.event` **Changed**\n  *  `response.data[].events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.create()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.get()`: \n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.update()`: \n  *  `request.body.events[]` **Changed**\n  *  `response.events[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.toDos.list()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.create()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.get()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.update()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**\n"

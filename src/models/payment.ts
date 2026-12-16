@@ -64,6 +64,7 @@ export type Payment = {
   status: PaymentStatus;
   kind: PaymentKind;
   reference: string | null;
+  failureMessage: string | null;
   notes: string | null;
   /**
    * Net amount in the payment currency. Null when the payment settled in another currency or Stripe's fee details aren't known yet.
@@ -118,6 +119,7 @@ export const Payment$inboundSchema: z.ZodMiniType<Payment, unknown> =
       status: PaymentStatus$inboundSchema,
       kind: PaymentKind$inboundSchema,
       reference: types.nullable(types.string()),
+      failureMessage: types.nullable(types.string()),
       notes: types.nullable(types.string()),
       netAmount: types.nullable(types.number()),
       payoutId: types.nullable(types.string()),
