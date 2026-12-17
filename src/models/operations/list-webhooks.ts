@@ -139,6 +139,9 @@ export const ListWebhooksEvent = {
   ReminderSent: "reminder_sent",
   TestimonialReceived: "testimonial_received",
   TestimonialPublished: "testimonial_published",
+  PackagePurchased: "package_purchased",
+  MembershipStarted: "membership_started",
+  MembershipEnded: "membership_ended",
 } as const;
 export type ListWebhooksEvent = ClosedEnum<typeof ListWebhooksEvent>;
 

@@ -30,6 +30,7 @@ export type Code = OpenEnum<typeof Code>;
 
 export const DetailsCode = {
   BookingInquiryUnavailable: "booking_inquiry_unavailable",
+  BusinessDeleteCleanupFailed: "business_delete_cleanup_failed",
   SiteDeleted: "site_deleted",
   SiteSubdomainTaken: "site_subdomain_taken",
   SiteRestoreUnavailable: "site_restore_unavailable",
@@ -236,6 +237,7 @@ export const DetailsCode = {
   UnknownClientEmail: "unknown_client_email",
   AlreadyInState: "already_in_state",
   StatusSettled: "status_settled",
+  PackageOnHoldDispute: "package_on_hold_dispute",
   StatusChanged: "status_changed",
   CreditApplicationPaymentInFlight: "credit_application_payment_in_flight",
   CreditApplicationPaymentProcessing: "credit_application_payment_processing",
