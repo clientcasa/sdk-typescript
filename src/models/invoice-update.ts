@@ -30,7 +30,14 @@ export type InvoiceUpdate = {
   issueDate?: Date | undefined;
   dueDate?: Date | undefined;
   paymentTerms?: string | null | undefined;
+  /**
+   * Notes shown on the invoice.
+   */
   notes?: string | null | undefined;
+  /**
+   * Private team notes. Never included on the client invoice.
+   */
+  internalNotes?: string | null | undefined;
 };
 
 /** @internal */
@@ -54,6 +61,7 @@ export type InvoiceUpdate$Outbound = {
   dueDate?: string | undefined;
   paymentTerms?: string | null | undefined;
   notes?: string | null | undefined;
+  internalNotes?: string | null | undefined;
 };
 
 /** @internal */
@@ -77,6 +85,7 @@ export const InvoiceUpdate$outboundSchema: z.ZodMiniType<
     )),
     paymentTerms: z.optional(z.nullable(z.string())),
     notes: z.optional(z.nullable(z.string())),
+    internalNotes: z.optional(z.nullable(z.string())),
   })
 );
 
