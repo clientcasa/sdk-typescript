@@ -50,7 +50,7 @@ export class DocumentVersions extends ClientSDK {
    * List document versions
    *
    * @remarks
-   * Read-only audit trail of issued document versions across smart-files, invoices, and standalone contracts. Checkpoints (internal draft edit-history) are never returned. Frozen content and client access tokens are not exposed.
+   * Read-only audit trail of issued document versions across smart-files, invoices, standalone contracts, and event days. Checkpoints (internal draft edit-history) are never returned. Frozen content and client access tokens are not exposed.
    */
   async list(
     security: operations.ListDocumentVersionsSecurity,

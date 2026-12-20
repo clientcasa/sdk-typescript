@@ -86,7 +86,14 @@ export type Invoice = {
    */
   supersedesInvoice: string | null;
   paymentTerms: string | null;
+  /**
+   * Notes shown on the invoice.
+   */
   notes: string | null;
+  /**
+   * Private team notes. Never included on the client invoice.
+   */
+  internalNotes: string | null;
   /**
    * ISO 8601 timestamp (UTC)
    */
@@ -145,6 +152,7 @@ export const Invoice$inboundSchema: z.ZodMiniType<Invoice, unknown> =
       supersedesInvoice: types.nullable(types.string()),
       paymentTerms: types.nullable(types.string()),
       notes: types.nullable(types.string()),
+      internalNotes: types.nullable(types.string()),
       paidAt: types.nullable(types.date()),
       lineItems: z.array(InvoiceLineItem$inboundSchema),
       createdAt: types.date(),

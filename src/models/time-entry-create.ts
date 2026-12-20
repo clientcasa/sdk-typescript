@@ -34,6 +34,9 @@ export type TimeEntryCreate = {
   description?: string | undefined;
   billable?: boolean | undefined;
   rateType?: TimeEntryCreateRateType | undefined;
+  /**
+   * Name of a rate configured in this account. Required for Custom time unless the entry already has a matching name.
+   */
   customMultiplierName?: string | undefined;
   rateOverride?: number | undefined;
   workerName?: string | undefined;

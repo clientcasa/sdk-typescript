@@ -19,6 +19,7 @@ export const DocumentType = {
   SmartFile: "smart-file",
   Invoice: "invoice",
   StandaloneContract: "standalone-contract",
+  EventDay: "event-day",
 } as const;
 export type DocumentType = ClosedEnum<typeof DocumentType>;
 

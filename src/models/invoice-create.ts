@@ -42,7 +42,14 @@ export type InvoiceCreate = {
   issueDate?: Date | undefined;
   dueDate?: Date | undefined;
   paymentTerms?: string | undefined;
+  /**
+   * Notes shown on the invoice.
+   */
   notes?: string | undefined;
+  /**
+   * Private team notes. Never included on the client invoice.
+   */
+  internalNotes?: string | undefined;
   lineItems: Array<LineItem>;
 };
 
@@ -95,6 +102,7 @@ export type InvoiceCreate$Outbound = {
   dueDate?: string | undefined;
   paymentTerms?: string | undefined;
   notes?: string | undefined;
+  internalNotes?: string | undefined;
   lineItems: Array<LineItem$Outbound>;
 };
 
@@ -120,6 +128,7 @@ export const InvoiceCreate$outboundSchema: z.ZodMiniType<
     )),
     paymentTerms: z.optional(z.string()),
     notes: z.optional(z.string()),
+    internalNotes: z.optional(z.string()),
     lineItems: z.array(z.lazy(() =>
       LineItem$outboundSchema
     )),
