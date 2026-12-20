@@ -7,7 +7,7 @@ import { DocumentVersion } from "@clientcasa/sdk/models";
 
 let value: DocumentVersion = {
   id: "550e8400-e29b-41d4-a716-446655440000",
-  documentType: "invoice",
+  documentType: "standalone-contract",
   documentId: "550e8400-e29b-41d4-a716-446655440000",
   documentRef: {
     relationTo: "invoices",

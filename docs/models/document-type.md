@@ -5,7 +5,7 @@
 ```typescript
 import { DocumentType } from "@clientcasa/sdk/models";
 
-let value: DocumentType = "standalone-contract";
+let value: DocumentType = "event-day";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -13,5 +13,5 @@ let value: DocumentType = "standalone-contract";
 ## Values
 
 ```typescript
-"smart-file" | "invoice" | "standalone-contract" | Unrecognized<string>
+"smart-file" | "invoice" | "standalone-contract" | "event-day" | Unrecognized<string>
 ```

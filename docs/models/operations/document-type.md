@@ -5,11 +5,11 @@
 ```typescript
 import { DocumentType } from "@clientcasa/sdk/models/operations";
 
-let value: DocumentType = "standalone-contract";
+let value: DocumentType = "event-day";
 ```
 
 ## Values
 
 ```typescript
-"smart-file" | "invoice" | "standalone-contract"
+"smart-file" | "invoice" | "standalone-contract" | "event-day"
 ```
