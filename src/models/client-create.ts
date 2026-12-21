@@ -37,6 +37,9 @@ export type ClientCreate = {
    * UUID v4
    */
   businessId?: string | undefined;
+  /**
+   * Set the original profile note. An empty string clears only that note.
+   */
   notes?: string | undefined;
   address?: ClientCreateAddress | undefined;
   taxSettings?: ClientTaxSettings | undefined;

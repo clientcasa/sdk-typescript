@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: 0f5945f13787e4f4750d94dfec4176f1
+  docChecksum: f3660fda3bf6efafb08e66dff233139f
   docVersion: 1.0.0
   speakeasyVersion: 1.814.7
   generationVersion: 2.973.8
-  releaseVersion: 0.8.8
-  configChecksum: 0046d38b9551ae74f582e28599ffff6b
+  releaseVersion: 0.8.9
+  configChecksum: df18f93d4b9b82dce2ea1a7e62aabf00
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: ec723b73-f2f6-4b51-a5d9-3ce03ef779a5
-  pristine_commit_hash: 6908ef56e7b0791d926e1540ac12c8fb049b9b51
-  pristine_tree_hash: f979edba5e1012911dd0bf07e9012301604e61fb
+  generation_id: c07ef224-8db4-420f-bf2c-7d2e39588b0c
+  pristine_commit_hash: 495ca43194bc47fbe8821544fb783604d880b8be
+  pristine_tree_hash: 6949b7a64ab9bd73e07850c57222d89ad0676293
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -217,8 +217,8 @@ trackedFiles:
     pristine_git_object: df3914e18c6ab9e3699dab01b79c10273a3d85cd
   docs/models/client-create.md:
     id: ef328f406c0a
-    last_write_checksum: sha1:f51ecaaa7f09e6406cc6b0306b4df9f7fa7bb670
-    pristine_git_object: b9fa74bee7751d798ac081bfeba2fc4e84f9f679
+    last_write_checksum: sha1:32ef3baf0c90f88a246ef3b0acaefbbca28e3793
+    pristine_git_object: 2c02e790f25567ec7d3bc331f2cecc188813f88e
   docs/models/client-document-kind.md:
     id: 2821f89320d0
     last_write_checksum: sha1:bfa17c609562a298dc2bba03e1a5409ffaa98370
@@ -257,12 +257,12 @@ trackedFiles:
     pristine_git_object: 6d4cc092df287959bb13efbdc1067bfbb13634b0
   docs/models/client-update.md:
     id: b96b94812796
-    last_write_checksum: sha1:397fa56782840e3b4e5b3832be8645d72299d2fb
-    pristine_git_object: 1a96de17dbb519478c72e30c4ec8ae3a108acf06
+    last_write_checksum: sha1:b9a9f9b8ddc47efb7bcbf7a48355fd58b56846ed
+    pristine_git_object: 1f7c77c612351e72e9e9dcfc9a868dd9c9f8c4a9
   docs/models/client.md:
     id: 67a7a58f44b4
-    last_write_checksum: sha1:82164de48ea8381daef26d34da96d80f6741023b
-    pristine_git_object: 94c7ec499638dcb3930414dbe40921e3fe63fc19
+    last_write_checksum: sha1:05781ac578993ade1fab8a01955374c05f4e8f61
+    pristine_git_object: 105c489c459839854e8744d4a1aa6c6ef356b417
   docs/models/code.md:
     id: 2fcb3964c9c0
     last_write_checksum: sha1:3732f2c0a360bc04001b592dee926e9be5b4cc19
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:661bedb024c20262ee5f2999215883f9d5d28e24
-    pristine_git_object: e8128c232879c4b5199884cdef8441520e418902
+    last_write_checksum: sha1:1bc6759bca8d58d32f71a7ebb9c853730146bc48
+    pristine_git_object: c4545bc34cb06f3ff22bce2c1905977da659ea21
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:157524cd14e047572b1ba45b5aea3e341386b78a
-    pristine_git_object: a6ed63dd6ce6e50b7e10fee6a78602c5a6cfa658
+    last_write_checksum: sha1:835b6e70ec91afc78a0fc193c3a17b9b58e55c27
+    pristine_git_object: edaae42a407c9c063aafed3dfa76bda627876248
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:d9a636455413f7b0e45a9594a401423e5b7dab57
-    pristine_git_object: 57a84e218d4c54634cfa83053df4ef1c69bdd0c1
+    last_write_checksum: sha1:fb603a0994b9f51508e6af718fbd3e3607c496fc
+    pristine_git_object: 647bacf4c0182ab97a7564bb78437c62badc69fd
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3589,8 +3589,8 @@ trackedFiles:
     pristine_git_object: 7ce2769ac65a7ac6604ee63e7ca499074454efad
   src/models/client-create.ts:
     id: 1736ac3a2d31
-    last_write_checksum: sha1:2cde0dba92f0d1d62982097e44c58132b957fc7a
-    pristine_git_object: 689c856cf31fcd282d775edc1781d82de49b6d10
+    last_write_checksum: sha1:f64ab06eaa7addc2a88d7170819041b1d99ce518
+    pristine_git_object: 78266c97b67a2af8ca6b5d36b81466b493cd267f
   src/models/client-document-list.ts:
     id: 9deaadab34f1
     last_write_checksum: sha1:4d3bb849027dfd16858be8ebe8bf7b1a088b74c8
@@ -3609,12 +3609,12 @@ trackedFiles:
     pristine_git_object: 1221a60d33d9aaf494f3132604377db8292c5366
   src/models/client-update.ts:
     id: 34b61d075c09
-    last_write_checksum: sha1:d211e78af9d2e644051c7b8d02b81cadd9107b3c
-    pristine_git_object: 5c59d4a425ad7b235159bcc8726d9e3b688edc03
+    last_write_checksum: sha1:42537ee72cc10e539847181fb2f92f070c9769f6
+    pristine_git_object: 9452b8d2ff965b11472461a1cc57183483bf8e60
   src/models/client.ts:
     id: 8543d0b96dd4
-    last_write_checksum: sha1:d2cfa9c78d2adb5d752fe325dc4a14c331161a12
-    pristine_git_object: f59ec1172b6f3a1dd2a8a3279ac46c018cc43f3f
+    last_write_checksum: sha1:1a75e5914cb1741db59028ead0d698de5d6dbd50
+    pristine_git_object: 2e90321db19a793c2b5004a7e24eef60f52ab9ba
   src/models/contact-create.ts:
     id: 509814ae7bb1
     last_write_checksum: sha1:6daab162f9400e45174d461787ce6bd3c9ee4014
@@ -7045,4 +7045,3 @@ examples:
         "500":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.clients.list()`:  `error.details.code` **Changed**\n* `clientcasa.clients.create()`:  `error.details.code` **Changed**\n* `clientcasa.clients.get()`:  `error.details.code` **Changed**\n* `clientcasa.clients.delete()`:  `error.details.code` **Changed**\n* `clientcasa.clients.update()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.update()`:  `error.details.code` **Changed**\n* `clientcasa.projects.list()`:  `error.details.code` **Changed**\n* `clientcasa.projects.create()`:  `error.details.code` **Changed**\n* `clientcasa.projects.get()`:  `error.details.code` **Changed**\n* `clientcasa.projects.delete()`:  `error.details.code` **Changed**\n* `clientcasa.projects.update()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.list()`: \n  *  `response.data[].internalNotes` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.create()`: \n  *  `request.body.internalNotes` **Added**\n  *  `response.internalNotes` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.get()`: \n  *  `response.internalNotes` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.delete()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.update()`: \n  *  `request.body.internalNotes` **Added**\n  *  `response.internalNotes` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.update()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.list()`: \n  *  `request.documentType` **Changed**\n  *  `response.data[].documentType.enum(eventDay)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.documentVersions.get()`: \n  *  `response.documentType.enum(eventDay)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.forms.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms.get()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**\n* `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**\n* `clientcasa.inquiries.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.list()`:  `error.details.code` **Changed**\n* `clientcasa.payments.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.get()`:  `error.details.code` **Changed**\n* `clientcasa.payments.update()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.list()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.get()`:  `error.details.code` **Changed**\n* `clientcasa.sales.list()`:  `error.details.code` **Changed**\n* `clientcasa.sales.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.create()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.list()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.create()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.get()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.delete()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.update()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.list()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.create()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.get()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.update()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.venues.list()`:  `error.details.code` **Changed**\n* `clientcasa.venues.create()`:  `error.details.code` **Changed**\n* `clientcasa.venues.get()`:  `error.details.code` **Changed**\n* `clientcasa.venues.delete()`:  `error.details.code` **Changed**\n* `clientcasa.venues.update()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.list()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.create()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.get()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.update()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.list()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.create()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.get()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.update()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**\n"
