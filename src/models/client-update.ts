@@ -36,6 +36,9 @@ export type ClientUpdateAddress = {
 export type ClientUpdate = {
   name?: string | undefined;
   status?: ClientUpdateStatus | undefined;
+  /**
+   * Set the original profile note. An empty string clears only that note.
+   */
   notes?: string | undefined;
   /**
    * Provide only the address fields to change. Set a field to null to clear it.

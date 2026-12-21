@@ -58,6 +58,9 @@ export type Client = {
    * UUID v4
    */
   businessId: string;
+  /**
+   * Original client profile note only. Dated notes are separate.
+   */
   notes: string | null;
   address?: ClientAddress | null | undefined;
   leadSource?: string | null | undefined;

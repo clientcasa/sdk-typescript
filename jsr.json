@@ -2,7 +2,7 @@
 
 {
   "name": "@clientcasa/sdk",
-  "version": "0.8.8",
+  "version": "0.8.9",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",
