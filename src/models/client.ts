@@ -65,11 +65,11 @@ export type Client = {
   address?: ClientAddress | null | undefined;
   leadSource?: string | null | undefined;
   preferredDate?: Date | null | undefined;
-  taxSettings: ClientTaxSettings;
+  taxSettings?: ClientTaxSettings | undefined;
   invoiceRemindersEnabled: boolean;
   attachInvoicePdf: boolean;
   attachReceiptPdf: boolean;
-  recurringBilling: RecurringBilling | null;
+  recurringBilling?: RecurringBilling | null | undefined;
   /**
    * UUID v4
    */
@@ -155,12 +155,12 @@ export const Client$inboundSchema: z.ZodMiniType<Client, unknown> =
       ),
       leadSource: z.optional(z.nullable(types.string())),
       preferredDate: z.optional(z.nullable(types.date())),
-      taxSettings: ClientTaxSettings$inboundSchema,
+      taxSettings: types.optional(ClientTaxSettings$inboundSchema),
       invoiceRemindersEnabled: types.boolean(),
       attachInvoicePdf: types.boolean(),
       attachReceiptPdf: types.boolean(),
-      recurringBilling: types.nullable(
-        z.lazy(() => RecurringBilling$inboundSchema),
+      recurringBilling: z.optional(
+        z.nullable(z.lazy(() => RecurringBilling$inboundSchema)),
       ),
       sourceSubmissionId: types.nullable(types.string()),
       createdAt: types.date(),

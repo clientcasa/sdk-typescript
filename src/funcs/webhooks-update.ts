@@ -31,7 +31,7 @@ import { Result } from "../types/fp.js";
  * Update a webhook
  *
  * @remarks
- * Pass `secret: null` to remove the signing secret. Pass a new string to rotate.
+ * Pass `secret: null` to remove the signing secret. Pass a new string to rotate. Every event on the webhook is checked again, as when creating one. An app can only update webhooks made through its own connection.
  */
 export function webhooksUpdate(
   client: ClientCasaCore,

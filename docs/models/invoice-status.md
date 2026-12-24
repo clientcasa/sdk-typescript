@@ -5,7 +5,7 @@
 ```typescript
 import { InvoiceStatus } from "@clientcasa/sdk/models";
 
-let value: InvoiceStatus = "sent";
+let value: InvoiceStatus = "paid";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -13,5 +13,5 @@ let value: InvoiceStatus = "sent";
 ## Values
 
 ```typescript
-"draft" | "sent" | "paid" | "void" | "written_off" | Unrecognized<string>
+"draft" | "sent" | "paid" | "void" | "written_off" | "refunded" | Unrecognized<string>
 ```

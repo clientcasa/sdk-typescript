@@ -27,6 +27,7 @@ export const ListInvoicesStatus = {
   Paid: "paid",
   Void: "void",
   WrittenOff: "written_off",
+  Refunded: "refunded",
 } as const;
 export type ListInvoicesStatus = ClosedEnum<typeof ListInvoicesStatus>;
 
