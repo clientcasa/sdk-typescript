@@ -42,11 +42,20 @@ export type TimeEntry = {
   date: Date;
   hours: number;
   description: string | null;
-  billable: boolean;
+  /**
+   * Left out when the owner turned off Invoices and payments for this app.
+   */
+  billable?: boolean | undefined;
   rateType: TimeEntryRateType;
   customMultiplierName: string | null;
-  rateOverride: number | null;
-  effectiveRate: number | null;
+  /**
+   * Left out when the owner turned off Invoices and payments for this app.
+   */
+  rateOverride?: number | null | undefined;
+  /**
+   * Left out when the owner turned off Invoices and payments for this app.
+   */
+  effectiveRate?: number | null | undefined;
   workerName: string | null;
   /**
    * ISO 8601 timestamp (UTC)
@@ -78,11 +87,11 @@ export const TimeEntry$inboundSchema: z.ZodMiniType<TimeEntry, unknown> =
       date: types.date(),
       hours: types.number(),
       description: types.nullable(types.string()),
-      billable: types.boolean(),
+      billable: types.optional(types.boolean()),
       rateType: TimeEntryRateType$inboundSchema,
       customMultiplierName: types.nullable(types.string()),
-      rateOverride: types.nullable(types.number()),
-      effectiveRate: types.nullable(types.number()),
+      rateOverride: z.optional(z.nullable(types.number())),
+      effectiveRate: z.optional(z.nullable(types.number())),
       workerName: types.nullable(types.string()),
       createdAt: types.date(),
       updatedAt: types.date(),

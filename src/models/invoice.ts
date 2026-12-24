@@ -20,6 +20,7 @@ export const InvoiceStatus = {
   Paid: "paid",
   Void: "void",
   WrittenOff: "written_off",
+  Refunded: "refunded",
 } as const;
 export type InvoiceStatus = OpenEnum<typeof InvoiceStatus>;
 

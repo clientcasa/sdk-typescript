@@ -28,6 +28,9 @@ import { Result } from "../types/fp.js";
 
 /**
  * Delete a webhook
+ *
+ * @remarks
+ * An app can only delete webhooks made through its own connection.
  */
 export function webhooksDelete(
   client: ClientCasaCore,

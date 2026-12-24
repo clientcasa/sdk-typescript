@@ -32,7 +32,7 @@ import { Result } from "../types/fp.js";
  * Subscribe to events
  *
  * @remarks
- * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`. The `client_reply` event delivery follows `ClientReplyWebhookDelivery`. Invoice and sale dispute openings follow `PaymentDisputedWebhookDelivery`. Won and lost disputes follow `PaymentDisputeClosedWebhookDelivery`. Each delivery type fires once per Stripe dispute. Refund events are for refunds.
+ * Creates a webhook endpoint. URL must be HTTPS. If `secret` is provided, every delivery includes an `X-Signature: sha256=…` header computed over `${X-Webhook-Timestamp}.${body}`. The `client_reply` event delivery follows `ClientReplyWebhookDelivery`. Invoice and sale dispute openings follow `PaymentDisputedWebhookDelivery`. Won and lost disputes follow `PaymentDisputeClosedWebhookDelivery`. Each delivery type fires once per Stripe dispute. Refund events are for refunds. An app or API key needs permission to read everything an event contains. If one is missing, the request returns 403 `permission_required` and `error.details.permissions` lists what to add.
  */
 export function webhooksCreate(
   client: ClientCasaCore,

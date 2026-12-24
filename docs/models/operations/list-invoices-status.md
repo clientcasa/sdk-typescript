@@ -5,11 +5,11 @@
 ```typescript
 import { ListInvoicesStatus } from "@clientcasa/sdk/models/operations";
 
-let value: ListInvoicesStatus = "sent";
+let value: ListInvoicesStatus = "paid";
 ```
 
 ## Values
 
 ```typescript
-"draft" | "sent" | "paid" | "void" | "written_off"
+"draft" | "sent" | "paid" | "void" | "written_off" | "refunded"
 ```

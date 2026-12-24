@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: 1570f943b4418b49856a15a3e9fa2abd
+  docChecksum: b5f5f42bf04b66b3d1350cbbab672743
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.8.10
-  configChecksum: 6b6c6a97a9bf4fd0da4523975d620389
+  releaseVersion: 0.8.11
+  configChecksum: 8cc42d0c7e62d75b63349b66e986fc02
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 6c15054d-00ed-4493-9f96-aa25e9532678
-  pristine_commit_hash: 322fe38eb5994b3fa1b3d5b1e779cf61490b77d8
-  pristine_tree_hash: 8c883a67cc4834ea339b1830c46739ed41ab2154
+  generation_id: 2531984c-8e76-46d0-92d7-9854bc70a79b
+  pristine_commit_hash: f9b24d2a1adf09a8ed263e4fd56877cb5becc27b
+  pristine_tree_hash: 8d9276afc3fb16f7eb0d2ba5930b309b896ab1b5
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -93,8 +93,8 @@ trackedFiles:
     pristine_git_object: b7ee0dda8521398b2184f1ab887896e1bb2d392e
   docs/models/billing.md:
     id: 88becda4bdf8
-    last_write_checksum: sha1:bf00ea212a22f4964043a6f0d1dcda8f928400cc
-    pristine_git_object: e9379863564c220d0b51d6a77c95aa9cbc57c3fe
+    last_write_checksum: sha1:a9e9047f4cb7f9f34b66493a8a1f19742ace260f
+    pristine_git_object: d60c0cf32d8205e7bf66e004e2a3d73317a300b8
   docs/models/bundle-price-mode.md:
     id: bfac5abc4e72
     last_write_checksum: sha1:b9f8cff6c53b148ab0fe9ddca387414077a700c3
@@ -261,8 +261,8 @@ trackedFiles:
     pristine_git_object: 1f7c77c612351e72e9e9dcfc9a868dd9c9f8c4a9
   docs/models/client.md:
     id: 67a7a58f44b4
-    last_write_checksum: sha1:05781ac578993ade1fab8a01955374c05f4e8f61
-    pristine_git_object: 105c489c459839854e8744d4a1aa6c6ef356b417
+    last_write_checksum: sha1:d23a35501957a5b932e9728bb52ce43a7d298c29
+    pristine_git_object: f82da715b48f8200f9d9b2dedc09162af67b358a
   docs/models/code.md:
     id: 2fcb3964c9c0
     last_write_checksum: sha1:3732f2c0a360bc04001b592dee926e9be5b4cc19
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:3ab15576c106994f00b364884b3dfffdb0a92873
-    pristine_git_object: 5a6d3688af600d6b1f818007da10bf6078c38721
+    last_write_checksum: sha1:ea68be466d14fbcbd10cb36d09bcac395ebc5d8a
+    pristine_git_object: 5f44c4a4a9a4e0d2c9e0d71fed610edae271ccb0
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -565,8 +565,8 @@ trackedFiles:
     pristine_git_object: feb520f168dac694c829fc6d0ff27d5d2ae5d6be
   docs/models/invoice-status.md:
     id: 241d9bbe61f6
-    last_write_checksum: sha1:f9bad46f0b31b613850a3359e8a233669b03f80d
-    pristine_git_object: 176f1ee7d7b75b4bef5898d162a0003d443407a2
+    last_write_checksum: sha1:6977062818d7875db1a295b4f13fbc5671e8a288
+    pristine_git_object: 07dc448bd956fcfd8aab1d23fafda2ec7e60cfa1
   docs/models/invoice-tax-mode.md:
     id: f3ed5390b89c
     last_write_checksum: sha1:157d4ec73491904cfa460d62c24fe59884a9bc67
@@ -1681,8 +1681,8 @@ trackedFiles:
     pristine_git_object: 58f5c3e8e816f0356256968785da18f45ed8486e
   docs/models/operations/list-invoices-status.md:
     id: 92ed744547c9
-    last_write_checksum: sha1:c243488c603c368272b4c0c88f276f2c61a94b4a
-    pristine_git_object: cdabc699fd2ac9a73094905ffa4ea2f1a4dd23ae
+    last_write_checksum: sha1:a58099df4f096069cffd52da88e8c1b0016872b6
+    pristine_git_object: 701478faf5de319f83e61c8ae14a21d7905a9055
   docs/models/operations/list-milestones-request.md:
     id: 195ce3f4b1fe
     last_write_checksum: sha1:2c3cfcaf7ddf04ebabc7fe615b35d4be90718489
@@ -2349,8 +2349,8 @@ trackedFiles:
     pristine_git_object: 775a372fdf11f271e60ad7d95c38a9fdc66c172c
   docs/models/time-entry.md:
     id: f6039172674f
-    last_write_checksum: sha1:9eed90dd86688f9ae27ce927a5cf58ffb8ed6863
-    pristine_git_object: bb674a42bd1373f341dbaf85585880e24f27a1dc
+    last_write_checksum: sha1:978c59e941bb025990d954d5e35ff73cf27e0d80
+    pristine_git_object: da6a16bd9b581bd0e5173b069d357f213bd9c9c9
   docs/models/timeline-item-anchor-type.md:
     id: 30258c868f14
     last_write_checksum: sha1:fa18b38ebf3e75e4e60f2e973f0e93d46039af9c
@@ -2405,8 +2405,8 @@ trackedFiles:
     pristine_git_object: fd56b988ea2e5f80ea176a6bbddbefb2ad5cf584
   docs/models/todo-command-result.md:
     id: 684493dfa7d7
-    last_write_checksum: sha1:8af26ed44d9bf98d23c71916184d8e48c8fdef30
-    pristine_git_object: ce3685bf8f9db8021d3e1bd63ec450a7c55282b3
+    last_write_checksum: sha1:2670e3771e8f383a8da3e929727848395399a605
+    pristine_git_object: 4a4a344af5e9b4af9f47b93b6c969365000fed08
   docs/models/todo-create-deadline-rule-anchor-bound.md:
     id: 5dcb38d2446e
     last_write_checksum: sha1:8b15e6b4288b03f45a62a7d34a8260163ef18a29
@@ -2977,8 +2977,8 @@ trackedFiles:
     pristine_git_object: e7d946c787cb068a8dafb1de7aa2491b8c34e6ee
   docs/sdks/webhooks/README.md:
     id: e21b32d786a4
-    last_write_checksum: sha1:87b47456a756a7193650a64aed701c658ff0f0fb
-    pristine_git_object: 6338fd44e7dbcf2da6bb18a203ffd8af4973d2ab
+    last_write_checksum: sha1:85b3b897554b272f73e8e5cd51f56f0aa9fc6491
+    pristine_git_object: b64f2e6d2a931e94fc1f4ee60f33fdd71de81596
   docs/types/rfcdate.md:
     id: 5f9756408fae
     last_write_checksum: sha1:57b4b3cec635cbd12767ed8672f96e257ef88845
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a1f6b4706c951862ee14db1c450bf183e7b1f6d5
-    pristine_git_object: 468f5c2c58073f17fcf90764c8b82af4fd5ece02
+    last_write_checksum: sha1:b02199f72bfd42f3ce55919dd5147ffd6277604d
+    pristine_git_object: cee812ac2140621cfb87e1f5b3d13c419f730ee8
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:42930e15a6cc30573e5c0bc6d0818f601a3a3f03
-    pristine_git_object: 3dc65d6b4d84acc677eb72a8e506c3f60c1dacca
+    last_write_checksum: sha1:b3132ca4b85bd6a66a84b7dec7bb94d51f5152a5
+    pristine_git_object: 4e37955bd1ae6e4d5b1f55413d000ee5f02a875c
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3461,12 +3461,12 @@ trackedFiles:
     pristine_git_object: 8de38ad146f2298f8d426258cb7e7cb91e4ea820
   src/funcs/webhooks-create.ts:
     id: 770dbd26aa58
-    last_write_checksum: sha1:83cb396c31b5e29b8af73fae8b302ff2924692f6
-    pristine_git_object: ec0ad768bcba9b4f01bbbd669949e5fe55f8df43
+    last_write_checksum: sha1:6117f3bc7cbafa5d78cd0f9177cf5463751546ec
+    pristine_git_object: 2eb3685d75022bdf73bf182a0287d5c0ba10c78e
   src/funcs/webhooks-delete.ts:
     id: ed7dd39ffda0
-    last_write_checksum: sha1:c0f864888be4976cb1f30e198de4dcb7fb3a24a8
-    pristine_git_object: f9d03aecf34f6f9fc8d0abe518647529f7e509e6
+    last_write_checksum: sha1:2627f9583461e6749781c86cd4f58df49f449a5d
+    pristine_git_object: 44a5847b76cd1e8b8e7bb65e7ab0f89cc2ba4e97
   src/funcs/webhooks-get.ts:
     id: 8b371cbc2194
     last_write_checksum: sha1:717d4c445816b2746df729286980deaddfaea152
@@ -3477,8 +3477,8 @@ trackedFiles:
     pristine_git_object: 49779d5910e8e263cfea1732da40ca8a49d257cb
   src/funcs/webhooks-update.ts:
     id: 3a0994b62533
-    last_write_checksum: sha1:de1a64873226dbed46017f196b913c94e1678dbe
-    pristine_git_object: 3c21d0953587bcd81ee1d8c38997165880706b01
+    last_write_checksum: sha1:e67922d4bf8d0cffe9cee195320a6969a7c4fb3c
+    pristine_git_object: e8b63e165755e355b277a12a1a44c54c886c6e3b
   src/hooks/hooks.ts:
     id: a2463fc6f69b
     last_write_checksum: sha1:3a90d88b4c6c07247db8e5f6441a79538232394e
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:a7028f09fa99b3c5d166b1ae7afabc709a7934bb
-    pristine_git_object: 50faa5a7d8605931f90e1ebb84f535b80d2b2366
+    last_write_checksum: sha1:6f097ed578d4f8268fbd2d6663c526e7f09de4e9
+    pristine_git_object: f4aa86c1b9d1a3407d4125b10c14f74064ad3c3e
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:f97cbae02b589b859e58ecfa9b8ca2bbac01ada5
-    pristine_git_object: ea1857e893b8e19e7c143c693ec0728252f6b11e
+    last_write_checksum: sha1:a8e85e5520c107947a9f1e10c8d1de040157462a
+    pristine_git_object: a7ac6e2f042a6028c61dabcc05321c4cbf05ff84
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -3613,8 +3613,8 @@ trackedFiles:
     pristine_git_object: 9452b8d2ff965b11472461a1cc57183483bf8e60
   src/models/client.ts:
     id: 8543d0b96dd4
-    last_write_checksum: sha1:1a75e5914cb1741db59028ead0d698de5d6dbd50
-    pristine_git_object: 2e90321db19a793c2b5004a7e24eef60f52ab9ba
+    last_write_checksum: sha1:3455261424ae37f5ce0bc0e46aa16dd751b5ec8e
+    pristine_git_object: 4b35edc0fab61d8fa2d9ce4d203fcb27f366e7b7
   src/models/contact-create.ts:
     id: 509814ae7bb1
     last_write_checksum: sha1:6daab162f9400e45174d461787ce6bd3c9ee4014
@@ -3793,8 +3793,8 @@ trackedFiles:
     pristine_git_object: 03eb156a8d8105369c89c4745cfb004398fc30db
   src/models/invoice.ts:
     id: 1c5037fcdce9
-    last_write_checksum: sha1:c52fc93887c3acde06b8c1e522570df1601060ec
-    pristine_git_object: d06e45c08bb98f835df87838b28ccf8ea78248a4
+    last_write_checksum: sha1:3bfdcbd775c84bf0aa4f728919546a22ae94da67
+    pristine_git_object: c117180a1f845003e8e8853798df5eede86c9032
   src/models/milestone-create.ts:
     id: d75468b5a58a
     last_write_checksum: sha1:4f290303135d504fb5ac74622308d69849f62e13
@@ -4133,8 +4133,8 @@ trackedFiles:
     pristine_git_object: cddddc6bafc9538d2168fdc91f80f9bf1b21f8a2
   src/models/operations/list-invoices.ts:
     id: 8a463261e5fe
-    last_write_checksum: sha1:81242ab7599310c13c418177aafd11b8074bd4ad
-    pristine_git_object: e0ad2067841d8f052f107a61201faeb38d9c5a36
+    last_write_checksum: sha1:db430551bbb7f874dbe7d5b0f67739dccccc04f3
+    pristine_git_object: 6b5802cc05086d74aaa089321bc904e826f047a7
   src/models/operations/list-milestones.ts:
     id: c82dd5df5d4c
     last_write_checksum: sha1:550079ee412c9ceededc8e307d5b6b393797cc78
@@ -4365,8 +4365,8 @@ trackedFiles:
     pristine_git_object: c15b05de07125621b78f3174689a408e53a603e6
   src/models/time-entry.ts:
     id: 8a75718a993f
-    last_write_checksum: sha1:7badfe17f0cbc8c18d8080ec19c9a61575d67cb4
-    pristine_git_object: 24a5dfc1c2d93fe3884d215194751b2c2c74c5be
+    last_write_checksum: sha1:35b689eedf84658205a621028554a496d657e240
+    pristine_git_object: 8a562fdc221dfc7b99e63e805ac8073780deb785
   src/models/timeline-item-create.ts:
     id: a80acb957b9b
     last_write_checksum: sha1:0597d5868c28e49378a3555f99789cc0b803bf31
@@ -4385,8 +4385,8 @@ trackedFiles:
     pristine_git_object: 6de6180c180be5240bbeac8e26aae36a06bc0171
   src/models/todo-command-result.ts:
     id: a25cc71a1c1a
-    last_write_checksum: sha1:0c8093e376ad8c4977f35313eb9c1307f09cb2c2
-    pristine_git_object: 3103403576c0bf8465c94336edb42f89dd1dd9c5
+    last_write_checksum: sha1:ea8c92ae2ef71dce505117abc562ca4e1a2bfd85
+    pristine_git_object: 6bdca6a30e0ddf63f39980807147362a4e011da1
   src/models/todo-create.ts:
     id: 414d7cd42664
     last_write_checksum: sha1:75e1102ae4d0d8d730a1ad9479381ecce19d4b57
@@ -4709,12 +4709,12 @@ trackedFiles:
     pristine_git_object: 69ce6fabff9c5e3cac87fbc8c831a0e336300b2c
   src/sdk/webhooks.lazy.ts:
     id: 58e3dcabe789
-    last_write_checksum: sha1:08817d719d2fc773b4d3d2cdfb265b17132857ca
-    pristine_git_object: 0316eebc4b36a3936bbb38bdd6d928c570bb4fa3
+    last_write_checksum: sha1:67763cef831155e3a671b8ba700c8fd9abb2b1c1
+    pristine_git_object: 90f4454f36e879aa1f3c70ba1f416f66fb74d831
   src/sdk/webhooks.ts:
     id: e879e17d0532
-    last_write_checksum: sha1:78b3c4d88b2c4c83dcdcdb5397d4b2d9e509d3ae
-    pristine_git_object: 094b65cf15bfc39898f5cdead42d31482014fb79
+    last_write_checksum: sha1:fdf676ad26084c894512d51ae5e0f7d1723ca88d
+    pristine_git_object: e1c41e2444defe965ee4b9fae8d74e5fad7f4ce2
   src/types/async.ts:
     id: fac8da972f86
     last_write_checksum: sha1:675d04bb4b4081dc3482f18de98674f9b446e7b4
@@ -5370,7 +5370,7 @@ examples:
         application/json: {"name": "<value>", "status": "active", "businessId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "201":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "qualified", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "taxSettings": {"defaultTaxable": true, "overrideTaxRate": false, "taxRate": 4426.86}, "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": false, "recurringBilling": {"status": "past_due", "nextBillingDate": "2024-02-04"}, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-06-29T18:29:00.861Z", "updatedAt": "2025-04-30T04:24:51.294Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "qualified", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": false, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-06-29T18:29:00.861Z", "updatedAt": "2025-04-30T04:24:51.294Z"}
         "400":
           application/json: {"error": {"code": "not_found", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5382,7 +5382,7 @@ examples:
           id: "550e8400-e29b-41d4-a716-446655440000"
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "contacted", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "taxSettings": {"defaultTaxable": true, "overrideTaxRate": false, "taxRate": 6865.73}, "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": false, "recurringBilling": {"status": "active", "nextBillingDate": "2024-08-16"}, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-12-04T03:53:32.854Z", "updatedAt": "2026-01-22T11:36:08.083Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "contacted", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": false, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2024-12-04T03:53:32.854Z", "updatedAt": "2026-01-22T11:36:08.083Z"}
         "401":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5398,7 +5398,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "new", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "taxSettings": {"defaultTaxable": true, "overrideTaxRate": true, "taxRate": 6482.65}, "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": true, "recurringBilling": {"status": "paused", "nextBillingDate": "2025-12-22"}, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2025-12-23T09:43:36.175Z", "updatedAt": "2025-12-11T11:57:37.747Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "name": "<value>", "status": "new", "businessId": "550e8400-e29b-41d4-a716-446655440000", "notes": "<value>", "invoiceRemindersEnabled": true, "attachInvoicePdf": true, "attachReceiptPdf": true, "sourceSubmissionId": "550e8400-e29b-41d4-a716-446655440000", "createdAt": "2025-12-23T09:43:36.175Z", "updatedAt": "2025-12-11T11:57:37.747Z"}
         "400":
           application/json: {"error": {"code": "unauthorized", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5850,7 +5850,7 @@ examples:
         application/json: {"projectId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "hours": 1367.83, "billable": true, "rateType": "standard"}
       responses:
         "201":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-10-21", "hours": 1254.25, "description": "until surprisingly hmph encode leading nasalise provided agreeable athwart", "billable": false, "rateType": "overtime", "customMultiplierName": "<value>", "rateOverride": null, "effectiveRate": 1655.39, "workerName": null, "createdAt": "2024-03-11T09:10:19.504Z", "updatedAt": "2024-03-03T21:36:57.967Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-10-21", "hours": 1254.25, "description": "until surprisingly hmph encode leading nasalise provided agreeable athwart", "rateType": "overtime", "customMultiplierName": "<value>", "workerName": null, "createdAt": "2024-03-11T09:10:19.504Z", "updatedAt": "2024-03-03T21:36:57.967Z"}
         "400":
           application/json: {"error": {"code": "invalid_request", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5862,7 +5862,7 @@ examples:
           id: "550e8400-e29b-41d4-a716-446655440000"
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2024-10-23", "hours": 3587.35, "description": "given than coolly volunteer before unless reassemble profuse display", "billable": false, "rateType": "standard", "customMultiplierName": "<value>", "rateOverride": 3220.34, "effectiveRate": 1777.39, "workerName": "<value>", "createdAt": "2024-03-17T15:01:16.282Z", "updatedAt": "2026-05-18T04:26:25.459Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2024-10-23", "hours": 3587.35, "description": "given than coolly volunteer before unless reassemble profuse display", "rateType": "standard", "customMultiplierName": "<value>", "workerName": "<value>", "createdAt": "2024-03-17T15:01:16.282Z", "updatedAt": "2026-05-18T04:26:25.459Z"}
         "401":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -5878,7 +5878,7 @@ examples:
         application/json: {"projectId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-08-17", "hours": 1898.28, "description": "remorseful sparse dilate", "billable": true, "rateType": "overtime", "customMultiplierName": "<value>", "rateOverride": 4607.54, "effectiveRate": 5099.2, "workerName": "<value>", "createdAt": "2025-05-29T04:59:42.481Z", "updatedAt": "2024-12-04T06:41:59.776Z"}
+          application/json: {"id": "550e8400-e29b-41d4-a716-446655440000", "projectId": "550e8400-e29b-41d4-a716-446655440000", "clientId": "550e8400-e29b-41d4-a716-446655440000", "memberId": "550e8400-e29b-41d4-a716-446655440000", "catalogItemId": "550e8400-e29b-41d4-a716-446655440000", "date": "2025-08-17", "hours": 1898.28, "description": "remorseful sparse dilate", "rateType": "overtime", "customMultiplierName": "<value>", "workerName": "<value>", "createdAt": "2025-05-29T04:59:42.481Z", "updatedAt": "2024-12-04T06:41:59.776Z"}
         "400":
           application/json: {"error": {"code": "invalid_request", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6790,7 +6790,7 @@ examples:
         application/json: {"intent": "create", "commandId": "47881b47-9718-49d4-9271-5d9a107907fc", "todoId": "14baf18b-3a28-45b1-8574-cae2c62d589e", "businessId": "f59a074d-2d13-4dc5-bb70-b558a2858f2f", "title": "<value>"}
       responses:
         "201":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 91415, "status": "<value>", "billing": "none"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 91415, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "unauthorized", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6818,7 +6818,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 547723, "fields": {}}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 608371, "status": "<value>", "billing": "preparing"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 608371, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "conflict", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6834,7 +6834,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 266187, "billingReviewId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 735405, "status": "<value>", "billing": "review"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 735405, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "internal_error", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6850,7 +6850,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 593867, "billingReviewId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 136301, "status": "<value>", "billing": "preparing"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 136301, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "gone", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6866,7 +6866,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 67813, "billingReviewId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 826421, "status": "<value>", "billing": "review"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 826421, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "internal_error", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6882,7 +6882,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 54359, "billingReviewId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 947934, "status": "<value>", "billing": "none"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 947934, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "gone", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -6898,7 +6898,7 @@ examples:
         application/json: {"commandId": "550e8400-e29b-41d4-a716-446655440000", "expectedRevision": 712169, "billingReviewId": "550e8400-e29b-41d4-a716-446655440000"}
       responses:
         "200":
-          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 124464, "status": "<value>", "billing": "none"}
+          application/json: {"todoId": "550e8400-e29b-41d4-a716-446655440000", "eventId": "550e8400-e29b-41d4-a716-446655440000", "revision": 124464, "status": "<value>"}
         "400":
           application/json: {"error": {"code": "payload_too_large", "message": "<value>", "requestId": "<id>"}}
         "500":
@@ -7045,122 +7045,4 @@ examples:
         "500":
           application/json: {"error": {"code": "forbidden", "message": "<value>", "requestId": "<id>"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `clientcasa.clients.list()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.create()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.get()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.update()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.create()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.update()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.list()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.create()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.get()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.update()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.list()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.create()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.get()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.update()`:  `error.details.code` **Changed**
-  * `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**
-  * `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.create()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.update()`:  `error.details.code` **Changed**
-  * `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**
-  * `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**
-  * `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**
-  * `clientcasa.forms.list()`:  `error.details.code` **Changed**
-  * `clientcasa.forms.get()`:  `error.details.code` **Changed**
-  * `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**
-  * `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**
-  * `clientcasa.inquiries.create()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.list()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.create()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.get()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.update()`:  `error.details.code` **Changed**
-  * `clientcasa.payouts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.payouts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.sales.list()`:  `error.details.code` **Changed**
-  * `clientcasa.sales.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.create()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.list()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.create()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.get()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.update()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.create()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.get()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.delete()`:  `error` **Changed**
-  * `clientcasa.transactions.update()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.list()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.create()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.get()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.update()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.list()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.create()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.get()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.update()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.list()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.create()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.get()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.update()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.list()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.create()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.get()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.update()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.list()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.create()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.get()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.update()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**
+releaseNotes: "## Typescript SDK Changes:\n* `clientcasa.clients.list()`: \n  *  `response.data[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.clients.create()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.clients.get()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.clients.delete()`:  `error.details.code` **Changed**\n* `clientcasa.clients.update()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.contacts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contacts.update()`:  `error.details.code` **Changed**\n* `clientcasa.projects.list()`:  `error.details.code` **Changed**\n* `clientcasa.projects.create()`:  `error.details.code` **Changed**\n* `clientcasa.projects.get()`:  `error.details.code` **Changed**\n* `clientcasa.projects.delete()`:  `error.details.code` **Changed**\n* `clientcasa.projects.update()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.list()`: \n  *  `request.status` **Changed**\n  *  `response.data[].status.enum(refunded)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.create()`: \n  *  `response.status.enum(refunded)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.get()`: \n  *  `response.status.enum(refunded)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.invoices.delete()`:  `error.details.code` **Changed**\n* `clientcasa.invoices.update()`: \n  *  `response.status.enum(refunded)` **Added**\n  *  `error.details.code` **Changed**\n* `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**\n* `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.list()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.create()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.get()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.delete()`:  `error.details.code` **Changed**\n* `clientcasa.contracts.update()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**\n* `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**\n* `clientcasa.forms.list()`:  `error.details.code` **Changed**\n* `clientcasa.forms.get()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**\n* `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**\n* `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**\n* `clientcasa.inquiries.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.list()`:  `error.details.code` **Changed**\n* `clientcasa.payments.create()`:  `error.details.code` **Changed**\n* `clientcasa.payments.get()`:  `error.details.code` **Changed**\n* `clientcasa.payments.update()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.list()`:  `error.details.code` **Changed**\n* `clientcasa.payouts.get()`:  `error.details.code` **Changed**\n* `clientcasa.sales.list()`:  `error.details.code` **Changed**\n* `clientcasa.sales.get()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.list()`: \n  *  `response.data[]` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.timeEntries.create()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.timeEntries.get()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timeEntries.update()`: \n  *  `response` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.milestones.list()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.create()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.get()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.delete()`:  `error.details.code` **Changed**\n* `clientcasa.milestones.update()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**\n* `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.list()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.create()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.get()`:  `error.details.code` **Changed**\n* `clientcasa.transactions.delete()`:  `error` **Changed**\n* `clientcasa.transactions.update()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDays.update()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**\n* `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.list()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.create()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.get()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.delete()`:  `error.details.code` **Changed**\n* `clientcasa.vendors.update()`:  `error.details.code` **Changed**\n* `clientcasa.venues.list()`:  `error.details.code` **Changed**\n* `clientcasa.venues.create()`:  `error.details.code` **Changed**\n* `clientcasa.venues.get()`:  `error.details.code` **Changed**\n* `clientcasa.venues.delete()`:  `error.details.code` **Changed**\n* `clientcasa.venues.update()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.list()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.create()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.get()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**\n* `clientcasa.webhooks.update()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.list()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.create()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.toDos.get()`:  `error.details.code` **Changed**\n* `clientcasa.toDos.update()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.startTodo()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.completeTodo()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.reopenTodo()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.cancelTodo()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.restoreTodo()`: \n  *  `response.billing` **Changed**\n  *  `error.details.code` **Changed**\n* `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**\n* `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**\n"

@@ -1,5 +1,7 @@
 # Billing
 
+Left out when the owner turned off Invoices and payments for this app.
+
 ## Example Usage
 
 ```typescript

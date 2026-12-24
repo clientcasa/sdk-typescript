@@ -10,11 +10,17 @@ import { Result as SafeParseResult } from "../types/fp.js";
 import * as types from "../types/primitives.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
 
+/**
+ * Left out when the owner turned off Invoices and payments for this app.
+ */
 export const Billing = {
   None: "none",
   Preparing: "preparing",
   Review: "review",
 } as const;
+/**
+ * Left out when the owner turned off Invoices and payments for this app.
+ */
 export type Billing = OpenEnum<typeof Billing>;
 
 export type TodoCommandResult = {
@@ -28,7 +34,10 @@ export type TodoCommandResult = {
   eventId: string;
   revision: number;
   status: string;
-  billing: Billing;
+  /**
+   * Left out when the owner turned off Invoices and payments for this app.
+   */
+  billing?: Billing | undefined;
 };
 
 /** @internal */
@@ -45,7 +54,7 @@ export const TodoCommandResult$inboundSchema: z.ZodMiniType<
     eventId: types.string(),
     revision: types.number(),
     status: types.string(),
-    billing: Billing$inboundSchema,
+    billing: types.optional(Billing$inboundSchema),
   })
 );
 
