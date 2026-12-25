@@ -34,7 +34,7 @@ export class Contracts extends ClientSDK {
    * Create a draft contract
    *
    * @remarks
-   * Creates a draft contract. Signing flow, signer assignment, and Tiptap content are dashboard-managed.
+   * Creates a draft contract. Signing flow, signer assignment, and Tiptap content are dashboard-managed. Without an `expirationDate`, a new draft gets your usual length. Its end is worked out when it’s sent, counted from `effectiveDate` if there is one, otherwise from the issue date.
    */
   async create(
     security: operations.CreateContractSecurity,
@@ -85,7 +85,7 @@ export class Contracts extends ClientSDK {
    * Update a contract (limited fields)
    *
    * @remarks
-   * Only `title`, `effectiveDate`, `expirationDate`, and `archived` are editable via v1. `title`/`effectiveDate`/`expirationDate` are draft-only; `archived` is always editable.
+   * Only `title`, `effectiveDate`, `expirationDate`, and `archived` are editable via v1. `title`/`effectiveDate`/`expirationDate` are draft-only; `archived` is always editable. A draft without an `expirationDate` that has a length is counted from `effectiveDate` if there is one, otherwise from the issue date.
    */
   async update(
     security: operations.UpdateContractSecurity,

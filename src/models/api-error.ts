@@ -29,6 +29,7 @@ export const Code = {
 export type Code = OpenEnum<typeof Code>;
 
 export const DetailsCode = {
+  AccountNotStarted: "account_not_started",
   BookingInquiryUnavailable: "booking_inquiry_unavailable",
   BusinessDeleteCleanupFailed: "business_delete_cleanup_failed",
   SiteDeleted: "site_deleted",
@@ -219,6 +220,7 @@ export const DetailsCode = {
   ArchivedRecordReadOnly: "archived_record_read_only",
   PausedTransactionWindowLocked: "paused_transaction_window_locked",
   ExpenseRecognitionPeriodSealed: "expense_recognition_period_sealed",
+  TripYearLocked: "trip_year_locked",
   BillPaymentRemoved: "bill_payment_removed",
   BillPaymentChanged: "bill_payment_changed",
   BillPaymentUnavailable: "bill_payment_unavailable",
@@ -258,6 +260,7 @@ export const DetailsCode = {
   GlobalModeHasAssignments: "global_mode_has_assignments",
   ExpenseBusinessMismatch: "expense_business_mismatch",
   ExpenseCorrectionRequired: "expense_correction_required",
+  ChargeBusinessFixed: "charge_business_fixed",
   ProjectHasExpenses: "project_has_expenses",
   StarterMustBeAccountFree: "starter_must_be_account_free",
   UnsupportedFileType: "unsupported_file_type",

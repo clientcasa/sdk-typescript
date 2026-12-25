@@ -32,7 +32,7 @@ import { Result } from "../types/fp.js";
  * Create a draft contract
  *
  * @remarks
- * Creates a draft contract. Signing flow, signer assignment, and Tiptap content are dashboard-managed.
+ * Creates a draft contract. Signing flow, signer assignment, and Tiptap content are dashboard-managed. Without an `expirationDate`, a new draft gets your usual length. Its end is worked out when it’s sent, counted from `effectiveDate` if there is one, otherwise from the issue date.
  */
 export function contractsCreate(
   client: ClientCasaCore,

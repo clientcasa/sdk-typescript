@@ -33,6 +33,7 @@ export const ListWebhooksEvent = {
   BookingCancelled: "booking_cancelled",
   BookingCompleted: "booking_completed",
   BookingNoShow: "booking_no_show",
+  BookingNoShowTakenBack: "booking_no_show_taken_back",
   InvoiceSent: "invoice_sent",
   InvoiceRevised: "invoice_revised",
   InvoiceDueSoon: "invoice_due_soon",

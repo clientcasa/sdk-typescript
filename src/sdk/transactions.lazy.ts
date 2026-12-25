@@ -175,7 +175,7 @@ export class Transactions extends ClientSDK {
    * Update a transaction
    *
    * @remarks
-   * Transactions billed to a sent/paid invoice may be frozen — the server will return 409 if so. A `global` transaction applies org-wide (all clients for revenue, overhead for cost), so it cannot carry `assignments` — send an empty array, or use mode `each`/`split` to scope it. Enforced against the *stored* row as well as the request body, so a PATCH that omits `mode` is still checked. Refused with `400 invalid_request` and `details.code: "global_mode_has_assignments"`. For revenue transactions, omit `markupPercent` unless a PATCH sends back the stored value unchanged.
+   * Transactions billed to a sent/paid invoice may be frozen — the server will return 409 if so. When an update moves a transaction to projects or clients that all belong to another business, its businessId changes to that business. An all-clients charge that has been billed keeps its business, and an expense that is already in the books, billed, paid or matched can’t move. Both return 409. A `global` transaction applies org-wide (all clients for revenue, overhead for cost), so it cannot carry `assignments` — send an empty array, or use mode `each`/`split` to scope it. Enforced against the *stored* row as well as the request body, so a PATCH that omits `mode` is still checked. Refused with `400 invalid_request` and `details.code: "global_mode_has_assignments"`. For revenue transactions, omit `markupPercent` unless a PATCH sends back the stored value unchanged.
    */
   async update(
     security: operations.UpdateTransactionSecurity,
