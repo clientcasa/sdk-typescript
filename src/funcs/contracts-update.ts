@@ -31,7 +31,7 @@ import { Result } from "../types/fp.js";
  * Update a contract (limited fields)
  *
  * @remarks
- * Only `title`, `effectiveDate`, `expirationDate`, and `archived` are editable via v1. `title`/`effectiveDate`/`expirationDate` are draft-only; `archived` is always editable.
+ * Only `title`, `effectiveDate`, `expirationDate`, and `archived` are editable via v1. `title`/`effectiveDate`/`expirationDate` are draft-only; `archived` is always editable. A draft without an `expirationDate` that has a length is counted from `effectiveDate` if there is one, otherwise from the issue date.
  */
 export function contractsUpdate(
   client: ClientCasaCore,

@@ -64,7 +64,7 @@ export type TransactionCreateStatus = ClosedEnum<
 export type TransactionCreate = {
   name: string;
   /**
-   * An expense in each mode assigned only to one project uses that project’s business. Omit businessId to inherit it. A different business on creation or reassignment returns 400 invalid_request with details.code expense_business_mismatch.
+   * Omit businessId to use the business its projects or client belong to. When they belong to different businesses, or the record is in global mode, omitting it uses your main business. An expense in each mode assigned only to one project must use that project’s business. A different business on creation or reassignment returns 400 invalid_request with details.code expense_business_mismatch.
    */
   businessId?: string | undefined;
   /**
