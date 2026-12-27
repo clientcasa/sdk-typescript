@@ -28,7 +28,7 @@ export type ListDocumentVersionsRequest = {
   pageSize?: number | undefined;
   documentType?: DocumentType | undefined;
   /**
-   * Filter to a smart-file (client-document) id.
+   * Filter to a client document id.
    */
   documentId?: string | undefined;
   /**

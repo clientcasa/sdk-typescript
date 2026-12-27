@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: 6919bf88b507b3217905a41f12ccb46c
+  docChecksum: d2a9c1a22ca60ec3756c7c6249136aac
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.8.13
-  configChecksum: caabdc163adbb343257dd1b5bf067795
+  releaseVersion: 0.8.14
+  configChecksum: 4507198d24073c50b0bb6c026bc08881
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 12c401c8-12d9-4f39-a5d8-71fe4f1f2aee
-  pristine_commit_hash: f204a5738a23b32beef4c14cccf09f055e472a38
-  pristine_tree_hash: ed72c6f2104d7ae76973f2aad1b8bab16ca4000f
+  generation_id: 21897bb2-a583-48fb-b9e5-30a21502d06d
+  pristine_commit_hash: 2469aa46d70e802d0cbf982fcd03806d2f2e8ac6
+  pristine_tree_hash: 9692e8e8b399baba05e4977b8d03e3895ab38034
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:27aa91ed33e895bb7247a7617a2d78a22e5ca39a
-    pristine_git_object: 4fe6af7d70b882b5c6db5497582409c5e404538e
+    last_write_checksum: sha1:b563b7f06db024b0a2f8c5da771eff69cc46d500
+    pristine_git_object: 34f74e00a0889bb69f40a82c8fc46432685d5527
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -1589,8 +1589,8 @@ trackedFiles:
     pristine_git_object: 66ae9b625d5c3673873ba8b716096ae3c9fa8a7b
   docs/models/operations/list-document-versions-request.md:
     id: f7bf97bf56a3
-    last_write_checksum: sha1:18baff26d481193f81278f1a41bb5dff5cc6e0e8
-    pristine_git_object: 2827767ab5d2bbc6ac92a9b76709557e78ac58e3
+    last_write_checksum: sha1:9b03aed2107e14d531674344fde5971001e6761f
+    pristine_git_object: 81c10ecddd1880af2489d1595855cf63c0d9e76d
   docs/models/operations/list-document-versions-response.md:
     id: 3500bbc130b9
     last_write_checksum: sha1:736dd971fbaa8f1065f3fcaaeedfa29d26c87525
@@ -2893,8 +2893,8 @@ trackedFiles:
     pristine_git_object: 90161c1742355ce922af4052bfa6bba6742b8fa5
   docs/sdks/documentversions/README.md:
     id: 87ef6269fb10
-    last_write_checksum: sha1:43f9af1408efffa059b54c78148cca348f908e93
-    pristine_git_object: 6cd486a5ae29d4ca42b400a024c4421c0a11c7e1
+    last_write_checksum: sha1:daa7439c9763a8346dfdc395cbb84f8fb52ab93f
+    pristine_git_object: dd1bea981d1a0ea2be0662f9b6715b03d8016d0d
   docs/sdks/eventdays/README.md:
     id: 90b72c716ad5
     last_write_checksum: sha1:791b65d2e7adb64c38e612a6ec81cf942b4b478c
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a25e492d4003f1195cdbbed49e542945290e61d7
-    pristine_git_object: 6f68cfc6b6fcefe0bd3d38499a0faff456c56abf
+    last_write_checksum: sha1:767dee894e109713edaf5a947825f7cb57aa1958
+    pristine_git_object: 0f6ec7aa1d955dbb0b2c40def92bdc025699f61b
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:2181037dcd81137442ab523cc58e082dea74de83
-    pristine_git_object: cb3b33fa2a61f349ca2900d3f6fbeae4d1ace124
+    last_write_checksum: sha1:05c177316ac925122155f368b574cd1eb363a04e
+    pristine_git_object: 0510ce4e14977aab74d7efd2227d5aac7dc6a88b
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3125,8 +3125,8 @@ trackedFiles:
     pristine_git_object: 848b661637da111e84e323c3f3006f3d81df9851
   src/funcs/document-versions-list.ts:
     id: 4c1991f88156
-    last_write_checksum: sha1:2bb80e25343b862af03f4af6f06bdd3b1705129f
-    pristine_git_object: ae638b19085c73ad2805b6de2ed2cc3e7ffcbf25
+    last_write_checksum: sha1:04fa7c6865aa969dc5c4906037c8496193416bd5
+    pristine_git_object: daf88f6cfe34938801a23382ea416d00bc879fb9
   src/funcs/event-day-vendors-create.ts:
     id: 058fcfe7caad
     last_write_checksum: sha1:ee2dc7617ffedcd0493591b442480194df218c5d
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:b32481277336e41b51e1984ff272ad4860eccf66
-    pristine_git_object: 2e2a4b9b2f8e7a910b29d9be00db07481edf9972
+    last_write_checksum: sha1:01c39f5681891656439c4aa3b29c0b9d7f75fc3a
+    pristine_git_object: 6772d54dd0a5e0513b877742462bc678ed3c0991
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:36b198f2a4202b93e59d8e46eba00606091c81bb
-    pristine_git_object: 5ae57f3e380417c69c9c817fc8ea2391ca5a74c2
+    last_write_checksum: sha1:0d30159908d4d4398f0754d6c51544d4857e6f0e
+    pristine_git_object: 86836156a25f632ff15e5b6ca4b88c4c195f4c6c
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -4113,8 +4113,8 @@ trackedFiles:
     pristine_git_object: 10b8495913b893f1d4222b33c2858c839deaa108
   src/models/operations/list-document-versions.ts:
     id: bef5ed3c0203
-    last_write_checksum: sha1:2e4a8b86d3dfb6beea0e5a035f7d84e70469aa63
-    pristine_git_object: 7cb0be082d3ff2ff548d70299cba1f1980e4f296
+    last_write_checksum: sha1:bf32fdc97fcaa879537fc9e17a0344e1366f81a1
+    pristine_git_object: 3a239ef5e5804cd34c9e450c7240ef0efc7df3d8
   src/models/operations/list-event-day-vendors.ts:
     id: 567314b22f6a
     last_write_checksum: sha1:22976f8f280d2efcaec6598d0013436f131cd82e
@@ -4529,12 +4529,12 @@ trackedFiles:
     pristine_git_object: dac705c658190702fbf340f4eb4c923bd6f11e98
   src/sdk/document-versions.lazy.ts:
     id: 54c19e1f774d
-    last_write_checksum: sha1:d4aaca84baba163edf3dd5c3c7698ebd58be12cc
-    pristine_git_object: 94080a3a59911d5f53a28d686b3b329acf8a188d
+    last_write_checksum: sha1:fd792f121dbb31f19630d28a3b9a968a9c5da427
+    pristine_git_object: a1bf3138ff9ed2409215a7725eddc68d08a2be1a
   src/sdk/document-versions.ts:
     id: c960b169d5f9
-    last_write_checksum: sha1:8894aad44ffee75cb4539758f66378ed7b63e641
-    pristine_git_object: c19ea2f80677f13785cf10c31c16d2222573b349
+    last_write_checksum: sha1:31ed16fcbdc12254de0a29105cb73c49344fcb4b
+    pristine_git_object: 80d785121a72f623ed43a75babc87165413a1680
   src/sdk/event-day-vendors.lazy.ts:
     id: afd5abcb40cb
     last_write_checksum: sha1:399d81c958238385d8e903481a7530a88a71e68d
@@ -7047,120 +7047,120 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Typescript SDK Changes:
-  * `clientcasa.clients.list()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.create()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.get()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.clients.update()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.create()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.contacts.update()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.list()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.create()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.get()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.projects.update()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.list()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.create()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.get()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.invoices.update()`:  `error.details.code` **Changed**
-  * `clientcasa.creditNotes.list()`:  `error.details.code` **Changed**
-  * `clientcasa.creditNotes.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.create()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.contracts.update()`:  `error.details.code` **Changed**
-  * `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed**
-  * `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed**
-  * `clientcasa.documentVersions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.documentVersions.get()`:  `error.details.code` **Changed**
-  * `clientcasa.forms.list()`:  `error.details.code` **Changed**
-  * `clientcasa.forms.get()`:  `error.details.code` **Changed**
-  * `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed**
-  * `clientcasa.formAttachments.get()`:  `error.details.code` **Changed**
-  * `clientcasa.inquiries.create()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.list()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.create()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.get()`:  `error.details.code` **Changed**
-  * `clientcasa.payments.update()`:  `error.details.code` **Changed**
-  * `clientcasa.payouts.list()`:  `error.details.code` **Changed**
-  * `clientcasa.payouts.get()`:  `error.details.code` **Changed**
-  * `clientcasa.sales.list()`:  `error.details.code` **Changed**
-  * `clientcasa.sales.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.list()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.create()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.timeEntries.update()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.list()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.create()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.get()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.milestones.update()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.list()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.create()`:  `error.details.code` **Changed**
-  * `clientcasa.transactions.get()`:  `error.details.code` **Changed**
+  * `clientcasa.clients.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.clients.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.clients.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.clients.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.clients.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contacts.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contacts.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contacts.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contacts.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contacts.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projects.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projects.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projects.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projects.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projects.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.invoices.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.invoices.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.invoices.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.invoices.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.invoices.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.creditNotes.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.creditNotes.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contracts.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contracts.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contracts.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contracts.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.contracts.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.documentVersions.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.documentVersions.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.forms.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.forms.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.formSubmissions.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.formSubmissions.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.formAttachments.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.inquiries.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payments.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payments.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payments.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payments.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payouts.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.payouts.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.sales.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.sales.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timeEntries.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timeEntries.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timeEntries.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timeEntries.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timeEntries.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.milestones.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.milestones.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.milestones.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.milestones.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.milestones.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.calendarEvents.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.calendarEvents.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.calendarEvents.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.calendarEvents.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.transactions.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.transactions.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.transactions.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
   * `clientcasa.transactions.delete()`:  `error` **Changed**
-  * `clientcasa.transactions.update()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.list()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.create()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.get()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.catalogItems.update()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.list()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.create()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.get()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDays.update()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.list()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.create()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.get()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.timelineItems.update()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.list()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.create()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.get()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.vendors.update()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.list()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.create()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.get()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.venues.update()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.list()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.create()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.get()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.delete()`:  `error.details.code` **Changed**
-  * `clientcasa.webhooks.update()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.list()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.create()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.get()`:  `error.details.code` **Changed**
-  * `clientcasa.toDos.update()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.list()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed**
-  * `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed**
+  * `clientcasa.transactions.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.catalogItems.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.catalogItems.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.catalogItems.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.catalogItems.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.catalogItems.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDays.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDays.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDays.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDays.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDays.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timelineItems.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timelineItems.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timelineItems.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timelineItems.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.timelineItems.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.vendors.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.vendors.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.vendors.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.vendors.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.vendors.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.venues.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.venues.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.venues.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.venues.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.venues.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.webhooks.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.webhooks.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.webhooks.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.webhooks.delete()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.webhooks.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.toDos.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.toDos.create()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.toDos.get()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.toDos.update()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.list()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(expenseRefundRefused)` **Added**
+  * `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(expenseRefundRefused)` **Added**

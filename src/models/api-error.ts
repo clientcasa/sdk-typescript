@@ -223,6 +223,7 @@ export const DetailsCode = {
   ExpenseRecognitionPeriodSealed: "expense_recognition_period_sealed",
   TripYearLocked: "trip_year_locked",
   BillPaymentRemoved: "bill_payment_removed",
+  ExpenseRefundRefused: "expense_refund_refused",
   BillPaymentChanged: "bill_payment_changed",
   BillPaymentUnavailable: "bill_payment_unavailable",
   BillPaymentAmountInvalid: "bill_payment_amount_invalid",
