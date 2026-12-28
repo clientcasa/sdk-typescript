@@ -2,8 +2,8 @@ speakeasyVersion: 1.814.8
 sources:
     ClientCasa API:
         sourceNamespace: client-casa-api
-        sourceRevisionDigest: sha256:c8c383f6975bf6a4898d82f2dc7267e745b1628a02bf523309a2f02cff9186f1
-        sourceBlobDigest: sha256:4e94bc982bf051e2e13551ec79ec18fd15692158508b986643832b6ffcb89cb1
+        sourceRevisionDigest: sha256:cebde89768cf1093038c0eaad753bb8d918d023cfc50d40cd87e8eacc5d9d828
+        sourceBlobDigest: sha256:7d1166f68c6a5219c5a8ff769e529086194e0f05648cb86ca2dbb3301b54ec54
         tags:
             - latest
             - 1.0.0
@@ -11,10 +11,10 @@ targets:
     client-casa:
         source: ClientCasa API
         sourceNamespace: client-casa-api
-        sourceRevisionDigest: sha256:c8c383f6975bf6a4898d82f2dc7267e745b1628a02bf523309a2f02cff9186f1
-        sourceBlobDigest: sha256:4e94bc982bf051e2e13551ec79ec18fd15692158508b986643832b6ffcb89cb1
+        sourceRevisionDigest: sha256:cebde89768cf1093038c0eaad753bb8d918d023cfc50d40cd87e8eacc5d9d828
+        sourceBlobDigest: sha256:7d1166f68c6a5219c5a8ff769e529086194e0f05648cb86ca2dbb3301b54ec54
         codeSamplesNamespace: client-casa-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:146796eee86b3f047ec7e01f528b90f75d68e2ab1b1716af817efad30da2f43d
+        codeSamplesRevisionDigest: sha256:032e678d34c589ab610a5eafd33d5c49e8f70a82d14ee8c9744da1c3ee8296c3
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

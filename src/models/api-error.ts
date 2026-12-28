@@ -333,6 +333,7 @@ export const DetailsCode = {
   SupportTicketNumberExhausted: "support_ticket_number_exhausted",
   AccessCheckFailed: "access_check_failed",
   UnknownAssignmentId: "unknown_assignment_id",
+  AssignmentsHaveStartDates: "assignments_have_start_dates",
   RefundsNotAvailable: "refunds_not_available",
   PlanVenueTimingConflicts: "plan_venue_timing_conflicts",
   PlanVenuePastAcknowledgementRequired:
