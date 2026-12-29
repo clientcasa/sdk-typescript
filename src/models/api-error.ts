@@ -252,7 +252,6 @@ export const DetailsCode = {
   StatusSettled: "status_settled",
   PackageOnHoldDispute: "package_on_hold_dispute",
   StatusChanged: "status_changed",
-  CreditApplicationPaymentInFlight: "credit_application_payment_in_flight",
   PaymentRefundExceedsBalance: "payment_refund_exceeds_balance",
   CreditApplicationPaymentProcessing: "credit_application_payment_processing",
   DocumentIssued: "document_issued",

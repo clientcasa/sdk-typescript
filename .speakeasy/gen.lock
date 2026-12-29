@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: 69a9e9c4b2512569a697c81925fb2458
+  docChecksum: ecc49bcabe147cb7b54cb05f7bbde85e
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.8.15
-  configChecksum: bb8e566b4dc825cc62a7b4a19dc4720e
+  releaseVersion: 0.8.16
+  configChecksum: 7edbe867a6d8e8fb4d7c6ec86a914b32
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 7d8ed295-47f6-42a9-8e99-9f160ff64e3c
-  pristine_commit_hash: 0d4b073c90c5907a8a802f04abac33c1e4332bd3
-  pristine_tree_hash: a9f3517ccfc5213f73f0a326e9844a0728952ccc
+  generation_id: cc9fdfcf-fe0d-4abd-b400-e8f6c1dd5a04
+  pristine_commit_hash: b5d22d66d569a695463630cf5179f350f6447122
+  pristine_tree_hash: 2f5f68b5f4ee96faaa9f798906c699351aa516d3
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:af693e3f01705027f6eec155563344ba737bb0d2
-    pristine_git_object: d57c14fb1bff5cfe9371275bf2b9477c56c352c3
+    last_write_checksum: sha1:585d33423a74cb865e42102f095728151830794a
+    pristine_git_object: ed1ac64bcba2bb6c425c8f59e4a5e41c2766b894
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:2a291902046313aa34f67d7be170a4c6f226f519
-    pristine_git_object: 7abbe29b42de2e756a117b94c6cd927ba6f24698
+    last_write_checksum: sha1:d82f590302c6e8a58bdd9426771bedfedda7870f
+    pristine_git_object: d36b128f986ff632215d875fd19f9202429510e5
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:42f34f499f16e1d0a64208e9ada19253333555e5
-    pristine_git_object: 03742982980a15c3482ffe7aea4853b5624395ae
+    last_write_checksum: sha1:3f3904be8fbef71d8d795c97a861312514c24f17
+    pristine_git_object: 230c621a78677919c3c0f31b22566f42ac980c69
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:1829948da95d51e3905d4292e068d209dad85760
-    pristine_git_object: b54606a4fccda5ad699135dda07e5de475536aa6
+    last_write_checksum: sha1:0553b21ce48cded5313cead50609ad50b3786984
+    pristine_git_object: 01fc423355d8887bba3a3c46fbf473c868c9dc46
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:e5e5cc1eafb51485b1a6f84a63e2bbc0e2bdf690
-    pristine_git_object: 39dca3a7afe5d6665e2020b0aac190991660c783
+    last_write_checksum: sha1:43bd5691a332e190596d0223be7de6fe58fae9ff
+    pristine_git_object: fa769a250f34aebfcecd8dd5f7721a24decf5dbd
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -7047,120 +7047,120 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Typescript SDK Changes:
-  * `clientcasa.clients.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.clients.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.clients.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.clients.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.clients.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contacts.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contacts.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contacts.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contacts.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contacts.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projects.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projects.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projects.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projects.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projects.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.invoices.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.invoices.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.invoices.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.invoices.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.invoices.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.creditNotes.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.creditNotes.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contracts.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contracts.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contracts.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contracts.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.contracts.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.documentVersions.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.documentVersions.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.forms.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.forms.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.formSubmissions.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.formSubmissions.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.formAttachments.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.inquiries.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payments.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payments.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payments.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payments.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payouts.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.payouts.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.sales.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.sales.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timeEntries.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timeEntries.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timeEntries.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timeEntries.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timeEntries.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.milestones.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.milestones.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.milestones.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.milestones.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.milestones.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.calendarEvents.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.calendarEvents.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.calendarEvents.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.calendarEvents.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.transactions.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.transactions.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.transactions.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.transactions.delete()`:  `error` **Changed**
-  * `clientcasa.transactions.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.catalogItems.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.catalogItems.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.catalogItems.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.catalogItems.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.catalogItems.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDays.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDays.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDays.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDays.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDays.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timelineItems.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timelineItems.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timelineItems.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timelineItems.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.timelineItems.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.vendors.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.vendors.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.vendors.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.vendors.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.vendors.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.venues.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.venues.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.venues.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.venues.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.venues.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.webhooks.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.webhooks.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.webhooks.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.webhooks.delete()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.webhooks.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.toDos.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.toDos.create()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.toDos.get()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.toDos.update()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.list()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
-  * `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(assignmentsHaveStartDates)` **Added**
+  * `clientcasa.clients.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.clients.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.clients.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.clients.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.clients.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contacts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contacts.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contacts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contacts.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contacts.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projects.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projects.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projects.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projects.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projects.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.invoices.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.invoices.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.invoices.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.invoices.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.invoices.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.creditNotes.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.creditNotes.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contracts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contracts.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contracts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contracts.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.contracts.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.documentVersions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.documentVersions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.forms.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.forms.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.formSubmissions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.formSubmissions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.formAttachments.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.inquiries.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payments.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payments.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payments.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payments.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payouts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.payouts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.sales.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.sales.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.milestones.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.milestones.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.milestones.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.milestones.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.milestones.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.transactions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.transactions.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.transactions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.transactions.delete()`:  `error` **Changed** (Breaking ⚠️)
+  * `clientcasa.transactions.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDays.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDays.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDays.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDays.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDays.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.vendors.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.vendors.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.vendors.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.vendors.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.vendors.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.venues.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.venues.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.venues.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.venues.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.venues.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.webhooks.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.webhooks.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.webhooks.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.webhooks.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.webhooks.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.toDos.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.toDos.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.toDos.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.toDos.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
