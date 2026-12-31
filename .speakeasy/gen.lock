@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 845b3ae5-0c5c-44ad-9b76-21e1d9e24151
 management:
-  docChecksum: ecc49bcabe147cb7b54cb05f7bbde85e
+  docChecksum: c2d24c58a90f4c7a79a8658f7964de37
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.8.16
-  configChecksum: 7edbe867a6d8e8fb4d7c6ec86a914b32
+  releaseVersion: 0.8.17
+  configChecksum: 85ff228964e0a7e492f405f7789ecfa1
   repoURL: https://github.com/clientcasa/sdk-typescript.git
   installationURL: https://github.com/clientcasa/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: cc9fdfcf-fe0d-4abd-b400-e8f6c1dd5a04
-  pristine_commit_hash: b5d22d66d569a695463630cf5179f350f6447122
-  pristine_tree_hash: 2f5f68b5f4ee96faaa9f798906c699351aa516d3
+  generation_id: 3529d83c-057b-4674-9b65-415be0da7870
+  pristine_commit_hash: b5c38c6f99617b8f78937d4c40f9d25ace87dcdd
+  pristine_tree_hash: 2befc0a7b2468f8e8966b86a30fdf449e6167270
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -353,8 +353,8 @@ trackedFiles:
     pristine_git_object: 1c801cbc126cb4e906070289634e70628b038663
   docs/models/details-code.md:
     id: f59269204db0
-    last_write_checksum: sha1:585d33423a74cb865e42102f095728151830794a
-    pristine_git_object: ed1ac64bcba2bb6c425c8f59e4a5e41c2766b894
+    last_write_checksum: sha1:7f63380391e745f9183b35757eee4cce636b420f
+    pristine_git_object: 8ed34dfba78e28758af16a35814814cd157d95a5
   docs/models/details.md:
     id: 78f6f9d989a9
     last_write_checksum: sha1:508bb311aadf58ff6a2d7914bf21ff673cf774b8
@@ -3001,12 +3001,12 @@ trackedFiles:
     pristine_git_object: dca8b77bfe9ec131b8e55da6a49883996f4ea14e
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:d82f590302c6e8a58bdd9426771bedfedda7870f
-    pristine_git_object: d36b128f986ff632215d875fd19f9202429510e5
+    last_write_checksum: sha1:3df1c3d1da0629a0f50c104f9f95c47ce66f7282
+    pristine_git_object: 11242441912539e1f82e2a08c103b993e925187a
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:3f3904be8fbef71d8d795c97a861312514c24f17
-    pristine_git_object: 230c621a78677919c3c0f31b22566f42ac980c69
+    last_write_checksum: sha1:b9e46f35acc9ed5ca3d8efbee855e23e8d9c1102
+    pristine_git_object: e9e443af90959c656ff59662d80c3a523679eff2
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:473b76edf3d30ed53981d70a75feb9a4318c3ec1
@@ -3501,8 +3501,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:0553b21ce48cded5313cead50609ad50b3786984
-    pristine_git_object: 01fc423355d8887bba3a3c46fbf473c868c9dc46
+    last_write_checksum: sha1:604b50aa4dba4c65888c8c640bfed2c3b3797661
+    pristine_git_object: 1378860655a7e759d6327fef39e0e5f4c5a7e123
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -3553,8 +3553,8 @@ trackedFiles:
     pristine_git_object: 61cf6241a92af930d9b852235f347ea81ec28cc5
   src/models/api-error.ts:
     id: 1f7b1c091e2a
-    last_write_checksum: sha1:43bd5691a332e190596d0223be7de6fe58fae9ff
-    pristine_git_object: fa769a250f34aebfcecd8dd5f7721a24decf5dbd
+    last_write_checksum: sha1:d351d78cac1a237709f086ce372e4315e472d1fc
+    pristine_git_object: 18160084bafe23d3024f90439fc1e90844cf364e
   src/models/calendar-event-create.ts:
     id: b551e2d3e0b9
     last_write_checksum: sha1:58be9fbfc62c1a4ffa32355e5f6a9beda7b22ad5
@@ -7047,120 +7047,120 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Typescript SDK Changes:
-  * `clientcasa.clients.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.clients.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.clients.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.clients.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.clients.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contacts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contacts.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contacts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contacts.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contacts.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projects.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projects.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projects.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projects.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projects.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.invoices.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.invoices.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.invoices.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.invoices.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.invoices.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.creditNotes.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.creditNotes.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contracts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contracts.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contracts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contracts.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.contracts.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.forms&Agreements.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.forms&Agreements.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.documentVersions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.documentVersions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.forms.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.forms.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.formSubmissions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.formSubmissions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.formAttachments.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.inquiries.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payments.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payments.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payments.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payments.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payouts.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.payouts.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.sales.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.sales.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timeEntries.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timeEntries.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timeEntries.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timeEntries.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timeEntries.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.milestones.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.milestones.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.milestones.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.milestones.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.milestones.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.calendarEvents.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.calendarEvents.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.calendarEvents.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.calendarEvents.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.calendarEvents.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.transactions.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.transactions.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.transactions.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.clients.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.clients.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.clients.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.clients.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.clients.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contacts.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contacts.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contacts.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contacts.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contacts.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projects.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projects.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projects.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projects.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projects.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.invoices.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.invoices.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.invoices.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.invoices.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.invoices.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.creditNotes.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.creditNotes.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contracts.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contracts.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contracts.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contracts.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.contracts.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.forms&Agreements.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.forms&Agreements.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.documentVersions.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.documentVersions.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.forms.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.forms.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.formSubmissions.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.formSubmissions.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.formAttachments.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.inquiries.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payments.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payments.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payments.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payments.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payouts.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.payouts.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.sales.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.sales.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timeEntries.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.milestones.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.milestones.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.milestones.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.milestones.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.milestones.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.calendarEvents.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.transactions.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.transactions.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.transactions.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
   * `clientcasa.transactions.delete()`:  `error` **Changed** (Breaking ⚠️)
-  * `clientcasa.transactions.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.catalogItems.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.catalogItems.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.catalogItems.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.catalogItems.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.catalogItems.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDays.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDays.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDays.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDays.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDays.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timelineItems.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timelineItems.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timelineItems.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timelineItems.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.timelineItems.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDayVendors.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDayVendors.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDayVendors.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDayVendors.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.eventDayVendors.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.vendors.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.vendors.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.vendors.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.vendors.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.vendors.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.venues.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.venues.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.venues.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.venues.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.venues.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.webhooks.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.webhooks.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.webhooks.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.webhooks.delete()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.webhooks.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.toDos.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.toDos.create()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.toDos.get()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.toDos.update()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.startTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.list()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
-  * `clientcasa.projectPlan.listEvents()`:  `error.details.code.enum(creditApplicationPaymentInFlight)` **Removed** (Breaking ⚠️)
+  * `clientcasa.transactions.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.catalogItems.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDays.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDays.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDays.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDays.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDays.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.timelineItems.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.eventDayVendors.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.vendors.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.vendors.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.vendors.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.vendors.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.vendors.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.venues.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.venues.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.venues.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.venues.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.venues.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.webhooks.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.webhooks.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.webhooks.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.webhooks.delete()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.webhooks.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.toDos.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.toDos.create()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.toDos.get()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.toDos.update()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.startTodo()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.completeTodo()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.reopenTodo()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.cancelTodo()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.restoreTodo()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.changeTodoOccurrence()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.list()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.previewPlanTemplate()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.applyPlanTemplate()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.previewPlanDateChange()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.applyPlanDateChange()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.recordProjectAct()`:  `error.details.code` **Changed** (Breaking ⚠️)
+  * `clientcasa.projectPlan.listEvents()`:  `error.details.code` **Changed** (Breaking ⚠️)
