@@ -21,8 +21,8 @@ let value: EventDayVendorList = {
       pointOfContactPhone: "<value>",
       internalNotes: "<value>",
       confirmationStatus: "declined",
-      createdAt: new Date("2025-10-22T11:00:01.721Z"),
-      updatedAt: new Date("2026-11-24T03:50:05.946Z"),
+      createdAt: new Date("2026-10-22T20:32:16.391Z"),
+      updatedAt: new Date("2027-11-24T04:39:48.970Z"),
     },
   ],
   pagination: {

@@ -23,8 +23,8 @@ let value: CatalogItem = {
   taxCategoryId: "550e8400-e29b-41d4-a716-446655440000",
   status: "paused",
   clientId: "550e8400-e29b-41d4-a716-446655440000",
-  createdAt: new Date("2024-05-11T04:12:14.969Z"),
-  updatedAt: new Date("2026-06-03T11:59:31.845Z"),
+  createdAt: new Date("2025-05-12T01:19:54.153Z"),
+  updatedAt: new Date("2027-06-03T16:37:24.863Z"),
 };
 ```
 

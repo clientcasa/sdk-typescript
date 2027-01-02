@@ -12,7 +12,7 @@ let value: Payment = {
   saleId: "550e8400-e29b-41d4-a716-446655440000",
   amount: 1587.73,
   currency: "CFP Franc",
-  receivedDate: new Date("2024-03-15"),
+  receivedDate: new Date("2025-03-16"),
   method: "stripe",
   status: "failed",
   kind: "refund",
@@ -22,8 +22,8 @@ let value: Payment = {
   netAmount: 1464.16,
   payoutId: "550e8400-e29b-41d4-a716-446655440000",
   refundOfId: "550e8400-e29b-41d4-a716-446655440000",
-  createdAt: new Date("2026-03-06T23:42:30.632Z"),
-  updatedAt: new Date("2024-07-03T23:22:20.418Z"),
+  createdAt: new Date("2027-03-07T06:16:41.225Z"),
+  updatedAt: new Date("2025-07-04T19:19:18.538Z"),
 };
 ```
 

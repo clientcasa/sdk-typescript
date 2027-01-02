@@ -27,12 +27,12 @@ let value: Project = {
     commercialAttention: true,
     actualPrecision: "instant",
   },
-  startDate: new Date("2026-04-25"),
-  endDate: new Date("2026-11-08"),
-  eventDate: new Date("2026-03-31"),
+  startDate: new Date("2027-04-25"),
+  endDate: new Date("2027-11-08"),
+  eventDate: new Date("2027-04-01"),
   contractValue: 9289.2,
-  createdAt: new Date("2024-05-08T18:44:42.561Z"),
-  updatedAt: new Date("2026-11-23T18:16:25.118Z"),
+  createdAt: new Date("2025-05-09T15:55:30.478Z"),
+  updatedAt: new Date("2027-11-23T19:06:39.548Z"),
 };
 ```
 

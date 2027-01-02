@@ -20,16 +20,16 @@ let value: Transaction = {
   passThrough: true,
   markupPercent: 7840.99,
   billedAmount: 865.76,
-  startDate: new Date("2025-01-07"),
-  endDate: new Date("2024-05-15"),
+  startDate: new Date("2026-01-08"),
+  endDate: new Date("2025-05-16"),
   notes: "<value>",
   vendorName: null,
   vendorEmail: "Rahsaan92@yahoo.com",
   vendorTaxId: "<id>",
   receiptVerified: false,
   status: "active",
-  createdAt: new Date("2026-09-10T23:58:22.316Z"),
-  updatedAt: new Date("2025-09-22T23:23:44.997Z"),
+  createdAt: new Date("2027-09-11T02:25:31.602Z"),
+  updatedAt: new Date("2026-09-23T09:34:43.916Z"),
 };
 ```
 

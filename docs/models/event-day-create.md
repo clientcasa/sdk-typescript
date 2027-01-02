@@ -6,7 +6,7 @@
 import { EventDayCreate } from "@clientcasa/sdk/models";
 
 let value: EventDayCreate = {
-  date: new Date("2026-12-20"),
+  date: new Date("2027-12-20"),
   projectId: "550e8400-e29b-41d4-a716-446655440000",
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   ceremonyTime: "16:07",

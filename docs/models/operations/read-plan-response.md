@@ -23,7 +23,7 @@ let value: ReadPlanResponse = {
       "key1": "<value>",
       "key2": "<value>",
     },
-    evaluatedAt: new Date("2025-10-20T11:00:38.809Z"),
+    evaluatedAt: new Date("2026-10-20T20:35:31.109Z"),
     revisions: {
       "key": 4220.23,
     },

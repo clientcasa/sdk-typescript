@@ -11,14 +11,14 @@ let value: TimeEntry = {
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   memberId: "550e8400-e29b-41d4-a716-446655440000",
   catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
-  date: new Date("2025-10-24"),
+  date: new Date("2026-10-24"),
   hours: 9850.42,
   description: "hm augment hence substitution raw at tough",
   rateType: "emergency",
   customMultiplierName: "<value>",
   workerName: "<value>",
-  createdAt: new Date("2026-05-27T16:16:57.240Z"),
-  updatedAt: new Date("2025-02-08T17:00:44.546Z"),
+  createdAt: new Date("2027-05-27T21:03:47.991Z"),
+  updatedAt: new Date("2026-02-09T08:09:00.491Z"),
 };
 ```
 

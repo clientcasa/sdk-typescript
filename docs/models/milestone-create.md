@@ -9,7 +9,7 @@ let value: MilestoneCreate = {
   parentType: "projects",
   parentId: "550e8400-e29b-41d4-a716-446655440000",
   title: "<value>",
-  date: new Date("2026-03-20"),
+  date: new Date("2027-03-20"),
   time: "16:07",
   assigneeId: "550e8400-e29b-41d4-a716-446655440000",
   catalogItemId: "550e8400-e29b-41d4-a716-446655440000",

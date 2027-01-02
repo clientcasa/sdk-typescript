@@ -9,7 +9,7 @@ let value: PaymentCreate = {
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   invoiceId: "550e8400-e29b-41d4-a716-446655440000",
   amount: 8515.4,
-  receivedDate: new Date("2025-05-08"),
+  receivedDate: new Date("2026-05-09"),
   method: "bank_transfer",
 };
 ```

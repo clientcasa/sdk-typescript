@@ -25,7 +25,7 @@ let value: TodoList = {
     "key": "<value>",
     "key1": "<value>",
   },
-  evaluatedAt: new Date("2024-01-27T22:15:15.247Z"),
+  evaluatedAt: new Date("2025-01-27T21:39:52.514Z"),
   revisions: {
     "key": 7386.56,
     "key1": 5494.34,
