@@ -67,6 +67,10 @@ export type Impact = {
 export type Preview = {
   ids: Array<string>;
   impacts: Array<Impact>;
+  /**
+   * What it changes of the owner’s own money in locked years, in sentences to show.
+   */
+  ownMoney?: Array<string> | undefined;
 };
 
 export type Details = {
@@ -191,6 +195,7 @@ export const Preview$inboundSchema: z.ZodMiniType<Preview, unknown> =
     z.object({
       ids: z.array(types.string()),
       impacts: z.array(z.lazy(() => Impact$inboundSchema)),
+      ownMoney: types.optional(z.array(types.string())),
     })
   );
 

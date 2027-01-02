@@ -7,8 +7,8 @@ import { CalendarEventCreate } from "@clientcasa/sdk/models";
 
 let value: CalendarEventCreate = {
   title: "<value>",
-  startDateTime: new Date("2026-08-20T22:39:30.540Z"),
-  endDateTime: new Date("2024-03-21T05:49:47.829Z"),
+  startDateTime: new Date("2027-08-21T01:34:19.618Z"),
+  endDateTime: new Date("2025-03-22T04:04:22.110Z"),
   projectId: "550e8400-e29b-41d4-a716-446655440000",
   clientId: "550e8400-e29b-41d4-a716-446655440000",
 };

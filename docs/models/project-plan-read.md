@@ -32,7 +32,7 @@ let value: ProjectPlanRead = {
   sources: {
     "key": "<value>",
   },
-  evaluatedAt: new Date("2026-06-29T02:38:03.364Z"),
+  evaluatedAt: new Date("2027-06-29T06:42:17.485Z"),
   revisions: {
     "key": 5100.35,
   },

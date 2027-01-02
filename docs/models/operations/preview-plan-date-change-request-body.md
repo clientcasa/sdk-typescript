@@ -19,7 +19,7 @@ const value: operations.RequestBody1 = {
 const value: operations.RequestBody2 = {
   commandId: "0cc9fdcd-c2b1-47d4-97c3-f8eec9f20619",
   projectId: "d9aee6ec-f2b5-4ee8-bb08-5af131782553",
-  day: new Date("2026-09-23"),
+  day: new Date("2027-09-23"),
 };
 ```
 

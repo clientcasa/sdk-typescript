@@ -30,8 +30,8 @@ let value: TimelineItem = {
     "550e8400-e29b-41d4-a716-446655440000",
   ],
   status: "informational",
-  createdAt: new Date("2026-03-21T03:35:20.486Z"),
-  updatedAt: new Date("2024-04-12T18:08:05.567Z"),
+  createdAt: new Date("2027-03-21T09:50:54.683Z"),
+  updatedAt: new Date("2025-04-13T15:53:05.124Z"),
 };
 ```
 

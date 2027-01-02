@@ -16,11 +16,11 @@ let value: ClientDocument = {
   engagementProjectId: "550e8400-e29b-41d4-a716-446655440000",
   isTemplate: true,
   clientUrl: "https://smug-flame.org/",
-  quoteConvertedAt: new Date("2026-01-25T09:47:12.854Z"),
-  expiresAt: new Date("2026-09-22T12:22:01.483Z"),
-  archivedAt: new Date("2024-08-28T06:01:57.368Z"),
-  createdAt: new Date("2026-05-01T11:35:29.930Z"),
-  updatedAt: new Date("2026-09-18T21:49:32.748Z"),
+  quoteConvertedAt: new Date("2027-01-25T17:14:42.459Z"),
+  expiresAt: new Date("2027-09-22T14:34:02.905Z"),
+  archivedAt: new Date("2025-08-29T00:46:17.845Z"),
+  createdAt: new Date("2027-05-01T16:56:45.724Z"),
+  updatedAt: new Date("2027-09-19T00:06:18.430Z"),
 };
 ```
 

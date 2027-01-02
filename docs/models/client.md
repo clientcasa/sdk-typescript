@@ -15,8 +15,8 @@ let value: Client = {
   attachInvoicePdf: false,
   attachReceiptPdf: false,
   sourceSubmissionId: "550e8400-e29b-41d4-a716-446655440000",
-  createdAt: new Date("2025-03-02T14:35:13.173Z"),
-  updatedAt: new Date("2025-09-23T05:23:27.685Z"),
+  createdAt: new Date("2026-03-03T05:14:42.777Z"),
+  updatedAt: new Date("2026-09-23T15:34:06.912Z"),
 };
 ```
 

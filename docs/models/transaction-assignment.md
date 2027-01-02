@@ -13,7 +13,7 @@ let value: TransactionAssignment = {
   percentage: 5800.67,
   fixedAmount: 7297.67,
   startDate: null,
-  endDate: new Date("2026-10-31"),
+  endDate: new Date("2027-10-31"),
   allocationKey: "<value>",
 };
 ```

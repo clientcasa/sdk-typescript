@@ -10,7 +10,7 @@ let value: CreditNote = {
   creditNoteNumber: "<value>",
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   businessId: "550e8400-e29b-41d4-a716-446655440000",
-  issueDate: new Date("2026-05-04"),
+  issueDate: new Date("2027-05-04"),
   status: "issued",
   reason: "<value>",
   currency: "Venezuelan bolívar",
@@ -18,8 +18,8 @@ let value: CreditNote = {
   discountAmount: 5517.63,
   taxAmount: 9660.35,
   total: 1634.52,
-  createdAt: new Date("2026-06-10T03:31:07.736Z"),
-  updatedAt: new Date("2026-04-14T19:33:54.905Z"),
+  createdAt: new Date("2027-06-10T08:00:16.761Z"),
+  updatedAt: new Date("2027-04-15T01:17:04.654Z"),
 };
 ```
 

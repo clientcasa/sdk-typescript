@@ -24,11 +24,17 @@ export type TransactionCreateDirection = ClosedEnum<
   typeof TransactionCreateDirection
 >;
 
+/**
+ * What several assignments pay. With `each`, every one of them has the whole amount, or its own if you send one. With `split`, they share it. If you leave it out, a cost for several assignments without amounts of their own is split evenly, and everything else is `each`. The answer says which it is.
+ */
 export const TransactionCreateMode = {
   Each: "each",
   Split: "split",
   Global: "global",
 } as const;
+/**
+ * What several assignments pay. With `each`, every one of them has the whole amount, or its own if you send one. With `split`, they share it. If you leave it out, a cost for several assignments without amounts of their own is split evenly, and everything else is `each`. The answer says which it is.
+ */
 export type TransactionCreateMode = ClosedEnum<typeof TransactionCreateMode>;
 
 export type TransactionCreateAssignment = {
@@ -78,6 +84,9 @@ export type TransactionCreate = {
   amount: number;
   frequency?: TransactionCreateFrequency | undefined;
   direction: TransactionCreateDirection;
+  /**
+   * What several assignments pay. With `each`, every one of them has the whole amount, or its own if you send one. With `split`, they share it. If you leave it out, a cost for several assignments without amounts of their own is split evenly, and everything else is `each`. The answer says which it is.
+   */
   mode?: TransactionCreateMode | undefined;
   splitEvenly?: boolean | undefined;
   assignments?: Array<TransactionCreateAssignment> | undefined;
@@ -168,7 +177,7 @@ export type TransactionCreate$Outbound = {
   amount: number;
   frequency: string;
   direction: string;
-  mode: string;
+  mode?: string | undefined;
   splitEvenly?: boolean | undefined;
   assignments?: Array<TransactionCreateAssignment$Outbound> | undefined;
   passThrough?: boolean | undefined;
@@ -198,7 +207,7 @@ export const TransactionCreate$outboundSchema: z.ZodMiniType<
       "one-time",
     ),
     direction: TransactionCreateDirection$outboundSchema,
-    mode: z._default(TransactionCreateMode$outboundSchema, "each"),
+    mode: z.optional(TransactionCreateMode$outboundSchema),
     splitEvenly: z.optional(z.boolean()),
     assignments: z.optional(
       z.array(z.lazy(() => TransactionCreateAssignment$outboundSchema)),

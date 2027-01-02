@@ -12,15 +12,15 @@ let value: Milestone = {
   title: "<value>",
   description:
     "remorseful amidst gasp come maestro maul yippee because reassuringly",
-  date: new Date("2024-12-07"),
+  date: new Date("2025-12-08"),
   time: "<value>",
   status: "pending",
-  completedAt: new Date("2026-09-22T01:02:05.794Z"),
+  completedAt: new Date("2027-09-22T03:14:44.439Z"),
   assigneeId: "550e8400-e29b-41d4-a716-446655440000",
   catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
   sortOrder: 971791,
-  createdAt: new Date("2024-06-24T05:12:23.737Z"),
-  updatedAt: new Date("2025-06-19T20:53:23.182Z"),
+  createdAt: new Date("2025-06-25T01:22:11.015Z"),
+  updatedAt: new Date("2026-06-20T09:09:19.383Z"),
 };
 ```
 

@@ -20,8 +20,8 @@ let value: WebhookList = {
       lastTriggered: null,
       lastStatus: 970084,
       consecutiveFailures: 827526,
-      createdAt: new Date("2026-11-04T12:24:33.184Z"),
-      updatedAt: new Date("2024-11-06T19:49:14.398Z"),
+      createdAt: new Date("2027-11-04T13:40:04.687Z"),
+      updatedAt: new Date("2025-11-07T13:00:51.337Z"),
     },
   ],
   pagination: {

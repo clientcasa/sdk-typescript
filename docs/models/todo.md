@@ -42,12 +42,12 @@ let value: Todo = {
   seriesId: "550e8400-e29b-41d4-a716-446655440000",
   nominalOccurrenceKey: "<value>",
   doDate: null,
-  deadlineDay: new Date("2026-07-30"),
-  completedAt: new Date("2024-10-21T14:09:05.125Z"),
-  completedOn: new Date("2026-06-14"),
+  deadlineDay: new Date("2027-07-30"),
+  completedAt: new Date("2025-10-22T07:42:01.999Z"),
+  completedOn: new Date("2027-06-14"),
   completionPrecision: "instant",
-  createdAt: new Date("2025-03-06T08:54:36.870Z"),
-  updatedAt: new Date("2025-10-19T19:27:37.171Z"),
+  createdAt: new Date("2026-03-06T23:29:09.792Z"),
+  updatedAt: new Date("2026-10-20T05:03:20.549Z"),
 };
 ```
 

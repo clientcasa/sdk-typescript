@@ -25,8 +25,8 @@ let value: Vendor = {
   defaultTeardownMinutes: 4842.05,
   linkedContactId: "550e8400-e29b-41d4-a716-446655440000",
   status: "archived",
-  createdAt: new Date("2026-11-17T09:35:41.892Z"),
-  updatedAt: new Date("2026-03-16T21:20:10.749Z"),
+  createdAt: new Date("2027-11-17T10:34:17.821Z"),
+  updatedAt: new Date("2027-03-17T03:41:20.812Z"),
 };
 ```
 

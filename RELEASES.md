@@ -415,3 +415,13 @@ Based on:
 - [typescript v0.8.17] .
 ### Releases
 - [NPM v0.8.17] https://www.npmjs.com/package/@clientcasa/sdk/v/0.8.17 - .
+
+## 2027-01-02 04:06:36
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.8.18] .
+### Releases
+- [NPM v0.8.18] https://www.npmjs.com/package/@clientcasa/sdk/v/0.8.18 - .

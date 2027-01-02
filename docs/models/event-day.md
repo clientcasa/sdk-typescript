@@ -10,7 +10,7 @@ let value: EventDay = {
   projectId: "550e8400-e29b-41d4-a716-446655440000",
   clientId: "550e8400-e29b-41d4-a716-446655440000",
   name: null,
-  date: new Date("2024-06-20"),
+  date: new Date("2025-06-21"),
   status: "published",
   ceremonyTime: "<value>",
   eventStartTime: "<value>",
@@ -35,8 +35,8 @@ let value: EventDay = {
   ],
   isPrimary: false,
   sortOrder: 884651,
-  createdAt: new Date("2024-04-25T16:04:16.126Z"),
-  updatedAt: new Date("2026-07-22T20:08:14.577Z"),
+  createdAt: new Date("2025-04-26T13:32:17.644Z"),
+  updatedAt: new Date("2027-07-22T23:41:18.068Z"),
 };
 ```
 

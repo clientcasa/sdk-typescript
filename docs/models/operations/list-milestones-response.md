@@ -15,15 +15,15 @@ let value: ListMilestonesResponse = {
         title: "<value>",
         description:
           "modulo dearly around although ferociously infatuated affiliate furiously shabby",
-        date: new Date("2024-08-22"),
+        date: new Date("2025-08-23"),
         time: "<value>",
         status: "in-progress",
         completedAt: null,
         assigneeId: "550e8400-e29b-41d4-a716-446655440000",
         catalogItemId: "550e8400-e29b-41d4-a716-446655440000",
         sortOrder: 119795,
-        createdAt: new Date("2026-12-30T07:17:10.681Z"),
-        updatedAt: new Date("2025-01-24T21:35:27.673Z"),
+        createdAt: new Date("2027-12-30T07:19:24.412Z"),
+        updatedAt: new Date("2026-01-25T13:03:11.061Z"),
       },
     ],
     pagination: {

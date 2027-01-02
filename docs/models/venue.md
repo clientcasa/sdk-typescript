@@ -32,8 +32,8 @@ let value: Venue = {
     "550e8400-e29b-41d4-a716-446655440000",
   ],
   status: "archived",
-  createdAt: new Date("2024-06-11T21:29:24.884Z"),
-  updatedAt: new Date("2024-03-13T22:51:21.942Z"),
+  createdAt: new Date("2025-06-12T17:55:23.493Z"),
+  updatedAt: new Date("2025-03-14T21:15:30.955Z"),
 };
 ```
 

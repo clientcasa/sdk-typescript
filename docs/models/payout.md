@@ -10,7 +10,7 @@ let value: Payout = {
   stripePayoutId: "<id>",
   amount: 8462.96,
   currency: "New Zealand Dollar",
-  arrivalDate: new Date("2024-03-05"),
+  arrivalDate: new Date("2025-03-06"),
   status: "pending",
   type: "<value>",
   automatic: false,
@@ -26,8 +26,8 @@ let value: Payout = {
   lastReconciledAt: new Date("2026-08-20T14:32:07.000Z"),
   failureCode: "<value>",
   failureMessage: null,
-  createdAt: new Date("2024-07-10T11:28:59.040Z"),
-  updatedAt: new Date("2024-04-10T02:36:09.933Z"),
+  createdAt: new Date("2025-07-11T07:17:24.387Z"),
+  updatedAt: new Date("2025-04-11T00:24:38.172Z"),
 };
 ```
 

@@ -13,10 +13,10 @@ let value: Sale = {
   contactId: "550e8400-e29b-41d4-a716-446655440000",
   channel: "pos",
   externalId: "<id>",
-  saleDate: new Date("2026-04-15"),
+  saleDate: new Date("2027-04-15"),
   currency: "Baht",
   status: "refunded",
-  voidedAt: new Date("2025-03-18T17:26:43.340Z"),
+  voidedAt: new Date("2026-03-19T07:45:02.242Z"),
   voidReason: "<value>",
   taxJurisdiction: "<value>",
   taxInclusive: true,
@@ -28,8 +28,8 @@ let value: Sale = {
   total: 3082.51,
   amountRefunded: 6379.53,
   notes: "<value>",
-  createdAt: new Date("2026-08-14T11:48:14.872Z"),
-  updatedAt: new Date("2026-11-30T21:57:58.809Z"),
+  createdAt: new Date("2027-08-14T14:51:32.595Z"),
+  updatedAt: new Date("2027-11-30T22:38:49.284Z"),
 };
 ```
 

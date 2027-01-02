@@ -16,8 +16,8 @@ let value: Invoice = {
   ],
   status: "void",
   subject: "<value>",
-  issueDate: new Date("2026-10-18"),
-  dueDate: new Date("2026-11-27"),
+  issueDate: new Date("2027-10-18"),
+  dueDate: new Date("2027-11-27"),
   currency: "East Caribbean Dollar",
   taxMode: "inclusive",
   subtotal: 2871.43,
@@ -36,7 +36,7 @@ let value: Invoice = {
   paymentTerms: "<value>",
   notes: "<value>",
   internalNotes: "<value>",
-  paidAt: new Date("2026-09-13T07:59:13.366Z"),
+  paidAt: new Date("2027-09-13T10:23:18.664Z"),
   lineItems: [
     {
       id: "550e8400-e29b-41d4-a716-446655440000",
@@ -48,8 +48,8 @@ let value: Invoice = {
       total: 1651.1,
     },
   ],
-  createdAt: new Date("2024-02-08T09:33:13.910Z"),
-  updatedAt: new Date("2026-09-06T05:10:52.867Z"),
+  createdAt: new Date("2025-02-08T08:42:46.908Z"),
+  updatedAt: new Date("2027-09-06T07:44:19.205Z"),
 };
 ```
 

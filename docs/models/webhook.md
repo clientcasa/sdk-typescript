@@ -18,8 +18,8 @@ let value: Webhook = {
   lastTriggered: null,
   lastStatus: 358833,
   consecutiveFailures: 480602,
-  createdAt: new Date("2026-10-09T23:01:39.726Z"),
-  updatedAt: new Date("2025-09-25T16:57:49.249Z"),
+  createdAt: new Date("2027-10-10T00:50:45.986Z"),
+  updatedAt: new Date("2026-09-26T03:05:12.799Z"),
 };
 ```
 

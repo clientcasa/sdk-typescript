@@ -19,8 +19,8 @@ let value: EventDayVendor = {
   pointOfContactPhone: "<value>",
   internalNotes: "<value>",
   confirmationStatus: "declined",
-  createdAt: new Date("2025-02-22T05:53:47.276Z"),
-  updatedAt: new Date("2025-09-01T19:21:58.267Z"),
+  createdAt: new Date("2026-02-22T20:44:16.083Z"),
+  updatedAt: new Date("2026-09-02T06:00:45.896Z"),
 };
 ```
 

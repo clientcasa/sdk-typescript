@@ -7,7 +7,7 @@ import { RecurringBilling } from "@clientcasa/sdk/models";
 
 let value: RecurringBilling = {
   status: "pending_setup",
-  nextBillingDate: new Date("2025-11-11"),
+  nextBillingDate: new Date("2026-11-11"),
 };
 ```
 

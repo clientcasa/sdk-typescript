@@ -10,8 +10,8 @@ let value: Application = {
   invoiceId: "550e8400-e29b-41d4-a716-446655440000",
   amount: 3684.3,
   taxAmount: 7174.43,
-  appliedAt: new Date("2025-12-31T10:27:58.128Z"),
-  unappliedAt: new Date("2025-02-12T00:49:54.344Z"),
+  appliedAt: new Date("2026-12-31T18:28:16.305Z"),
+  unappliedAt: new Date("2026-02-12T15:53:48.108Z"),
 };
 ```
 

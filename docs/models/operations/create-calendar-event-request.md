@@ -9,8 +9,8 @@ let value: CreateCalendarEventRequest = {
   idempotencyKey: "create-client-2026-05-24-a1b2c3",
   body: {
     title: "<value>",
-    startDateTime: new Date("2025-07-20T19:51:13.952Z"),
-    endDateTime: new Date("2026-12-08T05:49:05.458Z"),
+    startDateTime: new Date("2026-07-21T07:26:29.761Z"),
+    endDateTime: new Date("2027-12-08T06:20:18.318Z"),
     projectId: "550e8400-e29b-41d4-a716-446655440000",
     clientId: "550e8400-e29b-41d4-a716-446655440000",
   },
